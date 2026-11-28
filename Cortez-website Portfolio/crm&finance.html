@@ -1,0 +1,2805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Cortevez Innovations</title>
+
+    <style>
+
+/* ======================================== GLOBAL ======================================== */
+
+body{
+
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    color:white;
+    background:url('background.png');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+section{
+
+    padding:80px 10%;
+}
+
+.section-title{
+
+    text-align:center;
+    font-size:2.5rem;
+    color:#FFE44D;
+    text-transform:uppercase;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/*========================================= WORKFLOW =========================================*/
+
+.workflow-image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.workflow-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* ======================================== NAVIGATION ======================================== */
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 25px;
+    background:rgba(12, 27, 59, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.brand{
+
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    position:relative;
+    flex-shrink:0;
+    background:linear-gradient(
+        180deg,
+        #FFF8C6,
+        #FFD700,
+        #FFBC00
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 5px rgba(255,215,0,.3);
+}
+
+.brand::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:100%;
+    height:2px;
+    background:#FFD700;
+    box-shadow:
+    0 0 10px #FFD700,
+    0 0 20px #FFD700;
+}
+
+nav ul{
+
+    display:flex;
+    gap:15px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    transition:all .3s ease;
+    font-size:0.95rem;
+    white-space:nowrap;
+}
+
+nav a:hover{
+
+    color:#FFD700;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+    transform:translateY(-2px);
+}
+
+.active-nav{  
+    color:#FFD700 !important;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+}
+
+/*===================================== HERO ================================*/
+
+.hero{
+
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-video{
+
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-content{
+
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    z-index:2;
+    width:90%;
+}
+
+.hero-logo{
+
+    width:350px;
+    max-width:90%;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 20px gold);
+}
+
+.hero h1{
+
+    font-size:3.8rem;
+    color:white;
+    margin-bottom:10px;
+}
+
+.hero h2{
+
+    color:#FFD700;
+    font-weight:500;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+
+    background:linear-gradient(
+    45deg,
+    #FFD700,
+    #FFB800
+    );
+
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-btn:hover{
+    transform:scale(1.05);
+}
+
+/* ======================================== AI DESCRIPTIONS ======================================== */
+
+.hubspot-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.hubspot-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.hubspot-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.zoho-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.zoho-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.zoho-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+
+.xero-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.xero-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.xero-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.paypal-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.paypal-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.paypal-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+/* ======================================== HUBSPOT - GREEN GLOW ======================================== */
+
+.hubspot-title{
+
+    text-align:center;
+    color:#FF7A59;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #FF7A59,
+    0 0 20px rgba(255,122,89,.6),
+    0 0 40px rgba(255,122,89,.3);
+}
+
+/* ======================================== ZOHO CRM - RED/PINK GLOW ======================================== */
+
+.zoho-title{
+
+    text-align:center;
+    color:#FFE44D;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 20px #FFD700,
+    0 0 40px rgba(255,215,0,.6),
+    0 0 60px rgba(255,215,0,.3);
+}
+
+/* ======================================== XERO - PINK / MAGENTA GLOW ======================================== */
+
+.xero-title{
+
+    text-align:center;
+    color:#35C5F0;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #13B5EA,
+    0 0 20px rgba(19,181,234,.6),
+    0 0 40px rgba(19,181,234,.3);
+}
+
+/* ======================================== PAYPAL - ORANGE GLOW ======================================== */
+
+.paypal-title{
+
+    text-align:center;
+    color:#5BA2FF;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #0070BA,
+    0 0 20px rgba(0,112,186,.6),
+    0 0 40px rgba(0,112,186,.3);
+}
+
+/* ======================================== HUBSPOT PURPOSE GOAL OUTCOME ======================================== */
+
+.hubspot-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.hubspot-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+
+}
+
+.hubspot-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #FF7A59,
+    0 0 20px rgba(255,122,89,.6),
+    0 0 40px rgba(255,122,89,.3);
+}
+
+/* ======================================== ZOHO CRM PURPOSE GOAL OUTCOME ======================================== */
+
+.zoho-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.zoho-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.zoho-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #FFD700,
+    0 0 20px #FFD700,
+    0 0 40px rgba(255,215,0,.6),
+    0 0 60px rgba(255,215,0,.3);
+}
+
+/* ======================================== XERO PURPOSE GOAL OUTCOME ======================================== */
+
+.xero-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.xero-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.xero-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #13B5EA,
+    0 0 20px rgba(19,181,234,.6),
+    0 0 40px rgba(19,181,234,.3);
+}
+
+/* ======================================== PAYPAL PURPOSE GOAL OUTCOME ======================================== */
+
+.paypal-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.paypal-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.paypal-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #0070BA,
+    0 0 20px rgba(0,112,186,.6),
+    0 0 40px rgba(0,112,186,.3);
+}
+
+/* ======================================== HUBSPOT SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.hubspot-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:center;
+    transition:.3s ease;
+    padding:30px;
+}
+
+.hubspot-card:hover{
+
+   transform:translateY(-8px);
+   box-shadow:
+   0 0 10px #FF7A59,
+   0 0 20px rgba(255,122,89,.6),
+   0 0 40px rgba(255,122,89,.3);
+}
+
+.hubspot-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+
+.hubspot-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+
+/* ======================================== ZOHO CRM SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.zoho-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:center;
+    transition:.3s ease;
+    padding:30px;
+}
+
+.zoho-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 20px #FFD700,
+    0 0 40px rgba(255,215,0,.6),
+    0 0 60px rgba(255,215,0,.3);
+}
+
+.zoho-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+
+.zoho-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+
+/* ======================================== XERO SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.xero-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:center;
+    transition:.3s ease;
+    padding:30px;
+}
+
+.xero-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #13B5EA,
+    0 0 20px rgba(19,181,234,.6),
+    0 0 40px rgba(19,181,234,.3);}
+
+.xero-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+
+.xero-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+
+/* ======================================== PAYPAL SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.paypal-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:center;
+    transition:.3s ease;
+    padding:30px;
+}
+
+.paypal-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #0070BA,
+    0 0 20px rgba(0,112,186,.6),
+    0 0 40px rgba(0,112,186,.3);
+}
+
+.paypal-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.paypal-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+/* ======================================== POPUP ======================================== */
+
+.modal{
+
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    z-index:9999;
+}
+
+.modal-content{
+
+    background:#08132f;
+    width:80%;
+    max-width:1000px;
+    max-height:85vh;
+    overflow-y:auto;
+    margin:50px auto;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.close{
+
+    float:right;
+    font-size:35px;
+    cursor:pointer;
+}
+
+/* ======================================== MOBILE ======================================== */
+
+	@media(max-width:768px){
+
+    	.showcase-grid,
+    	.zapier-grid,
+    	.phase-grid{
+        grid-template-columns:1fr;
+}
+}
+	</style>
+	<body>
+
+<!-- ======================================== NAVIGATION ======================================== -->
+
+	<nav>
+
+    	<div class="brand">
+        LA CORTEVEZ<br> INNOVATIONS
+    	</div>
+
+   	<ul>
+        <li><a href="Portfolio_Cortez_2026.html">Home</a></li>
+        <li><a href="automation.html">Automation</a></li>
+        <li><a href="crm&finance.html" class="active-nav">CRM &<br> Finance</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="communication.html">Communication</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="productivity.html">Productivity</a></li>
+    	</ul>
+
+	</nav>
+
+<!-- ======================================== HERO SECTION ======================================== -->
+
+	<section class="hero">
+
+    	<video autoplay
+           muted
+           loop
+           playsinline
+           class="hero-video">
+
+        <source src="CRM & FINANCE HERO.mp4" type="video/mp4">
+
+    	</video> 
+    	</div>
+	</section>
+
+<!-- ======================================== HUBSPOT SECTION ======================================== -->
+
+	<section id="hubspot">
+    	<h3 class="hubspot-title">
+	HUBSPOT
+    	</h3>
+	
+	<h2 class="hubspot-subtitle">
+	Customer Relationship & Lead Management
+	</h2>
+
+   	<p class="hubspot-intro">
+	HubSpot CRM is a centralized platform for managing leads, contacts, customer information, and sales activities. It helps businesses 	organize incoming inquiries, maintain customer records, track lead progress, and manage follow-up processes. Through integrations with 	automation platforms such as Make, Zapier, and n8n, HubSpot can be connected to other business applications to automate lead capture, 	update contact information, and streamline customer management workflows.
+	</p>
+
+    	<div class="hubspot-tagline">
+	“Turn Every Lead Into an Organized Opportunity.”    	
+	</div>
+
+    	<div class="hubspot-grid">
+        <div class="hubspot-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To centralize lead and customer information, maintain organized contact records, and support structured lead management and follow-up 	processes.	
+	</p>
+        </div>
+
+        <div class="hubspot-card">
+
+        <h3>Goal</h3>
+        <p>
+	To create a more organized and efficient lead management system by connecting customer data, CRM records, notifications, and other 	business applications through automation.
+        </p>
+        </div>
+
+        <div class="hubspot-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Demonstrates the ability to automate CRM data entry, create or update contact records, streamline lead distribution, and connect 	customer management processes with other business applications. This helps reduce repetitive administrative work and improve visibility 	into incoming leads.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== HUBSPOT SAMPLE SHOWCASE =========================== -->
+
+    	<section id="hubspot-showcase">
+	<h2 class="hubspot-title">
+	HUBSPOT SAMPLE SHOWCASE
+	</h2>
+
+	<p class="hubspot-intro">
+        Self-directed projects designed to streamline business operations, reduce manual work, and create scalable systems.
+    	</p>
+
+    	<div class="hubspot-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="hubspot-card">
+        <img src="company1.png" alt="Company">
+
+        <h3>
+	Company
+        </h3>
+
+        <button class="view-btn" onclick="openModal('company1Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 2 -->
+
+        <div class="hubspot-card">
+        <img src="company2.png" alt="Company">
+
+        <h3>
+	Company
+        </h3>
+
+     	<button class="view-btn" onclick="openModal('company2Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 3 -->
+
+        <div class="hubspot-card">
+        <img src="contacts1.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('contacts1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 4 -->
+
+        <div class="hubspot-card">
+        <img src="contacts2.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('contacts2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 5 -->
+
+        <div class="hubspot-card">
+        <img src="contacts3.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('contacts3Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 6 -->
+
+        <div class="hubspot-card">
+        <img src="deal1.png" alt="Deals">
+
+        <h3>
+	Deals
+        </h3>
+
+        <button class="view-btn" onclick="openModal('deal1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 7 -->
+
+        <div class="hubspot-card">
+        <img src="deal2.png" alt="Deals">
+
+        <h3>
+	Deals
+        </h3>
+
+        <button class="view-btn" onclick="openModal('deal2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 8 -->
+
+        <div class="hubspot-card">
+        <img src="deal3.png" alt="Deals">
+
+        <h3>
+	Deals
+        </h3>
+
+        <button class="view-btn" onclick="openModal('deal3Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 9 -->
+
+        <div class="hubspot-card">
+        <img src="meeting1.png" alt="Meetings">
+
+        <h3>
+	Meetings
+        </h3>
+
+        <button class="view-btn" onclick="openModal('meeting1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 10 -->
+
+        <div class="hubspot-card">
+        <img src="meeting2.png" alt="Meetings">
+
+        <h3>
+	Meetings
+        </h3>
+
+        <button class="view-btn" onclick="openModal('meeting2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 11 -->
+
+        <div class="hubspot-card">
+        <img src="meeting3.png" alt="Meetings">
+
+        <h3>
+	Meetings
+        </h3>
+
+        <button class="view-btn" onclick="openModal('meeting3Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 12 -->
+
+        <div class="hubspot-card">
+        <img src="task1.png" alt="Tasks">
+
+        <h3>
+	Tasks
+        </h3>
+
+        <button class="view-btn" onclick="openModal('task1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 13 -->
+
+        <div class="hubspot-card">
+        <img src="task2.png" alt="Tasks">
+
+        <h3>
+	Tasks
+        </h3>
+
+        <button class="view-btn" onclick="openModal('task2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+
+<!-- PROJECT 14 -->
+
+        <div class="hubspot-card">
+        <img src="ticket1.png" alt="Tickets">
+
+        <h3>
+	Tickets
+        </h3>
+
+        <button class="view-btn" onclick="openModal('ticket1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+
+<!-- PROJECT 15 -->
+
+        <div class="hubspot-card">
+        <img src="ticket2.png" alt="Tickets">
+
+        <h3>
+	Tickets
+        </h3>
+
+        <button class="view-btn" onclick="openModal('ticket2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+</section>
+
+<!-- ======================================== ZOHO CRM SECTION ======================================== -->
+
+	<section id="zoho">
+    	<h3 class="zoho-title">
+	ZOHO CRM
+    	</h3>
+	
+	<h2 class="zoho-subtitle">
+	Sales Pipeline & Business Process Automation
+	</h2>
+
+   	<p class="zoho-intro">
+	Zoho CRM provides a structured environment for managing leads, contacts, business opportunities, and customer interactions. It helps 	businesses organize customer information and monitor sales activities throughout the customer acquisition process. Through integrations 	with automation platforms and other applications, Zoho CRM can automatically create records, synchronize submitted information, and 	trigger notifications or follow-up processes.
+	</p>
+
+    	<div class="zoho-tagline">
+	“Connect Your Leads. Organize Your Sales. Simplify Your Workflow.”
+    	</div>
+
+    	<div class="zoho-grid">
+        <div class="zoho-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To manage customer and prospect information in a structured CRM system while supporting automated workflows involving lead capture, 	record creation, and communication.
+        </p>
+        </div>
+
+        <div class="zoho-card">
+
+        <h3>Goal</h3>
+        <p>
+	To build connected business processes that transfer information from forms, applications, and other sources into CRM records with less 	manual handling and improved consistency.
+        </p>
+        </div>
+
+        <div class="zoho-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Demonstrates CRM integration skills, automated record creation, data mapping, lead information transfer, and workflow connectivity. 	These integrations support organized customer records and more efficient administrative processes.
+	</p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== ZOHO CRM SAMPLE SHOWCASE =========================== -->
+
+    	<section id="zoho-showcase">
+	<h2 class="zoho-title">
+	ZOHO CRM SAMPLE SHOWCASE
+	</h2>
+
+	<p class="zoho-intro">
+        Self-directed projects designed to streamline business operations, reduce manual work, and create scalable systems.
+    	</p>
+
+    	<div class="zoho-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="zoho-card">
+        <img src="account1.png" alt="Accounts">
+
+        <h3>
+	Accounts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('account1Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 2 -->
+
+        <div class="zoho-card">
+        <img src="account2.png" alt="Accounts">
+
+        <h3>
+	Accounts
+        </h3>
+
+     	<button class="view-btn" onclick="openModal('account2Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 3 -->
+
+        <div class="zoho-card">
+        <img src="contact1.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('contact1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 4-->
+
+        <div class="zoho-card">
+        <img src="contact2.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('contact2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 5-->
+
+        <div class="zoho-card">
+        <img src="contact3.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('contact3Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 6 -->
+
+        <div class="zoho-card">
+        <img src="contact4.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('contact4Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 7 -->
+
+        <div class="zoho-card">
+        <img src="contact5.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('contact5Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 8 -->
+
+        <div class="zoho-card">
+        <img src="zdeal1.png" alt="Deals">
+
+        <h3>
+	Deals
+        </h3>
+
+        <button class="view-btn" onclick="openModal('zdeal1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 9 -->
+
+        <div class="zoho-card">
+        <img src="zlead1.png" alt="Leads">
+
+        <h3>
+	Leads
+        </h3>
+
+        <button class="view-btn" onclick="openModal('zlead1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 10 -->
+
+        <div class="zoho-card">
+        <img src="zlead2.png" alt="Leads">
+
+        <h3>
+	Leads
+        </h3>
+
+        <button class="view-btn" onclick="openModal('zlead2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 11 -->
+
+        <div class="zoho-card">
+        <img src="zproject1.png" alt="Projects">
+
+        <h3>
+	Projects
+        </h3>
+
+        <button class="view-btn" onclick="openModal('zproject1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 12 -->
+
+        <div class="zoho-card">
+        <img src="zproject2.png" alt="Projects">
+
+        <h3>
+	Projects
+        </h3>
+
+        <button class="view-btn" onclick="openModal('zproject2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 13 -->
+
+        <div class="zoho-card">
+        <img src="zproject3.png" alt="Projects">
+
+        <h3>
+	Projects
+        </h3>
+
+        <button class="view-btn" onclick="openModal('zproject3Modal')">
+        View Project →
+        </button>
+    	</div>
+
+
+<!-- PROJECT 14 -->
+
+        <div class="zoho-card">
+        <img src="ztask1.png" alt="Tasks">
+
+        <h3>
+	Tasks
+        </h3>
+
+        <button class="view-btn" onclick="openModal('ztask1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+
+<!-- PROJECT 15 -->
+
+        <div class="zoho-card">
+        <img src="ztask2.png" alt="Tasks">
+
+        <h3>
+	Tasks
+        </h3>
+
+        <button class="view-btn" onclick="openModal('ztask2Modal')">
+        View Project →
+        </button>
+    	</div>
+
+</section>
+
+<!-- ======================================== XERO SECTION ======================================== -->
+
+	<section id="xero">
+    	<h3 class="xero-title">
+	XERO
+    	</h3>
+	
+	<h2 class="xero-subtitle">
+	Accounting, Invoicing & Financial Operations
+	</h2>
+
+   	<p class="xero-intro">
+	Xero is a cloud-based accounting platform designed to help businesses manage financial activities such as invoicing, expenses, 	transactions, bank reconciliation, and financial reporting. It supports organized financial recordkeeping and provides visibility into 	business finances. Through integrations with automation tools, Xero can be incorporated into workflows that streamline invoice-related 	processes, transfer financial information, organize transaction records, and simplify financial administration.
+    	</p>
+
+    	<div class="xero-tagline">
+	Simplify Financial Work. See the Bigger Picture.
+    	</div>
+
+    	<div class="xero-grid">
+        <div class="xero-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To support organized accounting operations, financial recordkeeping, invoice management, and business transaction tracking.
+        </p>
+        </div>
+
+        <div class="xero-card">
+
+        <h3>Goal</h3>
+        <p>
+	To simplify finance-related administrative processes, improve the organization of financial information, and connect accounting 	activities with other business systems.
+        </p>
+        </div>
+
+        <div class="xero-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Provides businesses with a more organized invoicing and financial recordkeeping process. Helps streamline invoice preparation, maintain 	clear records of billed services, and improve visibility into outstanding payments and financial transactions.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== XERO SAMPLE SHOWCASE =========================== -->
+
+    	<section id="xero-showcase">
+	<h2 class="xero-title">
+	XERO SAMPLE SHOWCASE
+	</h2>
+
+	<p class="xero-intro">
+        Self-directed projects designed to streamline business operations, reduce manual work, and create scalable systems.
+    	</p>
+
+    	<div class="xero-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="xero-card">
+        <img src="xerobill1.png" alt="Bills"> 
+
+        <h3>
+	Bills
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xerobill1Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 2 -->
+
+        <div class="xero-card">
+        <img src="xerobill2.png" alt="Bills"> 
+
+        <h3>
+	Bills
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xerobill2Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 3 -->
+
+        <div class="xero-card">
+        <img src="xerocontact1.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xerocontact1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="xero-card">
+        <img src="xerocontact2.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xerocontact2Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="xero-card">
+        <img src="xerocontact3.png" alt="Contacts">
+
+        <h3>
+	Contacts
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xerocontact3Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="xero-card">
+        <img src="xeroinvoice1.png" alt="Invoice">
+
+        <h3>
+	Invoices
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xeroinvoice1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="xero-card">
+        <img src="xeroinvoice2.png" alt="Invoice">
+
+        <h3>
+	Invoices
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xeroinvoice2Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="xero-card">
+        <img src="xeroinvoice3.png" alt="Invoice">
+
+        <h3>
+	Invoices
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xeroinvoice3Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="xero-card">
+        <img src="xeroinvoice4.png" alt="Invoice">
+
+        <h3>
+	Invoices
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xeroinvoice4Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+<!-- PROJECT 10 -->
+
+        <div class="xero-card">
+        <img src="xeroitem1.png" alt="Items">
+
+        <h3>
+	Items
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xeroitem1Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+<!-- PROJECT 11-->
+
+        <div class="xero-card">
+        <img src="xeroitem2.png" alt="Items">
+
+        <h3>
+	Items
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xeroitem2Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+<!-- PROJECT 12 -->
+
+        <div class="xero-card">
+        <img src="xeroitem3.png" alt="Items">
+
+        <h3>
+	Items
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xeroitem3Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="xero-card">
+        <img src="po1.png" alt="Purchase Orders">
+
+        <h3>
+	Purchase Orders
+        </h3>
+
+        <button class="view-btn" onclick="openModal('po1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="xero-card">
+        <img src="po2.png" alt="Purchase Orders">
+
+        <h3>
+	Purchase Orders
+        </h3>
+
+        <button class="view-btn" onclick="openModal('po2Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="xero-card">
+        <img src="quotes1.png" alt="Quotes">
+
+        <h3>
+	Quotes
+        </h3>
+
+        <button class="view-btn" onclick="openModal('quotes1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="xero-card">
+        <img src="quotes2.png" alt="Quotes">
+
+        <h3>
+	Quotes
+        </h3>
+
+        <button class="view-btn" onclick="openModal('quotes2Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="xero-card">
+        <img src="rate1.png" alt="Tax Rate">
+
+        <h3>
+	Tax Rate
+        </h3>
+
+        <button class="view-btn" onclick="openModal('rate1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="xero-card">
+        <img src="rate2.png" alt="Tax Rate">
+
+        <h3>
+	Tax Rate
+        </h3>
+
+        <button class="view-btn" onclick="openModal('rate2Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+</section>
+
+<!-- ======================================== PAYPAL SECTION ======================================== -->
+
+	<section id="paypal">
+    	<h3 class="paypal-title">
+	PAYPAL
+    	</h3>
+	
+	<h2 class="paypal-subtitle">
+ 	Digital Payment Platform & Invoice Creation
+	</h2>
+
+   	<p class="paypal-intro">
+	PayPal is a digital payment platform used for sending and receiving payments online. It supports payment processing for businesses, 	freelancers, and online sellers by providing a convenient way to handle digital transactions. Through integrations with business 	applications and automation workflows, PayPal can support payment-related processes, transaction tracking, payment notifications, and 	connections with invoicing or financial recordkeeping systems.
+    	</p>
+
+    	<div class="paypal-tagline">
+	Simple Payments. Professional Invoicing.
+    	</div>
+
+    	<div class="paypal-grid">
+        <div class="paypal-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To facilitate digital payments and support convenient online transaction processing for business activities.
+        </p>
+        </div>
+
+        <div class="paypal-card">
+
+        <h3>Goal</h3>
+        <p>
+	To connect payment-related processes with business workflows, helping organize transaction information and simplify payment 	administration.
+        </p>
+        </div>
+
+        <div class="paypal-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Offers businesses a convenient way to create and send invoices, request payments, and manage digital transactions. Simplifies the 	payment process for customers while helping businesses keep track of payment requests and transactions.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== PAYPAL SAMPLE SHOWCASE =========================== -->
+
+    	<section id="paypal-showcase">
+	<h2 class="paypal-title">
+	PAYPAL SAMPLE SHOWCASE
+	</h2>
+
+	<p class="paypal-intro">
+        Self-directed projects designed to streamline business operations, reduce manual work, and create scalable systems.
+    	</p>
+
+    	<div class="paypal-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="paypal-card">
+        <img src="paypalinvoice1.png" alt="Invoice">
+
+        <h3>
+       	Invoices
+        </h3>
+
+        <button class="view-btn" onclick="openModal('paypalinvoice1Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 2 -->
+
+        <div class="paypal-card">
+        <img src="paypalinvoice2.png" alt="Invoice">
+
+        <h3>
+       	Invoices
+        </h3>
+
+        <button class="view-btn" onclick="openModal('paypalinvoice2Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 3 -->
+
+        <div class="paypal-card">
+        <img src="paypalinvoice3.png" alt="Invoice">
+
+        <h3>
+       	Invoices
+        </h3>
+
+        <button class="view-btn" onclick="openModal('paypalinvoice3Modal')">
+        View Project →
+        </button>
+        </div>
+
+</section>
+
+<!-- ======================================== HUBSPOT MODAL ======================================== -->
+
+<!-- PROJECT 1 -->
+
+	<div id="company1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('company1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="company1.png" alt="Company"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Company)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 2 -->
+
+	<div id="company2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('company2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="company2.png" alt="Company"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Company)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 3 -->
+	
+	<div id="contacts1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('contacts1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="contacts1.png" alt="Contacts"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 4 -->
+
+	<div id="contacts2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('contacts2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="contacts2.png" alt="Contacts"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 5 -->
+
+	<div id="contacts3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('contacts3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="contacts3.png" alt="Contacts"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 6 -->
+
+	<div id="deal1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('deal1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="deal1.png" alt="Deals"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Deals)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 7 -->
+
+	<div id="deal2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('deal2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="deal2.png" alt="Deals"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Deals)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 8 -->
+
+	<div id="deal3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('deal3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="deal3.png" alt="Deals"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Deals)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 9 -->
+
+	<div id="meeting1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('meeting1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="meeting1.png" alt="Meetings"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Meetings)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 10 -->
+
+	<div id="meeting2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('meeting2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="meeting2.png" alt="Meetings"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Meetings)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 11 -->
+
+	<div id="meeting3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('meeting3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="meeting3.png" alt="Meetings"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Meetings)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 12 -->
+
+	<div id="task1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('task1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="task1.png" alt="Tasks"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Tasks)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 13 -->
+
+	<div id="task2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('task2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="task2.png" alt="Tasks"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Tasks)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 14 -->
+
+	<div id="ticket1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('ticket1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="ticket1.png" alt="Tickets"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Tickets)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 15 -->
+
+	<div id="ticket2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('ticket2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="ticket2.png" alt="Tickets"> 
+	</div>
+
+        <h2 class="hubspot-title">
+	HubSpot (Tickets)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- ================================== ZOHO MODAL ================================ -->
+
+<!-- PROJECT 1 -->
+
+	<div id="account1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('account1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="account1.png" alt="Accounts"> 
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Accounts)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 2 -->
+
+	<div id="account2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('account2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="account2.png" alt="Accounts"> 
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Accounts)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 3 -->
+
+	<div id="contact1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('contact1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="contact1.png" alt="Contacts"> 
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 4 -->
+
+	<div id="contact2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('contact2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="contact2.png" alt="Contacts">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 5-->
+
+	<div id="contact3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('contact3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="contact3.png" alt="Contacts"> 
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 6-->
+
+	<div id="contact4Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('contact4Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="contact4.png" alt="Contacts"> 
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 7 -->
+
+	<div id="contact5Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('contact5Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="contact5.png" alt="Contacts"> 
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+
+
+<!-- PROJECT 8 -->
+
+	<div id="zdeal1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('zdeal1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="zdeal1.png" alt="Deals">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Deals)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 9 -->
+
+	<div id="zlead1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('zlead1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="zlead1.png" alt="Leads">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Leads)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 10 -->
+
+	<div id="zlead2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('zlead2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="zlead2.png" alt="Leads">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Leads)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 11 -->
+
+	<div id="zproject1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('zproject1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="zproject1.png" alt="Projects">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Projects)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 12 -->
+
+	<div id="zproject2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('zproject2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="zproject2.png" alt="Projects">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Projects)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 13 -->
+
+	<div id="zproject3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('zproject3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="zproject3.png" alt="Projects">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Projects)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 14 -->
+
+	<div id="ztask1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('ztask1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="ztask1.png" alt="Tasks">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Tasks)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 15 -->
+
+	<div id="ztask2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('ztask2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="ztask2.png" alt="Tasks">
+	</div>
+
+        <h2 class="zoho-title">
+	Zoho (Tasks)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- ================================ XERO MODAL ================================= -->
+
+<!-- PROJECT 1 -->
+
+	<div id="xerobill1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xerobill1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xerobill1.png" alt="Bills">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Bills)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 2 -->
+
+	<div id="xerobill2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xerobill2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xerobill2.png" alt="Bills">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Bills)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 3 -->
+
+	<div id="xerocontact1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xerocontact1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xerocontact1.png" alt="Contacts">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 4 -->
+
+	<div id="xerocontact2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xerocontact2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xerocontact2.png" alt="Contacts">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 5 -->
+
+	<div id="xerocontact3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xerocontact3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xerocontact3.png" alt="Contacts">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Contacts)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 6-->
+
+	<div id="xeroinvoice1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xeroinvoice1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xeroinvoice1.png" alt="Invoice">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Invoice)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 7 -->
+
+	<div id="xeroinvoice2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xeroinvoice2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xeroinvoice2.png" alt="Invoice">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Invoice)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 8 -->
+
+	<div id="xeroinvoice3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xeroinvoice3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xeroinvoice3.png" alt="Invoice">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Invoice)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 9 -->
+
+	<div id="xeroinvoice4Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xeroinvoice4Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xeroinvoice4.png" alt="Invoice">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Invoice)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 10 -->
+
+	<div id="xeroitem1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xeroitem1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xeroitem1.png" alt="Items">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Items)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 11 -->
+
+	<div id="xeroitem2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xeroitem2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xeroitem2.png" alt="Items">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Items)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 12 -->
+
+	<div id="xeroitem3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xeroitem3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xeroitem3.png" alt="Items">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Items)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 13 -->
+
+	<div id="po1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('po1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="po1.png" alt="Purchase Orders">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Purchase Orders)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 14 -->
+
+	<div id="po2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('po2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="po2.png" alt="Purchase Orders">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Purchase Orders)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 15 -->
+
+	<div id="quotes1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('quotes1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="quotes1.png" alt="Quotes">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Quotes)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 16 -->
+
+	<div id="quotes2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('quotes2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="quotes2.png" alt="Quotes">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Quotes)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 17 -->
+
+	<div id="rate1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('rate1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="rate1.png" alt="Tax Rate">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Tax Rate)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 18 -->
+
+	<div id="rate2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('rate2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="rate2.png" alt="Tax Rate">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Tax Rate)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- ================================== PAYPAL MODAL =================================== -->
+
+<!-- PROJECT 1 -->
+
+	<div id="paypalinvoice1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('paypalinvoice1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="paypalinvoice1.png" alt="Invoices">
+	</div>
+
+        <h2 class="paypal-title">
+	Paypal (Invoice)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 2 -->
+
+	<div id="paypalinvoice2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('paypalinvoice2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="paypalinvoice2.png" alt="Invoices">
+	</div>
+
+        <h2 class="paypal-title">
+	Paypal (Invoice)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 3 -->
+
+	<div id="paypalinvoice3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('paypalinvoice3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="paypalinvoice3.png" alt="Invoices">
+	</div>
+
+        <h2 class="paypal-title">
+	Paypal (Invoice)
+        </h2>
+
+	</div>
+	</div>
+
+
+<script>
+
+	function openModal(id)
+{
+    	document.getElementById(id).style.display = "block";
+}
+	function closeModal(id)
+{
+    	document.getElementById(id).style.display = "none";
+}
+	window.onclick = function(event)
+{
+   	let modals = document.querySelectorAll(".modal");
+    	modals.forEach(function(modal)
+{
+        if(event.target === modal)
+{
+        modal.style.display = "none";
+}
+});
+}
+
+</script>
+</body>
+</html>

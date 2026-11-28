@@ -1,0 +1,2097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Cortevez Innovations</title>
+
+    <style>
+
+/* ======================================== GLOBAL ======================================== */
+
+body{
+
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    color:white;
+    background:url('background.png');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+section{
+
+    padding:80px 10%;
+}
+
+.section-title{
+
+    text-align:center;
+    font-size:2.5rem;
+    color:#FFE44D;
+    text-transform:uppercase;
+}
+
+html, body{
+    
+    text-align:center;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/*========================================= WORKFLOW =========================================*/
+
+.workflow-image {
+
+    width: 100%;
+    overflow: hidden;
+}
+
+.workflow-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* ======================================== NAVIGATION ======================================== */
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 25px;
+    background:rgba(12, 27, 59, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.brand{
+
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    position:relative;
+    flex-shrink:0;
+    background:linear-gradient(
+    180deg,
+    #FFF8C6,
+    #FFD700,
+    #FFBC00
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 5px rgba(255,215,0,.3);
+}
+
+.brand::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:100%;
+    height:2px;
+    background:#FFD700;
+    box-shadow:
+    0 0 10px #FFD700,
+    0 0 20px #FFD700;
+}
+
+nav ul{
+
+    display:flex;
+    gap:15px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    transition:all .3s ease;
+    font-size:0.95rem;
+    white-space:nowrap;
+}
+
+nav a:hover{
+
+    color:#FFD700;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+    transform:translateY(-2px);
+}
+
+.active-nav{  
+
+    color:#FFD700 !important;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+}
+
+/*===================================== HERO ================================*/
+
+.hero{
+
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-video{
+
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    z-index:2;
+    width:90%;
+}
+
+.hero-logo{
+
+    width:350px;
+    max-width:90%;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 20px gold);
+}
+
+.hero h1{
+
+    font-size:3.8rem;
+    color:white;
+    margin-bottom:10px;
+}
+
+.hero h2{
+
+    color:#FFD700;
+    font-weight:500;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+
+    background:linear-gradient(
+    45deg,
+    #FFD700,
+    #FFB800
+    );
+
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-btn:hover{
+
+    transform:scale(1.05);
+}
+
+/* ======================================== AI DESCRIPTIONS ======================================== */
+
+.chatgpt-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.chatgpt-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.chatgpt-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.gemini-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.gemini-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.gemini-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+
+.copilot-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.copilot-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.copilot-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.claude-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.claude-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.claude-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+/* ======================================== CHATGPT - GREEN GLOW ======================================== */
+
+.chatgpt-title{
+
+    text-align:center;
+    color:#4ADE80;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #22C55E,
+    0 0 20px rgba(34,197,94,.6),
+    0 0 40px rgba(34,197,94,.3);
+}
+
+/* ======================================== GEMINI - RED/PINK GLOW ======================================== */
+
+.gemini-title{
+
+    text-align:center;
+    color:#FF6B6B;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #FF4D6D,
+    0 0 20px rgba(255,77,109,.6),
+    0 0 40px rgba(255,77,109,.3);
+}
+
+/* ======================================== COPILOT - PINK / MAGENTA GLOW ======================================== */
+
+.copilot-title{
+
+    text-align:center;
+    color:#FF7EDB;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #FF4FD8,
+    0 0 20px rgba(255,79,216,.6),
+    0 0 40px rgba(255,79,216,.3);
+}
+
+/* ======================================== CLAUDE - ORANGE GLOW ======================================== */
+
+.claude-title{
+
+    text-align:center;
+    color:#FFB347;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #FF8C42,
+    0 0 20px rgba(255,140,66,.6),
+    0 0 40px rgba(255,140,66,.3);
+}
+
+/* ======================================== CHATGPT PURPOSE GOAL OUTCOME ======================================== */
+
+.chatgpt-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.chatgpt-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+
+}
+
+.chatgpt-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #22C55E,
+    0 0 25px #22C55E,
+    0 0 40px rgba(34,197,94,.5);
+}
+
+/* ======================================== GEMINI PURPOSE GOAL OUTCOME ======================================== */
+
+.gemini-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.gemini-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.gemini-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #FF4D6D,
+    0 0 25px #FF4D6D,
+    0 0 40px rgba(255,77,109,.5);
+}
+
+/* ======================================== COPILOT PURPOSE GOAL OUTCOME ======================================== */
+
+.copilot-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.copilot-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.copilot-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #FF4FD8,
+    0 0 25px #FF4FD8,
+    0 0 40px rgba(255,79,216,.5);
+}
+
+/* ======================================== CLAUDE PURPOSE GOAL OUTCOME ======================================== */
+
+.claude-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.claude-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.claude-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #FF8C42,
+    0 0 25px #FF8C42,
+    0 0 40px rgba(255,140,66,.5);
+}
+
+/* ======================================== CHATGPT SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.chatgpt-showcase-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:left;
+    transition:.3s ease;
+    padding:25px;
+    border:1px solid rgba(34,197,94,.2);
+    line-height:1.6;
+    min-height:600px;
+    justify-content:flex-start;
+    flex-direction:column;
+    display:flex;
+}
+
+.chatgpt-showcase-card:hover{
+
+   transform:translateY(-8px);
+   box-shadow:
+   0 0 10px #22C55E,
+   0 0 25px #22C55E,
+   0 0 40px rgba(34,197,94,.5);
+}
+
+.chatgpt-showcase-card img{
+
+   width:100%;
+   height:240px;
+   object-fit:cover;
+}
+
+.chatgpt-showcase-card h3{
+
+    font-size:.95rem;
+    font-weight:700;
+    padding:8px 0;
+    margin-bottom::10px;
+    min-height:auto;
+    text-align:left;
+}
+
+.prompt-label{
+
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:.6rem;
+    font-weight:700;
+    letter-spacing:.8px;
+    margin-bottom:12px;
+    text-transform:uppercase;
+}
+
+.prompt-box{
+
+    background:rgba(0,0,0,.20);
+    border-left:3px solid #22C55E;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:.78rem;
+    line-height:1.45;
+    text-align:left;
+
+}
+
+.output-box{
+
+    margin-top:15px;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:.78rem;
+    line-height:1.45;
+    text-align:left;
+    background:rgba(255,255,255,.04);
+
+}
+
+.output-item{
+
+    margin-top:8px;
+    line-height:1.4;
+    font-size:.78rem;
+}
+
+.prompt-req{
+
+    margin-top:6px;
+    padding-left:10px;
+    font-size:.78rem;
+}
+
+/* ======================================== GEMINI SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.gemini-showcase-card{
+
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:left;
+    transition:.3s ease;
+    padding:25px;
+    border:1px solid rgba(255,77,109,.2);
+    line-height:1.6;
+    min-height:600px;
+    justify-content:flex-start;
+    flex-direction:column;
+    display:flex;
+}
+
+.gemini-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #FF4D6D,
+        0 0 25px #FF4D6D,
+        0 0 40px rgba(255,77,109,.5);
+}
+
+.gemini-showcase-card h3{
+
+    font-size:.95rem;
+    font-weight:700;
+    padding:8px 0;
+    margin-bottom:10px;
+    min-height:auto;
+    text-align:left;
+}
+
+.gemini-prompt-label{
+
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:.6rem;
+    font-weight:700;
+    letter-spacing:.8px;
+    margin-bottom:12px;
+    text-transform:uppercase;
+    background:rgba(255,77,109,.15);
+    color:#FF6B6B;
+}
+
+.gemini-prompt-box{
+
+    background:rgba(0,0,0,.20);
+    border-left:3px solid #FF4D6D;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:.78rem;
+    line-height:1.45;
+    text-align:left;
+}
+
+.gemini-output-box{
+
+    margin-top:15px;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:.78rem;
+    line-height:1.45;
+    text-align:left;
+    background:rgba(255,255,255,.04);
+}
+
+.gemini-output-item{
+
+    margin-top:8px;
+    line-height:1.4;
+    font-size:.78rem;
+}
+
+.gemini-prompt-req{
+
+    margin-top:6px;
+    padding-left:10px;
+    font-size:.78rem;
+}
+
+
+/* ======================================== COPILOT SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.copilot-showcase-card{
+
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:left;
+    transition:.3s ease;
+    padding:25px;
+    border:1px solid rgba(255,79,216,.2);
+    line-height:1.6;
+    min-height:600px;
+    justify-content:flex-start;
+    flex-direction:column;
+    display:flex;
+}
+
+.copilot-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #FF4FD8,
+        0 0 25px #FF4FD8,
+        0 0 40px rgba(255,79,216,.5);
+}
+
+.copilot-prompt-label{
+
+    background:rgba(255,79,216,.15);
+    color:#FF7EDB;
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:.6rem;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.copilot-prompt-box{
+
+    background:rgba(0,0,0,.20);
+    border-left:3px solid #FF4FD8;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:.78rem;
+}
+
+.copilot-output-box{
+
+    margin-top:15px;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:.78rem;
+    background:rgba(255,255,255,.04);
+}
+
+.copilot-output-item{
+
+    margin-top:8px;
+    font-size:.78rem;
+}
+
+.copilot-prompt-req{
+
+    margin-top:6px;
+    padding-left:10px;
+    font-size:.78rem;
+}
+      
+
+/* ======================================== CLAUDE SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.claude-showcase-card{
+
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:left;
+    transition:.3s ease;
+    padding:25px;
+    border:1px solid rgba(255,140,66,.2);
+    line-height:1.6;
+    min-height:600px;
+    justify-content:flex-start;
+    flex-direction:column;
+    display:flex;
+}
+
+.claude-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #FF8C42,
+        0 0 25px #FF8C42,
+        0 0 40px rgba(255,140,66,.5);
+}
+
+.claude-prompt-label{
+
+    background:rgba(255,140,66,.15);
+    color:#FFB347;
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:.6rem;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.claude-prompt-box{
+
+    background:rgba(0,0,0,.20);
+    border-left:3px solid #FF8C42;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:.78rem;
+}
+
+.claude-output-box{
+
+    margin-top:15px;
+    padding:12px 14px;
+    border-radius:10px;
+    font-size:.78rem;
+    background:rgba(255,255,255,.04);
+}
+
+.claude-output-item{
+
+    margin-top:8px;
+    font-size:.78rem;
+}
+
+.claude-prompt-req{
+
+    margin-top:6px;
+    padding-left:10px;
+    font-size:.78rem;
+}
+
+
+/* ======================================== POPUP ======================================== */
+
+.modal{
+
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    z-index:9999;
+}
+
+.modal-content{
+
+    background:#08132f;
+    width:80%;
+    max-width:1000px;
+    max-height:85vh;
+    overflow-y:auto;
+    margin:50px auto;
+    padding:40px;
+    border-radius:20px;
+}
+
+.close{
+
+    float:right;
+    font-size:35px;
+    cursor:pointer;
+}
+
+/* ======================================== MOBILE ======================================== */
+
+	@media(max-width:768px){
+
+    	.showcase-grid,
+    	.zapier-grid,
+    	.phase-grid{
+        grid-template-columns:1fr;
+}
+}
+	</style>
+	<body>
+
+<!-- ======================================== NAVIGATION ======================================== -->
+
+	<nav>
+
+    	<div class="brand">
+        LA CORTEVEZ<br> INNOVATIONS
+    	</div>
+
+   	<ul>
+        <li><a href="Portfolio_Cortez_2026.html">Home</a></li>
+        <li><a href="automation.html">Automation</a></li>
+        <li><a href="crm&finance.html">CRM &<br> Finance</a></li>
+        <li><a href="ai.html" class="active-nav">AI</a></li>
+        <li><a href="communication.html">Communication</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="productivity.html">Productivity</a></li>
+    	</ul>
+
+	</nav>
+
+<!-- ======================================== HERO SECTION ======================================== -->
+
+	<section class="hero">
+
+    	<video autoplay
+           muted
+           loop
+           playsinline
+           class="hero-video">
+
+        <source src="AI HERO.mp4" type="video/mp4">
+
+    	</video> 
+    	</div>
+	</section>
+
+<!-- ======================================== CHATGPT SECTION ======================================== -->
+
+	<section id="chatgpt">
+    	<h3 class="chatgpt-title">
+	CHATGPT
+    	</h3>
+	
+	<h2 class="chatgpt-subtitle">
+	AI Research, Content & Productivity Assistant
+	</h2>
+
+   	<p class="chatgpt-intro">
+	An AI-powered assistant used for research, brainstorming, content drafting, workflow planning, problem-solving, and organizing information into structured and 	actionable outputs.
+    	</p>
+
+    	<div class="chatgpt-tagline">
+        Research Smarter. Create Better. Work Efficiently.
+    	</div>
+
+    	<div class="chatgpt-grid">
+        <div class="chatgpt-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To support everyday work tasks by using AI to research topics, generate ideas, draft content, organize information, and assist with solving 	problems.  
+        </p>
+        </div>
+
+        <div class="chatgpt-card">
+
+        <h3>Goal</h3>
+        <p>
+	To improve productivity, reduce time spent on information-heavy tasks, and make research, planning, and content creation more efficient. 
+        </p>
+        </div>
+
+        <div class="chatgpt-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Produces organized research, structured drafts, creative ideas, task plans, documentation, and practical solutions that help streamline work and support 	informed decision-making.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== CHATGPT SAMPLE SHOWCASE =========================== -->
+
+    	<section id="chatgpt-showcase">
+	<h2 class="chatgpt-title">
+	CHATGPT SAMPLE PROMPTS
+	</h2>
+
+	<p class="chatgpt-intro">
+	AI-powered research, content creation, and problem-solving workflows designed to streamline tasks, organize ideas, and improve productivity.
+	<br> Examples of prompts used for content creation, workflow planning, research, and business support.
+    	</p>
+
+    	<div class="chatgpt-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROMPT 1 -->
+
+        <div class="chatgpt-showcase-card">
+
+    	<div class="prompt-label">
+        CHATGPT PROMPT
+    	</div>
+
+    	<h3>
+	Workflow Automation Planning
+    	</h3>
+
+    	<div class="prompt-box">
+
+	<p><strong>Role:</strong> Act as a digital operations and automation consultant.</p>
+	<p><strong>Instructions:</p></strong>
+ 	<p>Design a workflow for managing incoming leads from online forms.</p>
+
+	The process should include lead capture, data validation, lead qualification, CRM record creation, follow-up assignment, and notification to the sales team.
+	<p><strong>Provide:</strong></p>
+	
+	<div class="prompt-req">
+   	1. Workflow steps 
+	</div>
+	<div class="prompt-req">
+    	2. Recommended tools
+	</div>
+	<div class="prompt-req">
+    	3. Automation opportunities
+	</div>
+	<div class="prompt-req">
+    	4. Possible failure points
+	</div>
+	<div class="prompt-req">
+    	5. Expected operational benefits
+	</div>
+
+	<p>Present the workflow in a structured format suitable for an automation project plan.</p>
+	<p><strong>Input:</p></strong>
+	[Provide business type, lead sources, current lead management process, CRM platform, team responsibilities, and existing follow-up procedures here.]
+    	</div>
+
+    	<div class="output-box">
+        <strong>Expected Output:</strong> 
+
+	<div class="output-item">
+        ⚙️ A structured lead management workflow 
+	</div>
+
+	<div class="output-item">
+	⚙️ Recommended automation steps and tools 
+	</div>
+
+	<div class="output-item">
+	⚙️ Identification of potential bottlenecks and failure points
+	</div>
+
+	<div class="output-item">
+	⚙️ A practical workflow blueprint for implementation in n8n, Make, or Zapier
+	</div>
+	</div>
+	</div>
+
+<!--PROMPT 2 -->
+
+        <div class="chatgpt-showcase-card">
+
+    	<div class="prompt-label">
+        CHATGPT PROMPT
+    	</div>
+
+    	<h3>
+	Customer Support Response Assistant
+    	</h3>
+
+    	<div class="prompt-box">
+
+	<p><strong>Role:</strong> Act as a customer support assistant for a small online business. </p>
+	<p><strong>Instructions:</p></strong>
+
+	<p>Create professional responses for the following customer situations:</p>
+
+	<div class="prompt-req">
+	1. Asking about product availability
+	</div>
+	
+	<div class="prompt-req">
+	2. Requesting an order update
+	</div>
+
+	<div class="prompt-req">
+	3. Reporting a problem with an order
+	</div>
+
+	<div class="prompt-req">
+	4. Asking about the refund process
+	</div>
+
+	<div class="prompt-req">
+	5. Requesting additional information
+	</div>
+
+	<p>Keep the responses polite, clear, empathetic, and concise. Do not invent order details, policies, or promises. Use placeholders whenever information is 	missing.</p>
+	<p><strong>Input:</p></strong>
+	[Provide business information, products or services, customer support policies, frequently asked questions, refund policies, and preferred communication tone 	here.]
+	</div>
+
+    	<div class="output-box">
+        <strong>Expected Output:</strong> 
+	<div class="output-item">
+	💬 A reusable customer response library 
+	</div>
+	
+	<div class="output-item">
+	💬 Consistent communication templates 
+	</div>
+
+	<div class="output-item">
+	💬 Professional and empathetic response examples 
+	</div>
+
+	<div class="output-item">
+	💬 Ready-to-customize replies for common inquiries 
+	</div>
+	</div>	
+	</div>
+
+<!-- PROMPT 3 -->
+
+        <div class="chatgpt-showcase-card">
+
+    	<div class="prompt-label">
+        CHATGPT PROMPT
+    	</div>
+
+    	<h3>
+	Business Process Improvement Analysis
+    	</h3>
+
+    	<div class="prompt-box">
+
+	<p><strong>Role:</strong> Act as a business process analyst. </p>
+	<p><strong>Instructions:</p></strong>
+	<p>Analyze this administrative workflow:</p>
+
+	Employees manually receive requests through email, copy the details into spreadsheets, assign tasks through chat, and manually follow up on incomplete requests.
+
+	<p><strong>Identify:</p></strong>
+	<div class="prompt-req">
+	1. Repetitive activities
+	</div>
+
+	<div class="prompt-req">
+	2. Process bottlenecks
+	</div>
+
+	<div class="prompt-req">
+	3. Potential errors
+	</div>
+
+	<div class="prompt-req"> 
+	4. Automation opportunities
+	</div>
+
+	<div class="prompt-req">
+	5. Recommended tools
+	</div>
+
+	<div class="prompt-req">
+	6. Improvements to the workflow
+	</div>
+
+	<p>Present the analysis in a table comparing the current process with a proposed improved process. Include the expected benefits of each recommendation.</p>
+	<p><strong>Input:</p></strong>
+	[Describe the current administrative workflow, tools being used, repetitive tasks, challenges, bottlenecks, and tasks that require manual effort here.]
+	</div>
+
+    	<div class="output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="output-item">
+	📈 Current vs. improved process comparison 
+	</div>
+
+	<div class="output-item">
+	📈 Identified operational inefficiencies
+	</div>
+ 
+	<div class="output-item">
+	📈 Recommended digital tools and automation opportunities
+	</div> 
+
+	<div class="output-item">
+	📈 Process improvement plan
+	</div>
+	</div>
+</div>
+</section>
+
+<!-- ======================================== GOOGLE GEMINI ======================================== -->
+
+	<section id="gemini">
+    	<h2 class="gemini-title">
+	GOOGLE GEMINI
+    	</h2>
+
+	<h2 class="gemini-subtitle">
+	AI-Powered Research & Idea Development
+	</h2>
+
+    	<p class="gemini-intro">
+	An AI assistant used for exploring topics, conducting research, generating ideas, analyzing information, and supporting content development and planning 	activities.
+	</p>
+
+    	<div class="gemini-tagline">
+	Explore Ideas. Discover Insights. Create Possibilities.
+    	</div>
+
+    	<div class="gemini-grid">
+        <div class="gemini-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To assist with research, information exploration, brainstorming, and developing ideas into more structured and useful outputs.
+        </p>
+        </div>
+
+        <div class="gemini-card">
+
+        <h3>Goal</h3>
+        <p>
+	To make research and ideation more efficient while helping transform information and initial concepts into organized insights and practical ideas.
+        </p>
+        </div>
+
+        <div class="gemini-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Supports research summaries, brainstorming outputs, organized information, content ideas, and planning insights that can be used as a starting point for further 	work and development.
+        </p>
+
+        </div>
+   	</div>
+
+</section>
+
+<!-- ======================================== GOOGLE GEMINI SAMPLE SHOWCASE ======================================== -->
+
+	<section id="gemini-showcase">
+    	<h2 class="gemini-title">
+     	GOOGLE GEMINI SAMPLE SHOWCASE
+    	</h2>
+
+    	<p class="gemini-intro">
+	AI-powered research, information analysis, and idea development workflows designed to support efficient exploration and informed decision-making.
+    	</p>
+
+   	<div class="gemini-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROMPT 1 -->
+
+        <div class="gemini-showcase-card">
+
+    	<div class="gemini-prompt-label">
+        GOOGLE GEMINI PROMPT
+    	</div>
+
+    	<h3>
+	Market Research
+    	</h3>
+
+    	<div class="gemini-prompt-box">
+
+	<p><strong>Role:</strong> Act as a market research assistant researching the needs of small businesses that may benefit from virtual assistance and workflow 	automation.
+ 	</p>
+	<p><strong>Instructions:</p></strong>
+	<p>Investigate common challenges related to:</p>
+
+	<div class="gemini-prompt-req">
+	1. Lead management
+	</div>
+
+	<div class="gemini-prompt-req">
+	2. Administrative work 
+	</div>
+
+	<div class="gemini-prompt-req">
+	3. Customer communication 
+	</div>
+
+	<div class="gemini-prompt-req"> 
+	4. Scheduling 
+	</div>
+
+	<div class="gemini-prompt-req">
+	5. Project tracking
+	</div>
+
+	<div class="gemini-prompt-req">
+	6. Document management
+	</div>
+
+	<p>Organize the findings into a research report. Identify recurring problems, possible solutions, digital tools that could help, and opportunities for AI or 	automation.
+	</p>
+	<p>When research sources are available, include links and distinguish verified findings from assumptions.</p>
+	<p><strong>Input:</p></strong>
+	[Specify the target industry, target audience, geographic market, business type, and research focus or questions here.]
+	</div>
+
+    	<div class="gemini-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="gemini-output-item">
+	🔍 Organized market research report
+	</div>
+
+	<div class="gemini-output-item">
+	🔍 Common business pain points
+	</div>
+ 
+	<div class="gemini-output-item">
+	🔍 Potential service opportunities
+	</div> 
+
+	<div class="gemini-output-item">
+	🔍 Recommended digital tools and solutions
+	</div>
+
+	<div class="gemini-output-item">
+	🔍 Research sources when available
+	</div>
+	</div>
+	</div>
+
+<!-- PROMPT 2 -->
+
+        <div class="gemini-showcase-card">
+
+    	<div class="gemini-prompt-label">
+        GOOGLE GEMINI PROMPT
+    	</div>
+
+    	<h3>
+	Content Strategy Development
+    	</h3>
+
+    	<div class="gemini-prompt-box">
+
+	<p><strong>Role:</strong> Act as an AI-powered content strategist.</p>
+	<p><strong>Instructions:</p></strong>
+	<p>Create a content plan for a digital portfolio showcasing AI assistance, virtual assistance, digital operations, and workflow automation.</p>
+
+	<p><strong>Develop 15 content ideas grouped into:</p></strong>
+	<div class="gemini-prompt-req">
+	1. Educational content 
+	</div>
+
+	<div class="gemini-prompt-req">
+	2. Automation demonstrations 
+	</div>
+
+	<div class="gemini-prompt-req">
+	3. AI tool demonstrations 
+	</div>
+
+	<div class="gemini-prompt-req"> 
+	4. Workflow improvement examples
+	</div>
+
+	<div class="gemini-prompt-req">
+	5. Portfolio project showcases
+	</div>
+
+	<p>For each idea, include a title, target audience, content format, key message, and suggested call to action.</p>
+	<p>Make the content professional, practical, and suitable for LinkedIn.</p>
+	<p><strong>Input:</p></strong>
+	[Provide business or portfolio details, services offered, target audience, social media platform, content goals, brand tone, and relevant topics here.]
+	</div>
+
+    	<div class="gemini-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="gemini-output-item">
+	🧠 15 organized content ideas
+	</div>
+
+	<div class="gemini-output-item">
+	🧠 Categorized content strategy
+	</div>
+ 
+	<div class="gemini-output-item">
+	🧠 Suggested post formats
+	</div> 
+
+	<div class="gemini-output-item">
+	🧠 Audience-focused messaging
+	</div>
+
+	<div class="gemini-output-item">
+	🧠 Content publishing plan foundation
+	</div>
+	</div>
+	</div>
+
+<!-- PROMPT 3 -->
+
+        <div class="gemini-showcase-card">
+
+    	<div class="gemini-prompt-label">
+        GOOGLE GEMINI PROMPT
+    	</div>
+
+    	<h3>
+	Digital Tool Comparison
+    	</h3>
+
+    	<div class="gemini-prompt-box">
+
+	<p><strong>Role:</strong> Act as a digital productivity researcher </p>
+	<p><strong>Instructions:</p></strong>
+	<p>Compare the following tools for a small business that needs to manage projects, tasks, communication, and documentation:</p>
+	<p>Notion, Trello, ClickUp, Asana, and Jira.</p>
+
+	<p><strong>Compare them based on:</p></strong>
+	<div class="gemini-prompt-req">
+	1. Ease of use
+	</div>
+
+	<div class="gemini-prompt-req">
+	2. Task management capabilities
+	</div>
+
+	<div class="gemini-prompt-req">
+	3. Collaboration features
+	</div>
+
+	<div class="gemini-prompt-req"> 
+	4. Documentation capabilities
+	</div>
+
+	<div class="gemini-prompt-req">
+	5. Automation and integrations
+	</div>
+
+	<div class="gemini-prompt-req">
+	6. Best use cases
+
+	<p>Create a comparison table and provide recommendations for different types of business workflows. Use current information and sources where research access is 	available.</p>
+	<p><strong>Input:</p></strong>
+	[Provide the business type, team size, primary workflows, project management needs, collaboration requirements, budget considerations, and preferred features 	here.]
+	</div>
+
+    	<div class="gemini-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="gemini-output-item">
+	🛠️ Digital tool comparison matrix
+	</div>
+
+	<div class="gemini-output-item">
+	🛠️ Feature and use-case breakdown
+	</div>
+ 
+	<div class="gemini-output-item">
+	🛠️ Pros and limitations of each tool
+	</div> 
+
+	<div class="gemini-output-item">
+	🛠️ Recommendations based on workflow needs
+	</div>
+	</div>
+
+</div>
+</section>
+   
+<!-- ======================================== MICROSOFT COPILOT ======================================== -->
+
+	<section id="copilot">
+    	<h2 class="copilot-title">
+	MICROSOFT COPILOT
+    	</h2>
+
+	<h2 class="copilot-subtitle">
+	AI-Powered Content & Work Assistance
+	</h2>
+
+    	<p class="copilot-intro">
+	An AI productivity tool used to assist with writing, summarizing, content generation, information organization, and everyday work-related tasks.
+    	</p>
+
+    	<div class="copilot-tagline">
+	Simplify Tasks. Enhance Content. Boost Productivity
+    	</div>
+
+    	<div class="copilot-grid">
+        <div class="copilot-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To support content creation, simplify information processing, and provide AI-assisted support for routine productivity activities.
+        </p>
+        </div>
+
+        <div class="copilot-card">
+
+        <h3>Goal</h3>
+        <p>
+	To make everyday tasks more manageable by improving writing efficiency, simplifying information, and assisting with the creation of clear and organized work 	outputs.    
+        </p>
+        </div>
+
+        <div class="copilot-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Helps produce concise summaries, polished written content, organized information, and useful work materials while supporting a more efficient approach to everyday 	tasks.
+        </p>
+
+        </div>
+   	</div>
+
+</section>
+
+<!-- ======================================== MICROSOFT COPILOT SAMPLE SHOWCASE ======================================== -->
+
+	<section id="copilot-showcase">
+    	<h2 class="copilot-title">
+      	MICROSOFT COPILOT SAMPLE SHOWCASE
+    	</h2>
+
+    	<p class="copilot-intro">
+	AI-powered writing, summarization, and productivity workflows designed to simplify tasks and improve everyday work efficiency.
+    	</p>
+
+   	<div class="copilot-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+
+<!-- PROMPT 1 -->
+
+        <div class="copilot-showcase-card">
+
+    	<div class="copilot-prompt-label">
+        MICROSOFT COPILOT PROMPT
+    	</div>
+
+    	<h3>
+	Email Communication
+    	</h3>
+
+    	<div class="copilot-prompt-box">
+
+	<p><strong>Role:</strong> Act as a professional administrative assistant.</p>
+	<p><strong>Instructions:</p></strong>
+	<p>Draft a follow-up email to a client who submitted an inquiry about our services but has not yet responded to our initial message.</p>
+
+	<p><strong>The email should:</p></strong>
+
+	<div class="copilot-prompt-req">
+	1. Politely reference the previous inquiry
+	</div>
+
+	<div class="copilot-prompt-req">
+	2. Express continued interest in assisting
+	</div>
+
+	<div class="copilot-prompt-req">
+	3. Ask if they have any questions
+	</div>
+
+	<div class="copilot-prompt-req"> 
+	4. Invite them to schedule a consultation
+	</div>
+
+	<div class="copilot-prompt-req">
+	5. Avoid sounding pushy
+	</div>
+
+	<p>Provide a professional subject line and a concise email body with a warm, business-appropriate tone.</p>	
+	<p><strong>Input:</p></strong>
+	[Paste the client's original inquiry, your initial response, the services they asked about, and any relevant follow-up context here.]
+	</div>
+
+    	<div class="copilot-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="copilot-output-item">
+	📧 Professional follow-up email
+	</div>
+
+	<div class="copilot-output-item">
+	📧 Appropriate subject line
+	</div>
+ 
+	<div class="copilot-output-item">
+	📧 Polite and client-friendly tone
+	</div> 
+
+	<div class="copilot-output-item">
+	📧 Ready-to-edit communication draft
+	</div>
+	</div>
+	</div>
+
+
+<!-- PROMPT 2 -->
+
+        <div class="copilot-showcase-card">
+
+    	<div class="copilot-prompt-label">
+        MICROSOFT COPILOT PROMPT
+    	</div>
+
+    	<h3>
+	Meeting Summary & Action Items
+    	</h3>
+
+    	<div class="copilot-prompt-box">
+
+	<p><strong>Role:</strong> Act as a meeting assistant.</p>
+	<p><strong>Instructions:</p></strong>
+	<p>Organize the following meeting notes into a professional meeting summary.</p>
+
+	<p><strong>Create sections for:</p></strong>
+
+	<div class="copilot-prompt-req">
+	1. Meeting overview
+	</div>
+
+	<div class="copilot-prompt-req">
+	2. Main discussion points
+	</div>
+
+	<div class="copilot-prompt-req">
+	3. Decisions made
+	</div>
+
+	<div class="copilot-prompt-req"> 
+	4. Action items
+	</div>
+
+	<div class="copilot-prompt-req">
+	5. Assigned owners
+	</div>
+	
+	<div class="copilot-prompt-req">
+	6. Deadlines 
+	</div>
+	
+	<div class="copilot-prompt-req">
+	7. Follow-up items
+	</div>
+
+	<p>Keep the summary concise and easy to scan. Do not assume missing deadlines, decisions, or responsibilities.</p>
+	<p><strong>Input:</p></strong>
+	[Paste meeting notes here]
+	</div>
+
+    	<div class="copilot-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="copilot-output-item">
+	📋 Structured meeting summary
+	</div>
+
+	<div class="copilot-output-item">
+	📋 Clearly identified decisions
+	</div>
+ 
+	<div class="copilot-output-item">
+	📋 Action-item list
+	</div> 
+
+	<div class="copilot-output-item">
+	📋 Assigned responsibilities and deadlines where provided
+	</div>
+
+	<div class="copilot-output-item">
+	📋 Organized follow-up checklist
+	</div>
+	</div>
+	</div>
+
+
+<!-- PROMPT 3 -->
+
+        <div class="copilot-showcase-card">
+
+    	<div class="copilot-prompt-label">
+        MICROSOFT COPILOT PROMPT
+    	</div>
+
+    	<h3>
+	Financial Summary & Expense Review
+    	</h3>
+
+    	<div class="copilot-prompt-box">
+
+	<p><strong>Role:</strong> Act as a business administrative and financial reporting assistant.</p>
+	<p><strong>Instructions:</p></strong>
+	<p>Review the provided expense or financial records and prepare a clear summary for management.</p>
+
+	<p><strong>Analyze the data and:</p></strong>
+
+	<div class="copilot-prompt-req">
+	1. Categorize expenses by type.
+	</div>
+
+	<div class="copilot-prompt-req">
+	2. Calculate totals for each category.
+	</div>
+
+	<div class="copilot-prompt-req">
+	3. Identify the highest and lowest expense categories.
+	</div>
+
+	<div class="copilot-prompt-req"> 
+	4. Highlight unusual entries or possible duplicate transactions for review.
+	</div>
+
+	<div class="copilot-prompt-req">
+	5. Summarize the overall spending pattern.
+	</div>
+	
+	<div class="copilot-prompt-req">
+	6. Recommend practical cost-monitoring improvements.
+	</div>
+	
+	<p>Present the results in an organized table followed by a concise summary. Do not assume missing values or treat suspected duplicates as confirmed without verification. </p>
+	
+	<p><strong>Input:</p></strong>
+	[Paste expense data or provide spreadsheet here]
+	</div>
+
+    	<div class="copilot-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="copilot-output-item">
+	📊 Categorized expense summary
+	</div>
+
+	<div class="copilot-output-item">
+	📊 Expense totals and key comparisons
+	</div>
+ 
+	<div class="copilot-output-item">
+	📊 Potential duplicate or unusual transactions flagged for review
+	</div> 
+
+	<div class="copilot-output-item">
+	📊 Management-friendly financial summary
+	</div>
+
+	<div class="copilot-output-item">
+	📊 Recommendations for expense monitoring
+	</div>
+	</div>
+	</div>
+
+</div>
+</section>
+
+<!-- ======================================== CLAUDE ======================================== -->
+
+	<section id="claude">
+    	<h2 class="claude-title">
+	CLAUDE
+    	</h2>
+
+	<h2 class="claude-subtitle">
+	AI Writing, Analysis & Documentation Assistant
+	</h2>
+
+    	<p class="claude-intro">
+	An AI assistant used for drafting and refining written content, organizing information, analyzing text, developing documentation, and structuring ideas into clear 	and coherent outputs.
+    	</p>
+
+    	<div class="claude-tagline">
+	Think Clearly. Write Effectively. Organize Better.
+    	</div>
+
+    	<div class="claude-grid">
+        <div class="claude-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To support writing, information organization, content refinement, documentation, and structured thinking through AI-assisted collaboration.
+        </p>
+        </div>
+
+        <div class="claude-card">
+
+        <h3>Goal</h3>
+        <p>
+	To improve clarity, structure, and consistency in written outputs while making content development and documentation more efficient.
+        </p>
+        </div>
+
+        <div class="claude-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Helps transform rough ideas and information into structured documents, refined drafts, organized notes, clear explanations, and well-presented written materials.        	</p>
+
+        </div>
+   	</div>
+
+</section>
+
+<!-- ======================================== CLAUDE SAMPLE SHOWCASE ======================================== -->
+
+	<section id="claude-showcase">
+    	<h2 class="claude-title">
+       	CLAUDE SAMPLE SHOWCASE
+    	</h2>
+
+    	<p class="claude-intro">
+	AI-powered writing, documentation, and information-structuring workflows designed to create clear, organized, and refined work outputs.
+	</p>
+
+   	<div class="claude-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+
+<!-- PROMPT 1-->
+
+        <div class="claude-showcase-card">
+
+    	<div class="claude-prompt-label">
+        CLAUDE PROMPT
+    	</div>
+
+    	<h3>
+	Standard Operating Procedure (SOP) Creation
+    	</h3>
+
+    	<div class="claude-prompt-box">
+
+	<p><strong>Role:</strong> Act as a business procecumentatioss don specialist.</p>
+	<p><strong>Instructions:</p></strong>
+	<p>Create a professional Standard Operating Procedure (SOP) based on the process information provided.</p>
+
+	<p><strong>The SOP should include:</p></strong>
+
+	<div class="claude-prompt-req">
+	1. SOP title
+	</div>
+
+	<div class="claude-prompt-req">
+	2. Purpose
+	</div>
+
+	<div class="claude-prompt-req">
+	3. Scope
+	</div>
+
+	<div class="claude-prompt-req"> 
+	4. Roles and responsibilities
+	</div>
+
+	<div class="claude-prompt-req">
+	5. Required tools and resources
+	</div>
+	
+	<div class="claude-prompt-req">
+	6. Step-by-step procedures
+	</div>
+	
+	<div class="claude-prompt-req">
+	7. Exceptions and troubleshooting
+	</div>
+	
+	<div class="claude-prompt-req">
+	8. Escalation procedures
+	</div>
+
+	<div class="claude-prompt-req">
+	9. Quality control checklist
+	</div>
+
+
+	<p>Use clear, structured language that a new team member can easily follow. Make the instructions practical and specific. Identify missing information instead of 	inventing procedures.</p>
+
+	<p><strong>Input:</p></strong>
+	[Paste process details, workflow, or existing instructions here]
+	</div>
+
+    	<div class="claude-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="claude-output-item">
+	📝 Complete and structured SOP
+	</div>
+
+	<div class="claude-output-item">
+	📝 Clear step-by-step instructions
+	</div>
+ 
+	<div class="claude-output-item">
+	📝 Defined roles and responsibilities
+	</div> 
+
+	<div class="claude-output-item">
+	📝 Exception-handling and escalation guidance
+	</div>
+
+	<div class="claude-output-item">
+	📝 Qaulity control checklist
+	</div>
+	</div>
+	</div>
+
+
+
+<!-- PROMPT 2 -->
+
+        <div class="claude-showcase-card">
+
+    	<div class="claude-prompt-label">
+        CLAUDE PROMPT
+    	</div>
+
+    	<h3>
+	Workflow Analysis & Process Improvement
+    	</h3>
+
+    	<div class="claude-prompt-box">
+
+	<p><strong>Role:</strong> Act as a business operations and process improvement consultant.</p>
+
+	<p><strong>Instructions:</p></strong>
+	<p>Analyze the workflow provided to evaluate its efficiency, reliability, and clarity.</p>
+
+	<p><strong>Your analysis should:</p></strong>
+
+	<div class="claude-prompt-req">
+	1. Identify repetitive manual tasks.
+	</div>
+
+	<div class="claude-prompt-req">
+	2. Highlight bottlenecks and unnecessary steps.
+	</div>
+
+	<div class="claude-prompt-req">
+	3. Identify possible errors, delays, and process gaps.
+	</div>
+
+	<div class="claude-prompt-req"> 
+	4. Identify tasks suitable for automation.
+	</div>
+
+	<div class="claude-prompt-req">
+	5. Compare the current process with an improved workflow.
+	</div>
+	
+	<div class="claude-prompt-req">
+	6. Recommend suitable digital tools or automation solutions.
+	</div>
+	
+	<div class="claude-prompt-req">
+	7. Suggest measurable KPIs for monitoring improvement.
+	</div>
+
+	<p>Present the analysis in a structured format with actionable recommendations. Prioritize improvements based on practicality and potential business impact.</p>
+
+	<p><strong>Input:</p></strong>
+	[Paste current workflow or process description here]
+	</div>
+
+    	<div class="claude-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="claude-output-item">
+	⚙️ Current workflow assessment
+	</div>
+
+	<div class="claude-output-item">
+	⚙️ Identified bottlenecks and process gaps
+	</div>
+ 
+	<div class="claude-output-item">
+	⚙️ Current versus improved process comparison
+	</div> 
+
+	<div class="claude-output-item">
+	⚙️ Recommended automation opportunities
+	</div>
+
+	<div class="claude-output-item">
+	⚙️ Suggested tools and measurable KPIs
+	</div>
+
+	<div class="claude-output-item">
+	⚙️ Prioritized improvement plan
+	</div>
+	</div>
+	</div>
+
+
+<!-- PROMPT 3 -->
+
+        <div class="claude-showcase-card">
+
+    	<div class="claude-prompt-label">
+        CLAUDE PROMPT
+    	</div>
+
+    	<h3>
+	Business Document Review & Refinement
+    	</h3>
+
+    	<div class="claude-prompt-box">
+
+	<p><strong>Role:</strong> Act as a professional business document editor and reviewer.</p>
+
+	<p><strong>Instructions:</p></strong>
+
+	<p>Review the provided business document and improve its clarity, organization, consistency, completeness, and professional tone.</p>
+
+	<p><strong>Review the document for:</p></strong>
+
+	<div class="claude-prompt-req">
+	1. Grammar, spelling, and sentence clarity.
+	</div>
+
+	<div class="claude-prompt-req">
+	2. Structure, formatting, and readability.
+	</div>
+
+	<div class="claude-prompt-req">
+	3. Repetition and unnecessary wording.
+	</div>
+
+	<div class="claude-prompt-req"> 
+	4. Ambiguous or unclear statements.
+	</div>
+
+	<div class="claude-prompt-req">
+	5. Missing information or incomplete sections.
+	</div>
+	
+	<div class="claude-prompt-req">
+	6. Unsupported claims or inconsistencies.
+	</div>
+	
+	<p>Rewrite the document while preserving its original meaning and factual information. Do not introduce unverified facts or change the intended message.</p>
+	<p>After the revised version, provide a brief review explaining the key improvements and any items that require confirmation.</p>
+
+	<p><strong>Input:</p></strong>
+	[Paste document, proposal, report, or draft here]
+	</div>
+
+    	<div class="claude-output-box">
+        <p><strong>Expected Output:</strong></p>
+	<div class="claude-output-item">
+	⚙️ Revised professional document
+	</div>
+
+	<div class="claude-output-item">
+	⚙️ Improved clarity and organization
+	</div>
+ 
+	<div class="claude-output-item">
+	⚙️ Consistent tone and formatting
+	</div> 
+
+	<div class="claude-output-item">
+	⚙️ Identified gaps or ambiguities
+	</div>
+
+	<div class="claude-output-item">
+	⚙️ Brief revision summary and recommendations
+	</div>
+	</div>
+	</div>
+
+</div>
+</section>
+
+</body>
+</html>

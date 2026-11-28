@@ -1,0 +1,2345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Cortevez Innovations</title>
+
+    <style>
+
+/* ======================================== GLOBAL ======================================== */
+
+body{
+
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    color:white;
+    background:url('background.png');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+section{
+
+    padding:80px 10%;
+}
+
+.section-title{
+
+    text-align:center;
+    font-size:2.5rem;
+    color:#FFE44D;
+    text-transform:uppercase;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/*========================================= WORKFLOW =========================================*/
+
+.workflow-image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.workflow-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* ======================================== NAVIGATION ======================================== */
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 25px;
+    background:rgba(12, 27, 59, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.brand{
+
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    position:relative;
+    flex-shrink:0;
+    background:linear-gradient(
+        180deg,
+        #FFF8C6,
+        #FFD700,
+        #FFBC00
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 5px rgba(255,215,0,.3);
+}
+
+.brand::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:100%;
+    height:2px;
+    background:#FFD700;
+    box-shadow:
+    0 0 10px #FFD700,
+    0 0 20px #FFD700;
+}
+
+nav ul{
+
+    display:flex;
+    gap:15px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    transition:all .3s ease;
+    font-size:0.95rem;
+    white-space:nowrap;
+}
+
+nav a:hover{
+
+    color:#FFD700;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+    transform:translateY(-2px);
+}
+
+.active-nav{  
+    color:#FFD700 !important;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+}
+
+/*===================================== HERO ================================*/
+
+.hero{
+
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-video{
+
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-content{
+
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    z-index:2;
+    width:90%;
+}
+
+.hero-logo{
+
+    width:350px;
+    max-width:90%;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 20px gold);
+}
+
+.hero h1{
+
+    font-size:3.8rem;
+    color:white;
+    margin-bottom:10px;
+}
+
+.hero h2{
+
+    color:#FFD700;
+    font-weight:500;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+
+    background:linear-gradient(
+    45deg,
+    #FFD700,
+    #FFB800
+    );
+
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-btn:hover{
+    transform:scale(1.05);
+}
+
+/* ======================================== COMMUNICATION & SCHEDULING DESCRIPTIONS ======================================== */
+
+.jotform-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.jotform-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.jotform-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.tally-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.tally-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.tally-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+
+.airtable-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.airtable-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.airtable-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.slack-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.slack-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.slack-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.calendly-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.calendly-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.calendly-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+/* ======================================== JOTFORM GLOW ======================================== */
+
+.jotform-title{
+
+    text-align:center;
+    color:#4DA6FF;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #0099FF,
+        0 0 20px rgba(0,153,255,.6),
+        0 0 40px rgba(0,153,255,.3);
+}
+
+/* ======================================== TALLY GLOW ======================================== */
+
+.tally-title{
+
+    text-align:center;
+    color:#7CFF8A;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #22C55E,
+        0 0 20px rgba(34,197,94,.6),
+        0 0 40px rgba(34,197,94,.3);
+}
+
+/* ======================================== AIRTABLE GLOW ======================================== */
+
+.airtable-title{
+
+    text-align:center;
+    color:#C084FC;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #A855F7,
+        0 0 20px rgba(168,85,247,.6),
+        0 0 40px rgba(168,85,247,.3);
+}
+
+/* ======================================== SLACK GLOW ======================================== */
+
+.slack-title{
+
+    text-align:center;
+    color:#FF9AEF;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #E01E5A,
+        0 0 20px rgba(224,30,90,.6),
+        0 0 40px rgba(224,30,90,.3);
+}
+
+/* ==================================== CALENDLY GLOW ======================================= */
+
+.calendly-title{
+
+    color:#E2E8F0;
+    text-align:center;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #94A3B8,
+        0 0 20px rgba(148,163,184,.6),
+        0 0 40px rgba(148,163,184,.3);
+}
+
+
+/* ======================================== JOTFORM PURPOSE GOAL OUTCOME ======================================== */
+
+.jotform-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+
+}
+
+.jotform-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    transition:all .3s ease;
+
+}
+
+.jotform-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #0099FF,
+        0 0 20px rgba(0,153,255,.6),
+        0 0 40px rgba(0,153,255,.3);
+}
+
+/* ======================================== TALLY PURPOSE GOAL OUTCOME ======================================== */
+
+.tally-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.tally-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.tally-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #22C55E,
+        0 0 20px rgba(34,197,94,.6),
+        0 0 40px rgba(34,197,94,.3);
+
+}
+
+/* ======================================== AIRTABLE PURPOSE GOAL OUTCOME ======================================== */
+
+.airtable-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.airtable-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.airtable-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #A855F7,
+        0 0 20px rgba(168,85,247,.6),
+        0 0 40px rgba(168,85,247,.3);
+
+}
+
+/* ======================================== SLACK PURPOSE GOAL OUTCOME ======================================== */
+
+.slack-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.slack-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.slack-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #E01E5A,
+        0 0 20px rgba(224,30,90,.6),
+        0 0 40px rgba(224,30,90,.3);
+
+}
+
+/* ======================================== CALENDLY PURPOSE GOAL OUTCOME ========================================= */
+
+.calendly-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.calendly-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.calendly-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #94A3B8,
+        0 0 20px rgba(148,163,184,.6),
+        0 0 40px rgba(148,163,184,.3);
+
+}
+
+/* ======================================== JOTFORM SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.jotform-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+   
+}
+
+.jotform-card:hover{
+
+   transform:translateY(-8px);
+   box-shadow:
+        0 0 10px #0099FF,
+        0 0 20px rgba(0,153,255,.6),
+        0 0 40px rgba(0,153,255,.3);
+}
+
+.jotform-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+
+}
+
+.jotform-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+
+/* ======================================== TALLY SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.tally-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:center;
+    transition:.3s ease;
+    padding:30px;
+}
+
+.tally-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #22C55E,
+        0 0 20px rgba(34,197,94,.6),
+        0 0 40px rgba(34,197,94,.3);
+}
+
+.tally-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.tally-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+
+/* ======================================== AIRTABLE SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.airtable-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:center;
+    transition:.3s ease;
+    padding:30px;
+}
+
+.airtable-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #A855F7,
+        0 0 20px rgba(168,85,247,.6),
+        0 0 40px rgba(168,85,247,.3);
+
+}
+
+.airtable-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+
+.airtable-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+/* ======================================== SLACK SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.slack-card{
+
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:center;
+    transition:.3s ease;
+    padding:30px;
+}
+
+.slack-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 0 10px #E01E5A,
+        0 0 20px rgba(224,30,90,.6),
+        0 0 40px rgba(224,30,90,.3);
+
+}
+
+.slack-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+
+}
+
+.slack-card h3{
+
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+/* ======================================== CALENDLY SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.calendly-card{
+
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    text-align:center;
+    transition:.3s ease;
+    padding:30px;
+}
+
+.calendly-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 0 10px #94A3B8,
+        0 0 20px rgba(148,163,184,.6),
+        0 0 40px rgba(148,163,184,.3);
+}
+
+.calendly-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+
+}
+
+.calendly-card h3{
+
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+/* ======================================== POPUP ======================================== */
+
+.modal{
+
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    z-index:9999;
+}
+
+.modal-content{
+
+    background:#08132f;
+    width:80%;
+    max-width:1000px;
+    max-height:85vh;
+    overflow-y:auto;
+    margin:50px auto;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.close{
+
+    float:right;
+    font-size:35px;
+    cursor:pointer;
+}
+
+/* ======================================== MOBILE ======================================== */
+
+	@media(max-width:768px){
+
+    	.showcase-grid,
+    	.zapier-grid,
+    	.phase-grid{
+        grid-template-columns:1fr;
+}
+}
+	</style>
+	<body>
+
+<!-- ======================================== NAVIGATION ======================================== -->
+
+	<nav>
+
+    	<div class="brand">
+        LA CORTEVEZ<br> INNOVATIONS
+    	</div>
+
+   	<ul>
+        <li><a href="Portfolio_Cortez_2026.html">Home</a></li>
+        <li><a href="automation.html">Automation</a></li>
+        <li><a href="crm&finance.html">CRM &<br> Finance</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="communication.html" class="active-nav">Communication</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="productivity.html">Productivity</a></li>
+    	</ul>
+
+	</nav>
+
+<!-- ======================================== HERO SECTION ======================================== -->
+
+	<section class="hero">
+
+    	<video autoplay
+           muted
+           loop
+           playsinline
+           class="hero-video">
+
+        <source src="COMMUNICATION HERO.mp4" type="video/mp4">
+
+    	</video> 
+    	</div>
+	</section>
+
+<!-- ======================================== JOTFORM SECTION ======================================== -->
+
+	<section id="jotform">
+    	<h3 class="jotform-title">
+	JOTFORM
+    	</h3>
+	
+	<h2 class="jotform-subtitle">
+	Smart Forms & Structured Information Collection
+	</h2>
+
+   	<p class="jotform-intro">
+	A self-directed project showcasing the creation of structured digital forms for business inquiries, client onboarding, information collection, and administrative processes. 	Designed to simplify data gathering, improve submission consistency, and create a smoother experience for both businesses and their clients.
+	</p>
+
+    	<div class="jotform-tagline">
+	Collect Information. Simplify Processes. Improve Efficiency.
+	</div>
+
+    	<div class="jotform-grid">
+        <div class="jotform-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To create user-friendly forms that collect accurate, organized information while reducing manual data gathering. </p>
+        </div>
+
+        <div class="jotform-card">
+
+        <h3>Goal</h3>
+        <p>
+	To simplify information collection, improve data accuracy, and make submitted responses easier to manage and process. </p>
+        </div>
+
+        <div class="jotform-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Demonstrated the ability to build structured forms with organized fields, clear questions, and a streamlined submission experience for business use.  </p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== JOTFORM SAMPLE SHOWCASE =========================== -->
+
+    	<section id="jotform-showcase">
+	<h2 class="jotform-title">
+	JOTFORM SAMPLE SHOWCASE
+	</h2>
+
+	<p class="jotform-intro">
+	Self-directed projects designed to simplify information collection, improve submission accuracy, and create organized data capture systems for business operations. </p>
+
+    	<div class="jotform-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="jotform-card">
+        <img src="jform1.png" alt="Forms">
+
+        <h3>
+	Client Inquiry Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jform1Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+<!-- PROJECT 2 -->
+
+        <div class="jotform-card">
+        <img src="jform2.png" alt="Forms">
+
+        <h3>
+	Client Intake Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jform2Modal')">
+        View Project →
+        </button>
+        </div>
+	
+
+<!-- PROJECT 3 -->
+
+        <div class="jotform-card">
+        <img src="jform3.png" alt="Forms">
+
+        <h3>
+	Client Inquiry Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jform3Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+
+<!-- PROJECT 4 -->
+
+        <div class="jotform-card">
+        <img src="jform4.png" alt="Forms">
+
+        <h3>
+	Client Inquiry Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jform4Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+<!-- PROJECT 5 -->
+
+        <div class="jotform-card">
+        <img src="jform5.png" alt="Forms">
+
+        <h3>
+	Client Workflow Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jform5Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+<!-- PROJECT 6 -->
+
+        <div class="jotform-card">
+        <img src="jform6.png" alt="Forms">
+
+        <h3>
+	Registration Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jform6Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+
+<!-- PROJECT 7 -->
+
+        <div class="jotform-card">
+        <img src="jcrm1.png" alt="CRM">
+
+        <h3>
+	CRM Template
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jcrm1Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+
+<!-- PROJECT 8 -->
+
+        <div class="jotform-card">
+        <img src="jcrm2.png" alt="CRM">
+
+        <h3>
+	CRM Team Template
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jcrm2Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="jotform-card">
+        <img src="jdeal1.png" alt="Deals">
+
+        <h3>
+	Deals Template
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jdeal1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="jotform-card">
+        <img src="jlead1.png" alt="Leads">
+
+        <h3>
+	Lead Tracking Template
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jlead1Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+<!-- PROJECT 11 -->
+
+        <div class="jotform-card">
+        <img src="jonboarding1.png" alt="Client Onboarding">
+
+        <h3>
+	Customer Onboarding Template
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jonboarding1Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+<!-- PROJECT 12 -->
+
+        <div class="jotform-card">
+        <img src="jautomation1.png" alt="Automations">
+
+        <h3>
+	Client Intake Automation 
+        </h3>
+
+        <button class="view-btn" onclick="openModal('jautomation1Modal')">
+        View Project →
+        </button>
+        </div>
+
+
+</div>
+</section>
+
+<!-- ======================================== TALLY SECTION ======================================== -->
+
+	<section id="tally">
+    	<h3 class="tally-title">
+	TALLY
+    	</h3>
+	
+	<h2 class="tally-subtitle">
+	Simplified Client Intake & Form Experience
+	</h2>
+
+   	<p class="tally-intro">
+	A self-directed project exploring Tally's form-building capabilities to create clean, simple, and user-friendly intake forms. Focused on gathering client information, organizing 	responses, and designing a straightforward submission experience that minimizes friction and unnecessary complexity.	</p>
+
+    	<div class="tally-tagline">
+	Make Data Collection Simple and Seamless.
+    	</div>
+
+    	<div class="tally-grid">
+        <div class="tally-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To design accessible and easy-to-complete forms for client intake, business inquiries, and information gathering.        
+	</p>
+        </div>
+
+        <div class="tally-card">
+
+        <h3>Goal</h3>
+        <p>
+	To create a smooth form experience that encourages completion while collecting the essential information businesses need.
+	</p>
+        </div>
+
+        <div class="tally-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Demonstrated the ability to design streamlined digital forms with clear questions, logical structure, and an intuitive user experience.
+	</p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== TALLY SAMPLE SHOWCASE =========================== -->
+
+    	<section id="tally-showcase">
+	<h2 class="tally-title">
+	TALLY SAMPLE SHOWCASE
+	</h2>
+
+	<p class="tally-intro">
+	Self-directed projects designed to simplify client intake, improve form completion experiences, and organize information gathering for business processes.
+    	</p>
+
+    	<div class="tally-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="tally-card">
+        <img src="tally1.png" alt="Forms">
+
+        <h3>
+	Consultation Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('tally1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="tally-card">
+        <img src="tally2.png" alt="Forms">
+
+        <h3>
+	Lead Capture Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('tally2Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="tally-card">
+        <img src="tally3.png" alt="Forms">
+
+        <h3>
+	Lead Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('tally3Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="tally-card">
+        <img src="tally4.png" alt="Forms">
+
+        <h3>
+	Lead Intake Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('tally4Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="tally-card">
+        <img src="tally5.png" alt="Forms">
+
+        <h3>
+	Data Entry Form
+        </h3>
+
+        <button class="view-btn" onclick="openModal('tally5Modal')">
+        View Project →
+        </button>
+        </div>
+
+</div>
+</section>
+
+<!-- ======================================== AIRTABLE SECTION ======================================== -->
+
+	<section id="airtable">
+    	<h3 class="airtable-title">
+	AIRTABLE
+    	</h3>
+	
+	<h2 class="airtable-subtitle">
+	Structured Data & Business Workflow Management
+	</h2>
+
+   	<p class="airtable-intro">
+	A self-directed project demonstrating how Airtable can be used to organize business information, manage records, track activities, and create structured databases. Designed to 	provide a centralized workspace where information can be easily accessed, updated, filtered, and monitored.
+    	</p>
+
+    	<div class="airtable-tagline">
+	Organize Data. Track Progress. Stay in Control.
+    	</div>
+
+    	<div class="airtable-grid">
+        <div class="airtable-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To create organized, centralized databases that make business information easier to manage, retrieve, and maintain.
+        </p>
+        </div>
+
+        <div class="airtable-card">
+
+        <h3>Goal</h3>
+        <p>
+	To improve visibility, organization, and tracking of business records through structured data management.
+        </p>
+        </div>
+
+        <div class="airtable-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Demonstrated the ability to build organized databases, structure records and fields, manage information, and create practical tracking systems for operational use.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== AIRTABLE SAMPLE SHOWCASE =========================== -->
+
+    	<section id="airtable-showcase">
+	<h2 class="airtable-title">
+	AIRTABLE SAMPLE SHOWCASE
+	</h2>
+
+	<p class="airtable-intro">
+	Self-directed projects designed to centralize business information, improve record organization, streamline tracking, and create structured systems for operational visibility.    	</p>
+
+    	<div class="airtable-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="airtable-card">
+        <img src="xerobill1.png" alt="Bills"> 
+
+        <h3>
+	Bills
+        </h3>
+
+        <button class="view-btn" onclick="openModal('xerobill1Modal')">
+        View Project →
+        </button>
+        </div>
+
+</div>
+</section>
+
+<!-- ======================================== SLACK SECTION ======================================== -->
+
+	<section id="slack">
+    	<h3 class="slack-title">
+	SLACK
+    	</h3>
+	
+	<h2 class="slack-subtitle">
+	Organized Team Communication & Collaboration
+	</h2>
+
+   	<p class="paypal-intro">
+	A self-directed project exploring Slack's communication and collaboration capabilities for business operations. Focused on organizing team conversations, creating dedicated 	communication channels, coordinating updates, and keeping important information accessible to the appropriate team members.
+    	</p>
+
+    	<div class="slack-tagline">
+	Connect Conversations. Coordinate Work. Keep Teams Aligned.
+    	</div>
+
+    	<div class="slack-grid">
+        <div class="slack-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To create a more organized communication environment where business discussions, updates, and collaboration can be managed efficiently.
+        </p>
+        </div>
+
+        <div class="slack-card">
+
+        <h3>Goal</h3>
+        <p>
+	To improve communication flow, reduce scattered conversations, and make team coordination more organized and accessible.
+        </p>
+        </div>
+
+        <div class="slack-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Demonstrated the ability to structure communication channels, organize team discussions, share updates, and support collaborative workflows using a centralized communication 	platform.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== SLACK SAMPLE SHOWCASE =========================== -->
+
+    	<section id="slack-showcase">
+	<h2 class="slack-title">
+	SLACK SAMPLE SHOWCASE
+	</h2>
+
+	<p class="slack-intro">
+	Self-directed projects designed to organize team communication, improve collaboration, centralize updates, and support smoother coordination across business activities.    	</p>
+
+    	<div class="slack-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="slack-card">
+        <img src="slack1.png" alt="Channel">
+
+        <h3>
+       	Client Journey Update
+        </h3>
+
+        <button class="view-btn" onclick="openModal('slack1Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 2 -->
+
+        <div class="slack-card">
+        <img src="slack2.png" alt="Channel">
+
+        <h3>
+       	Customer Support Draft Update
+        </h3>
+
+        <button class="view-btn" onclick="openModal('slack2Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 3 -->
+
+        <div class="slack-card">
+        <img src="slack3.png" alt="Channel">
+
+        <h3>
+       	Hot Lead Alert
+        </h3>
+
+        <button class="view-btn" onclick="openModal('slack3Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 4 -->
+
+        <div class="slack-card">
+        <img src="slack4.png" alt="Channel">
+
+        <h3>
+       	New SOP Generated Update
+        </h3>
+
+        <button class="view-btn" onclick="openModal('slack4Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="slack-card">
+        <img src="slack5.png" alt="Channel">
+
+        <h3>
+       	Project Status & Risk Report
+        </h3>
+
+        <button class="view-btn" onclick="openModal('slack5Modal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 6 -->
+
+        <div class="slack-card">
+        <img src="slack6.png" alt="Channel">
+
+        <h3>
+       	AI Report Generated Update
+        </h3>
+
+        <button class="view-btn" onclick="openModal('slack6Modal')">
+        View Project →
+        </button>
+        </div>
+	
+
+
+</div>
+</section>
+
+
+
+<!-- ======================================== CALENDLY SECTION ======================================== -->
+
+	<section id="calendly">
+    	<h3 class="calendly-title">
+	CALENDLY
+    	</h3>
+	
+	<h2 class="calendly-subtitle">
+	Smart Scheduling & Appointment Management
+	</h2>
+
+   	<p class="calendly-intro">
+	A self-directed project demonstrating Calendly's scheduling capabilities for consultations, meetings, and appointments. Focused on simplifying booking, defining availability, 	providing convenient scheduling options, and making appointment coordination easier for both businesses and clients.
+    	</p>
+
+    	<div class="calendly-tagline">
+	Simplify Scheduling. Eliminate Back-and-Forth.
+    	</div>
+
+    	<div class="calendly-grid">
+        <div class="calendly-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To simplify appointment scheduling and reduce the manual effort involved in coordinating meeting times.
+        </p>
+        </div>
+
+        <div class="calendly-card">
+
+        <h3>Goal</h3>
+        <p>
+	To create a convenient booking experience that allows clients to schedule appointments based on available time slots while improving scheduling organization.
+        </p>
+        </div>
+
+        <div class="calendly-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Demonstrated the ability to configure scheduling availability, create booking options, organize appointment settings, and establish a streamlined scheduling experience.        	</p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== CALENDLY SAMPLE SHOWCASE =========================== -->
+
+    	<section id="calendly-showcase">
+	<h2 class="calendly-title">
+	CALENDLY SAMPLE SHOWCASE
+	</h2>
+
+	<p class="calendly-intro">
+	Self-directed projects designed to simplify appointment booking, reduce scheduling back-and-forth, improve time coordination, and create smoother client scheduling experiences.    	</p>
+
+    	<div class="calendly-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="calendly-card">
+        <img src="scheduling1.png" alt="Scheduling">
+
+        <h3>
+       	Weekly Check-In Call
+        </h3>
+
+        <button class="view-btn" onclick="openModal('scheduling1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="calendly-card">
+        <img src="scheduling2.png" alt="Scheduling">
+
+        <h3>
+       	Scheduling Event Types
+        </h3>
+
+        <button class="view-btn" onclick="openModal('scheduling2Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="calendly-card">
+        <img src="scheduling3.png" alt="Scheduling">
+
+        <h3>
+       	Project Deadline Reminder
+        </h3>
+
+        <button class="view-btn" onclick="openModal('scheduling3Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="calendly-card">
+        <img src="scheduling4.png" alt="Scheduling">
+
+        <h3>
+       	Weekly Hours
+        </h3>
+
+        <button class="view-btn" onclick="openModal('scheduling4Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="calendly-card">
+        <img src="scheduling5.png" alt="Scheduling">
+
+        <h3>
+       	Client Follow-Up Emails
+        </h3>
+
+        <button class="view-btn" onclick="openModal('scheduling5Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="calendly-card">
+        <img src="cmeeting1.png" alt="Meetings">
+
+        <h3>
+       	Meetings
+        </h3>
+
+        <button class="view-btn" onclick="openModal('cmeeting1Modal')">
+        View Project →
+        </button>
+        </div>
+	
+
+	
+</div>
+</section>
+
+
+<!-- ======================================== JOTFORM MODAL ======================================== -->
+
+<!-- PROJECT 1 -->
+
+	<div id="jform1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jform1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jform1.png" alt="Forms"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 2 -->
+
+	<div id="jform2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jform2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jform2.png" alt="Forms"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 3 -->
+
+	<div id="jform3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jform3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jform3.png" alt="Forms"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 4 -->
+
+	<div id="jform4Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jform4Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jform4.png" alt="Forms"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 5 -->
+
+	<div id="jform5Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jform5Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jform5.png" alt="Forms"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 6 -->
+
+	<div id="jform6Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jform6Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jform6.png" alt="Forms"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 7 -->
+
+	<div id="jcrm1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jcrm1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jcrm1.png" alt="CRM"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (CRM)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 8 -->
+
+	<div id="jcrm2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jcrm2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jcrm2.png" alt="CRM"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (CRM)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 9 -->
+
+	<div id="jdeal1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jdeal1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jdeal1.png" alt="Deals"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Deals)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 10 -->
+
+	<div id="jlead1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jlead1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jlead1.png" alt="Leads"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Leads)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 11 -->
+
+	<div id="jonboarding1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jonboarding1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jonboarding1.png" alt="Client Onboarding"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Client Onboarding)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 12 -->
+
+	<div id="jautomation1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('jautomation1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="jautomation1.png" alt="Automations"> 
+	</div>
+
+        <h2 class="jotform-title">
+	Jotform (Automations)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- ================================== TALLY MODAL ================================ -->
+
+<!-- PROJECT 1 -->
+
+	<div id="tally1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('tally1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="tally1.png" alt="Forms"> 
+	</div>
+
+        <h2 class="tally-title">
+	TALLY (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 2 -->
+
+	<div id="tally2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('tally2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="tally2.png" alt="Forms"> 
+	</div>
+
+        <h2 class="tally-title">
+	TALLY (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 3 -->
+
+	<div id="tally3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('tally3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="tally3.png" alt="Forms"> 
+	</div>
+
+        <h2 class="tally-title">
+	TALLY (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 4 -->
+
+	<div id="tally4Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('tally4Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="tally4.png" alt="Forms"> 
+	</div>
+
+        <h2 class="tally-title">
+	TALLY (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 5 -->
+
+	<div id="tally5Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('tally5Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="tally5.png" alt="Forms"> 
+	</div>
+
+        <h2 class="tally-title">
+	TALLY (Forms)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- ================================ AIRTABLE MODAL ================================= -->
+
+<!-- PROJECT 1 -->
+
+	<div id="xerobill1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('xerobill1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="xerobill1.png" alt="Bills">
+	</div>
+
+        <h2 class="xero-title">
+	Xero (Bills)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- ================================== SLACK MODAL =================================== -->
+
+<!-- PROJECT 1 -->
+
+	<div id="slack1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('slack1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="slack1.png" alt="Channel">
+	</div>
+
+        <h2 class="slack-title">
+	Slack (Channel)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 2 -->
+
+	<div id="slack2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('slack2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="slack2.png" alt="Channel">
+	</div>
+
+        <h2 class="slack-title">
+	Slack (Channel)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 3 -->
+
+	<div id="slack3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('slack3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="slack3.png" alt="Channel">
+	</div>
+
+        <h2 class="slack-title">
+	Slack (Channel)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 4 -->
+
+	<div id="slack4Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('slack4Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="slack4.png" alt="Channel">
+	</div>
+
+        <h2 class="slack-title">
+	Slack (Channel)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 5 -->
+
+	<div id="slack5Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('slack5Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="slack5.png" alt="Channel">
+	</div>
+
+        <h2 class="slack-title">
+	Slack (Channel)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 6 -->
+
+	<div id="slack6Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('slack6Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="slack6.png" alt="Channel">
+	</div>
+
+        <h2 class="slack-title">
+	Slack (Channel)
+        </h2>
+
+	</div>
+	</div>
+<!-- ================================== CALENDLY MODAL =================================== -->
+
+<!-- PROJECT 1 -->
+
+	<div id="scheduling1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('scheduling1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="scheduling1.png" alt="Scheduling">
+	</div>
+
+        <h2 class="calendly-title">
+	Calendly (Scheduling)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 2 -->
+
+	<div id="scheduling2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('scheduling2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="scheduling2.png" alt="Scheduling">
+	</div>
+
+        <h2 class="calendly-title">
+	Calendly (Scheduling)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 3 -->
+
+	<div id="scheduling3Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('scheduling3Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="scheduling3.png" alt="Scheduling">
+	</div>
+
+        <h2 class="calendly-title">
+	Calendly (Scheduling)
+        </h2>
+
+	</div>
+	</div>
+
+
+<!-- PROJECT 4 -->
+
+	<div id="scheduling4Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('scheduling4Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="scheduling4.png" alt="Scheduling">
+	</div>
+
+        <h2 class="calendly-title">
+	Calendly (Scheduling)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 5 -->
+
+	<div id="scheduling5Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('scheduling5Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="scheduling5.png" alt="Scheduling">
+	</div>
+
+        <h2 class="calendly-title">
+	Calendly (Scheduling)
+        </h2>
+
+	</div>
+	</div>
+
+<!-- PROJECT 6 -->
+
+	<div id="cmeeting1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('cmeeting1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="cmeeting1.png" alt="Meetings">
+	</div>
+
+        <h2 class="calendly-title">
+	Calendly (Meetings)
+        </h2>
+
+	</div>
+	</div>
+
+
+<script>
+
+	function openModal(id)
+{
+    	document.getElementById(id).style.display = "block";
+}
+	function closeModal(id)
+{
+    	document.getElementById(id).style.display = "none";
+}
+	window.onclick = function(event)
+{
+   	let modals = document.querySelectorAll(".modal");
+    	modals.forEach(function(modal)
+{
+        if(event.target === modal)
+{
+        modal.style.display = "none";
+}
+});
+}
+
+</script>
+</body>
+</html>

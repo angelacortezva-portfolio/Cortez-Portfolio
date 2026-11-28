@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>La Cortevez Innovations</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background-image:url('background.png');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    background-repeat:no-repeat;
+
+    color:white;
+    margin:0;
+    padding:0;
+}
+
+/* Navigation Links */
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:all .3s ease;
+
+    padding:8px 12px;
+
+    border-radius:25px;
+
+}
+
+/* Hover Effect */
+
+nav a:hover{
+
+    color:#FFEA00;
+
+    text-shadow:
+        0 0 5px #FFD700,
+        0 0 10px rgba(255,215,0,.6);
+
+}
+
+/* Clicked Link */
+
+nav a:active{
+
+    color:#FFEA00;
+
+    text-shadow:
+        0 0 5px #FFD700,
+        0 0 15px #FFD700,
+        0 0 25px rgba(255,215,0,.7);
+
+}
+
+
+
+/* ALL SECTION HEADINGS */
+
+.section-title{
+
+    text-align:center;
+
+    font-size:2.6rem;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    margin-bottom:50px;
+
+    color:#FFE44D;
+
+    text-transform:uppercase;
+
+    text-shadow:
+        0 0 2px rgba(255,228,77,.8),
+        0 0 8px rgba(255,215,0,.5);
+
+}
+
+/* TOOLS GRID */
+
+.tools-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+/* TOOL CARD */
+
+.tool-card{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,215,0,.25);
+
+    border-radius:16px;
+
+    padding:18px;
+
+    text-align:center;
+
+    transition:.3s ease;
+
+}
+
+/* TOOL NAME */
+
+.tool-card h4{
+
+    color:#FFE44D;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+    text-transform:none;
+
+    text-shadow:
+        0 0 3px rgba(255,215,0,.6);
+
+}
+
+/* HOVER EFFECT */
+
+.tool-card:hover{
+
+    transform:translateY(-8px) scale(1.03);
+
+    border:1px solid #FFD700;
+
+    box-shadow:
+        0 0 10px #FFD700,
+        0 0 20px #FFD700,
+        0 0 40px rgba(255,215,0,.5),
+        0 0 80px rgba(255,215,0,.2);
+
+}
+
+
+
+/* SERVICES */
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.service-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,215,0,0.25);
+    border-radius:20px;
+    padding:25px;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(255,215,0,0.3);
+}
+
+.service-card h3{
+    color:#FFD700;
+    margin-bottom:15px;
+    font-size:1.1rem;
+}
+
+.service-card p{
+    line-height:1.7;
+    color:#e8e8e8;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .services-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+/* NAVIGATION */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(12, 27, 59, 0.85);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.brand{
+
+    font-size:1.5rem;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    position:relative;
+    flex-shrink:0;
+
+    background:linear-gradient(
+        180deg,
+        #FFF8C6,
+        #FFD700,
+        #FFBC00
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+        0 0 5px rgba(255,215,0,.3);
+
+
+}
+
+.brand::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:100%;
+
+    height:2px;
+
+    background:#FFD700;
+
+    box-shadow:
+        0 0 10px #FFD700,
+        0 0 20px #FFD700;
+
+}
+
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    font-size:1.1rem;
+    transition:all .3s ease;
+}
+
+nav a:hover{
+    color:#FFD700;
+
+    text-shadow:
+        0 0 5px #FFD700,
+        0 0 15px #FFD700,
+        0 0 25px rgba(255,215,0,.8);
+
+    transform:translateY(-2px);
+}
+
+.active-nav{  
+    color:#FFD700 !important;
+
+    text-shadow:
+        0 0 5px #FFD700,
+	0 0 15px #FFD700,
+        0 0 25px rgba(255,215,0,.8);
+}
+
+
+
+/* HERO SECTION */
+
+.hero{
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-video{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    z-index:2;
+    width:90%;
+}
+
+.hero-logo{
+    width:350px;
+    max-width:90%;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 20px gold);
+}
+
+.hero h1{
+    font-size:3.8rem;
+    color:white;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    color:#FFD700;
+    font-weight:500;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+
+    background:linear-gradient(
+        45deg,
+        #FFD700,
+        #FFB800
+    );
+
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-btn:hover{
+    transform:scale(1.05);
+}
+
+/* SECTION */
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    color:#FFD700;
+    font-size:2.5rem;
+    margin-bottom:50px;
+}
+
+/* ABOUT */
+
+.about{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.about-photo{
+    width:300px;
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid #FFD700;
+
+    box-shadow:
+    0 0 25px rgba(255,215,0,.3);
+}
+
+.about-text{
+    flex:1;
+    min-width:300px;
+    max-width:800px;
+}
+.about-text h2{
+
+    color:white;
+
+    font-size:2.8rem;
+
+    font-weight:800;
+
+    margin-bottom:15px;
+
+    position:relative;
+
+    display:inline-block;
+
+}
+
+.about-text h2::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-10px;
+
+    width:100%;
+
+    height:3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ffffff,
+            #ffd700,
+            #ffffff
+        );
+
+    border-radius:10px;
+
+    box-shadow:
+        0 0 8px rgba(255,215,0,.5);
+
+}
+.about-text h3{
+    color:#FFD700;
+    margin-bottom:25px;
+}
+
+.about-text p{
+    line-height:1.9;
+    margin-bottom:20px;
+    color:#e8e8e8;
+}
+
+.strengths{
+    margin-top:30px;
+
+    background:rgba(255,215,0,.08);
+
+    border:1px solid rgba(255,215,0,.30);
+
+    border-radius:50px;
+
+    padding:18px;
+
+    text-align:center;
+
+    color:#FFD700;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+/* PORTFOLIO */
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-top:50px;
+}
+
+.portfolio-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,215,0,.2);
+
+    border-radius:24px;
+    overflow:hidden;
+    text-align:left;
+    transition: all .3s ease;
+}
+
+.portfolio-card:hover{
+    
+    transform:translateY(-8px);
+        box-shadow:
+        0 0 10px #FFD700,
+        0 0 20px #FFD700,
+        0 0 40px rgba(255,215,0,.5),
+        0 0 80px rgba(255,215,0,.2);
+}
+
+.portfolio-card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+}
+
+.portfolio-card h3{
+    padding:20px 20px 10px;
+}
+
+.portfolio-card p{
+    padding:0 20px;
+    line-height:1.7;
+}
+
+.portfolio-card a{
+    display:block;
+    padding:20px;
+    color:#FFD700;
+    font-weight:700;
+    text-decoration:none;
+}
+
+
+/* FOOTER */
+
+footer{
+    padding:30px;
+    text-align:center;
+    background:#010816;
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+.hero h1{
+
+    font-size:4rem;
+
+    font-weight:800;
+
+    color:#FFFFFF;
+
+    letter-spacing:1px;
+
+    position:relative;
+
+    display:inline-block;
+
+    text-shadow:
+        0 0 3px rgba(255,255,255,.8),
+        0 0 8px rgba(255,255,255,.4);
+
+}
+
+.hero h1::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    bottom:-12px;
+
+    width:140px;
+
+    height:3px;
+
+    border-radius:10px;
+
+    background:linear-gradient(
+        90deg,
+        #ffffff,
+        #ffd700,
+        #ffffff
+    );
+
+    box-shadow:
+        0 0 8px rgba(255,255,255,.6),
+        0 0 12px rgba(255,215,0,.4);
+
+}
+
+
+    .hero-logo{
+        width:240px;
+    }
+
+    .about{
+        text-align:center;
+    }
+
+    .about-photo{
+        width:220px;
+        height:220px;
+    }
+
+    .strengths{
+        font-size:.9rem;
+        line-height:1.8;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<div class="brand">
+La Cortevez <br>
+Innovations
+</div>
+
+<ul>
+<li><a href="Portfolio_Cortez_2026.html" class="active-nav">Home</a></li>
+<li><a href="automation.html">Automation</a></li>
+<li><a href="crm&finance.html">CRM & Finance</a></li>
+<li><a href="ai.html">AI</a></li>
+<li><a href="communication.html">Communication</a></li>
+<li><a href="design.html">Design</a></li>
+<li><a href="productivity.html">Productivity</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section id="home" class="hero">
+
+<video autoplay muted loop playsinline class="hero-video">
+    <source src="1114.mp4" type="video/mp4">
+</video>
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+    <a href="#about" class="hero-btn">
+        Learn More
+    </a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="about">
+
+    <img src="profile.png"
+         alt="Angela Cortez"
+         class="about-photo">
+
+    <div class="about-text">
+
+        <h2>Angela Cortez</h2>
+
+        <h3>
+            Workflow & AI Automation Specialist
+        </h3>
+
+        <p>
+            I help businesses build automated workflows, streamline operations, and improve productivity through workflow automation, artificial intelligence, and digital business solutions. By combining technical expertise with structured systems, I create efficient processes that save time, reduce manual work, and support scalable business growth.
+        </p>
+
+        <p>
+            Two years of Computer Engineering studies gave me a solid technical foundation, which I now apply to workflow automation and virtual assistance through continuous learning, certifications, and portfolio-driven projects. I strongly believe that there are no limits for individuals who embrace learning, adaptability, and determination. While AI continues to transform the way businesses operate, human intelligence, critical thinking, and creativity remain irreplaceable.
+        </p>
+
+<p>
+Hello, my name is Angela. My life philosophy focuses on living without regrets, which means taking action even when something feels challenging. That mindset inspired me to pursue a career in virtual assistance despite having no traditional work experience. I am driven by a desire to continuously learn, contribute meaningful value, and prove that growth comes from determination rather than limitations.
+</p>
+
+<p>
+I do not believe in the phrase "you can't do it." Instead, I believe in setting goals, learning the necessary skills, adapting to challenges, and applying lessons that lead to growth and success.
+</p>
+
+<h3>What You Can Expect From Me</h3>
+
+<ul style="line-height:2; margin-bottom:25px; padding-left:25px;">
+
+<li>
+Proactive in making decisions and taking initiative.
+</li>
+
+<li>
+Resourceful in learning new skills independently and finding practical solutions.
+</li>
+
+<li>
+Responsible, trustworthy, and committed to delivering quality work.
+</li>
+
+<li>
+Dedicated to long-term growth, collaboration, and continuous improvement.
+</li>
+
+</ul>
+
+<p>
+I am open about my ideas, honest about my strengths, and transparent about areas I continue to develop. I have built skills in automation systems, CRM management, documentation, project boards, workflow design, and AI-powered productivity tools. I have created portfolio projects that demonstrate how I apply these skills in practice.
+</p>
+
+<p>
+I believe in taking initiative rather than waiting for opportunities. If something can be completed today, I prefer not to postpone it until tomorrow. That discipline helps me maintain organized workflows, meet commitments, and manage responsibilities efficiently. Outside of work, I enjoy investing time in personal growth through language learning, communication improvement, AI technologies, automation platforms, and project management systems.
+</p>
+
+        <p>
+            With hands-on experience in automation, project management, CRM systems, and productivity tools, I help businesses save time, reduce errors, improve collaboration, and stay organized across global teams. I am continuously expanding my expertise in Zapier, Make, n8n, JSON, APIs, Webhooks, and advanced automation platforms.
+        </p>
+
+        <div class="strengths">
+
+            PROACTIVE • ORGANIZED • RESOURCEFUL • ADAPTABLE • RELIABLE
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">
+Services I Offer
+</h2>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<h3>⚡ Workflow Automation</h3>
+
+<p>
+Streamline repetitive tasks and create efficient workflows that save time and reduce manual work.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>📅 Scheduling & Calendar Automation</h3>
+
+<p>
+Simplify appointment booking, reminders, calendar coordination, and meeting management.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>📧 Email & Communication Automation</h3>
+
+<p>
+Automate client communications, follow-ups, confirmations, and notification workflows.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>🚀 Client Onboarding & Project Management</h3>
+
+<p>
+Create organized onboarding systems, project boards, intake forms, and client workflows.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>📊 Reporting & Analytics</h3>
+
+<p>
+Build dashboards, automated reports, data tracking systems, and business performance insights.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>📁 File Organization & Document Management</h3>
+
+<p>
+Develop structured document systems for easy access, collaboration, and compliance.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>💰 Finance & Invoicing Automation</h3>
+
+<p>
+Support invoicing, expense tracking, financial reporting, and bookkeeping workflows.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>🤝 CRM & Lead Management Automation</h3>
+
+<p>
+Organize customer records, automate lead capture, nurture sequences, and follow-up processes.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>🤖 AI-Powered Productivity Solutions</h3>
+
+<p>
+Leverage AI tools to improve documentation, content creation, research, and business workflows.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="process">
+
+    <h2 class="section-title">
+        My Process
+    </h2>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <h3>🔍 Understand</h3>
+
+            <p>
+                I carefully analyze requirements, goals, workflows, and instructions to fully understand project needs before taking action.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>📋 Organize & Map</h3>
+
+            <p>
+                I organize files, systems, data, and tasks into structured processes, creating a clear workflow that improves efficiency and accountability.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>⚡ Execute & Refine</h3>
+
+            <p>
+                I complete tasks with precision, optimize workflows through automation, and deliver polished results while maintaining clear communication throughout the process.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="section-title">
+        Core Skills
+    </h2>
+
+    <p style="text-align:center;
+    max-width:1000px;
+    margin:auto auto 40px auto;
+    line-height:1.9;">
+
+    My expertise combines workflow automation, artificial intelligence, project management, CRM administration, reporting, documentation, and client communication. I leverage technology to reduce manual work, improve operational efficiency, and build scalable business systems that support growth.
+
+    </p>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <h3>🤖 Artificial Intelligence (AI)</h3>
+            <p>
+                AI-assisted workflows, content creation, research, documentation,and productivity enhancement using modern AI tools.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>⚡ Workflow Automation</h3>
+            <p>
+                Creating efficient systems using Zapier, Make, n8n, ngrok, Hoppscotch, APIs, Webhooks, and business process automation.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>📅 Scheduling & Calendar Management</h3>
+            <p>
+                Appointment scheduling, calendar coordination, reminders, booking systems, and time management.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>📧 Email & Client Communication</h3>
+            <p>
+              Professional email writing, follow-up management,
+        business correspondence, meeting coordination,
+        calendar communications, and relationship building.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>🤝 CRM Administration</h3>
+            <p>
+                Managing contacts, leads, deals, tasks,
+and meeting records while maintaining organized customer data and structured sales pipelines in HubSpot and Zoho CRM.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>📊 Reporting & Analytics</h3>
+            <p>
+            Creating Google Sheets dashboards, reports,
+data trackers, business summaries, and organized visual presentations that support informed decision-making.            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>📋 Project Coordination</h3>
+            <p>
+                Project planning, task management, workflow tracking, team collaboration, and operational support.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>📁 Documentation & SOP Development</h3>
+            <p>
+                Standard operating procedures, workflow documentation, knowledge bases, and process guides.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>🎨 Content & Visual Design</h3>
+            <p>
+                Canva design, presentation development, portfolio creation, branded materials, and visual communication.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="tools">
+
+    <h2 class="section-title">
+        Tools & Platforms
+    </h2>
+
+    <div class="tools-grid">
+<div class="tool-card"><h4>Google Workspace</h4></div>
+<div class="tool-card"><h4>Microsoft 365</h4></div>
+<div class="tool-card"><h4>Zapier</h4></div>
+<div class="tool-card"><h4>Make.com</h4></div>
+
+<div class="tool-card"><h4>n8n</h4></div>
+<div class="tool-card"><h4>ClickUp</h4></div>
+<div class="tool-card"><h4>Trello</h4></div>
+<div class="tool-card"><h4>Asana</h4></div>
+
+<div class="tool-card"><h4>HubSpot</h4></div>
+<div class="tool-card"><h4>Zoho CRM</h4></div>
+<div class="tool-card"><h4>Monday.com</h4></div>
+<div class="tool-card"><h4>Airtable</h4></div>
+
+<div class="tool-card"><h4>Jira</h4></div>
+<div class="tool-card"><h4>Notion</h4></div>
+<div class="tool-card"><h4>ChatGPT</h4></div>
+<div class="tool-card"><h4>Claude</h4></div>
+
+<div class="tool-card"><h4>Gemini</h4></div>
+<div class="tool-card"><h4>Microsoft Copilot</h4></div>
+<div class="tool-card"><h4>Calendly</h4></div>
+<div class="tool-card"><h4>Grammarly</h4></div>
+
+<div class="tool-card"><h4>Jotform</h4></div>
+<div class="tool-card"><h4>Tally</h4></div>
+<div class="tool-card"><h4>Canva</h4></div>
+<div class="tool-card"><h4>Slack</h4></div>
+
+<div class="tool-card"><h4>Zoom</h4></div>
+<div class="tool-card"><h4>PayPal</h4></div>
+<div class="tool-card"><h4>Xero</h4></div>
+<div class="tool-card"><h4>Dropbox</h4></div>
+
+<div class="tool-card"><h4>AutoCAD</h4></div>
+<div class="tool-card"><h4>Buffer</h4></div>
+<div class="tool-card"><h4>Reclaim AI</h4></div>
+<div class="tool-card"><h4>Hoppscotch</h4></div>
+
+<div class="tool-card"><h4>Ngrok</h4></div>
+<div class="tool-card"><h4>CapCut</h4></div>
+ 
+</div>
+</section>
+
+<section id="why-work-with-me">
+
+    <h2 class="section-title">
+        Why Work With Me
+    </h2>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <h3>🚀 Continuous Learner</h3>
+            <p>
+                I am committed to continuous professional growth through certifications, portfolio projects, and hands-on learning in AI, automation, CRM systems, and digital business operations.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>⚡ Solution-Oriented</h3>
+            <p>
+                I focus on finding practical solutions, creating efficient systems, and helping businesses reduce repetitive tasks through smart process improvements.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>🤝 Reliable Partner</h3>
+            <p>
+                I value trust, accountability, and clear communication. I take ownership of responsibilities and strive to deliver quality work consistently.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="remote-readiness">
+
+    <h2 class="section-title">
+        Remote Work Readiness
+    </h2>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <h3>🏠 Dedicated Workspace</h3>
+
+            <p>
+                Quiet home workspace designed for focused productivity, communication, and remote collaboration.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>💻 Equipment & Technology</h3>
+
+            <p>
+                ASUS Vivobook 14 (Ryzen 3 Processor),
+                Astron External Monitor for enhanced productivity and multitasking, 2K HD Webcam,
+               Bluetooth Keyboard & Mouse Setup, Two Headsets with Clear Microphones for Meetings & Calls
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>🌐 Reliable Connectivity</h3>
+
+            <p>
+                PLDT Home WiFi,
+                Smart Mobile Hotspot Backup,
+                Power Bank Backup Solutions.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>☕ Contingency Plans</h3>
+
+            <p>
+                Access to alternative work locations including nearby coworking spaces, coffee shops, and secondary workspace options when necessary.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>🌎 Time Zone Flexibility</h3>
+
+            <p>
+                Available to support businesses and clients across US, UK, Australian, and international time zones.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>📅 Full-Time Availability</h3>
+
+            <p>
+                Open to full-time remote opportunities and long-term professional partnerships.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio">
+
+<h2 class="section-title">
+Featured Portfolios
+</h2>
+
+<div class="portfolio-grid">
+
+<div class="portfolio-card">
+
+           <img src="Cortez_Portfolio 2026.jpg"
+         alt="Automation Portfolio"
+         class="portfolio-image">
+
+    <div class="portfolio-content">
+
+        <h3>
+            AI & Workflow Automation Portfolio
+        </h3>
+
+        <p>
+
+Automation workflows, AI integrations, and productivity systems built using Zapier, Make, n8n, APIs, and modern automation tools.
+
+        </p>
+
+        <a href=
+           "https://docs.google.com/presentation/d/1t3WD77KxNZJ6nJ7ZN5QJYkhyc-9YyReurLu2WIAAaHY/edit?usp=drive_link"
+	target="_blank"
+	class="portfolio-link">
+
+            View Portfolio →
+
+        </a>
+
+    </div>
+	</div>
+
+    <div class="portfolio-card">
+
+           <img src="Automation Projects_2026_Cortez.jpg"
+         alt="Automation Portfolio"
+         class="portfolio-image">
+
+    <div class="portfolio-content">
+
+        <h3>
+            AI & Workflow Automation Portfolio
+        </h3>
+
+        <p>
+
+
+Automation workflows, AI integrations, and productivity systems built using Zapier, Make, n8n, APIs, and modern automation tools.
+
+        </p>
+
+        <a href=
+           "https://docs.google.com/presentation/d/1xTlZHVdAWtZLEkTYO7uWqH6HQ5UVJUnbpCOg6pBGeGg/edit?usp=drive_link"
+	target="_blank"
+	class="portfolio-link">
+
+            View Portfolio →
+
+        </a>
+
+    </div>
+</div>
+
+ <div class="portfolio-card">
+
+    <img src="Automation Projects_2.jpg"
+         alt="Automation Portfolio"
+         class="portfolio-image">
+
+    <div class="portfolio-content">
+
+        <h3>
+            AI & Workflow Automation Portfolio
+        </h3>
+
+        <p>
+
+Automation workflows, AI integrations, and productivity systems built using Zapier, Make, n8n, APIs, and modern automation tools.
+
+        </p>
+
+        <a href=
+          "https://docs.google.com/presentation/d/19enyOkBeGTYmSZwN3WfMdL542fI8xPchWc-QHW7RAiY/edit?usp=sharing"
+	target="_blank"
+	class="portfolio-link">
+
+            View Portfolio →
+
+        </a>
+
+    </div>
+</div>
+
+
+
+</section>
+
+<footer>
+
+© 2026 La Cortevez Innovations
+
+<br><br>
+
+Goal • Learn • Adapt • Deliver
+<br><br>
+Contact: angela.cortezva@gmail.com
+
+</footer>
+
+</body>
+</html>

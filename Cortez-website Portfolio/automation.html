@@ -1,0 +1,3142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Cortevez Innovations</title>
+
+    <style>
+
+/* ======================================== GLOBAL ======================================== */
+
+body{
+
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    color:white;
+    background:url('background.png');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+section{
+
+    padding:80px 10%;
+
+}
+
+.section-title{
+
+    text-align:center;
+    font-size:2.5rem;
+    color:#FFE44D;
+    text-transform:uppercase;
+}
+
+html, body{
+
+    text-align:center;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/*========================================= WORKFLOW =========================================*/
+
+.workflow-image {
+
+    width: 100%;
+    overflow: hidden;
+}
+
+.workflow-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+
+/* ======================================== NAVIGATION ======================================== */
+
+nav{
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 25px;
+    background:rgba(12, 27, 59, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.brand{
+
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    position:relative;
+    flex-shrink:0;
+    background:linear-gradient(
+    180deg,
+    #FFF8C6,
+    #FFD700,
+    #FFBC00
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 5px rgba(255,215,0,.3);
+}
+
+.brand::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:100%;
+    height:2px;
+    background:#FFD700;
+    box-shadow:
+    0 0 10px #FFD700,
+    0 0 20px #FFD700;
+}
+
+nav ul{
+
+    display:flex;
+    gap:15px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    transition:all .3s ease;
+    font-size:0.95rem;
+    white-space:nowrap;
+}
+
+nav a:hover{
+
+    color:#FFD700;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+    transform:translateY(-2px);
+}
+
+.active-nav{  
+
+    color:#FFD700 !important;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+}
+
+
+/*===================================== HERO ================================*/
+
+.hero{
+
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-video{
+
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-content{
+
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    z-index:2;
+    width:90%;
+}
+
+.hero-logo{
+
+    width:350px;
+    max-width:90%;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 20px gold);
+}
+
+.hero h1{
+
+    text-align:center;
+    font-size:3.8rem;
+    color:white;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    
+    text-align:center;
+    color:#FFD700;
+    font-weight:500;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+    background:linear-gradient(
+    45deg,
+    #FFD700,
+    #FFB800
+    );
+
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-btn:hover{
+
+    transform:scale(1.05);
+}
+
+/*========================================= DESCRIPTION =========================================*/
+
+.zapier-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.zapier-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.make-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.make-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.n8n-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.n8n-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.hoppscotch-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.hoppscotch-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.ngrok-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.ngrok-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.practice-build{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+/* ======================================== ORANGE ZAPIER ======================================== */
+
+.zapier-title{
+
+    text-align:center;
+    color:#FF9F43;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #FF6B00,
+    0 0 20px rgba(255,107,0,.5);
+}
+
+
+/* ======================================== PURPLE MAKE ======================================== */
+
+.make-title{
+
+    text-align:center;
+    color:#C084FC;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #A855F7,
+    0 0 20px rgba(168,85,247,.5);
+}
+
+
+/* ======================================== BLUE N8N ======================================== */
+
+.n8n-title{
+
+    text-align:center;
+    color:#6EC1FF;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #00AEEF,
+    0 0 20px rgba(0,174,255,.5);
+}
+
+/* ======================================== HOPPSCOTCH GLOW ======================================== */
+
+
+.hoppscotch-title{
+
+    text-align:center;
+    color:#FFC6D5;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #FF6F91,
+        0 0 20px rgba(255,111,145,.6),
+        0 0 40px rgba(255,111,145,.3);
+}
+
+/* ======================================== NGROK GLOW ======================================== */
+
+.ngrok-title{
+
+    text-align:center;
+    color:#F5F5F5;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+   0 0 10px #D1D5DB,
+        0 0 20px rgba(209,213,219,.6),
+        0 0 40px rgba(209,213,219,.3);
+}
+
+
+/* ======================================== PURPOSE GOAL OUTCOME ======================================== */
+
+.zapier-pgo-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.zapier-pgo-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+
+}
+
+.zapier-pgo-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #FF6B00,
+    0 0 20px rgba(255,107,0,.6);
+    0 0 40px rgba(255,107,0,.3);
+}
+
+.make-pgo-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.make-pgo-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+
+}
+
+.make-pgo-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #A855F7,
+    0 0 20px rgba(168,85,247,.6);
+    0 0 40px rgba(168,85,247,.3);
+}
+
+.n8n-pgo-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.n8n-pgo-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+
+}
+
+.n8n-pgo-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #00AEEF,
+    0 0 20px rgba(0,174,255,.6);
+    0 0 40px rgba(0,174,255,.3);
+}
+
+/* ======================================== HOPPSCOTCH PURPOSE GOAL OUTCOME ======================================== */
+
+.hoppscotch-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.hoppscotch-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.hoppscotch-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #FF6F91,
+        0 0 20px rgba(255,111,145,.6),
+        0 0 40px rgba(255,111,145,.3);
+}
+
+/* ======================================== NGROK PURPOSE GOAL OUTCOME ======================================== */
+
+.ngrok-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.ngrok-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.ngrok-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+   	0 0 10px #D1D5DB,
+        0 0 20px rgba(209,213,219,.6),
+        0 0 40px rgba(209,213,219,.3);
+}
+
+
+/* ======================================== FRAMEWORK ======================================== */
+
+.zapier-framework-grid{
+
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+    margin-top:40px;
+}
+
+.zapier-framework-card{
+
+    background:rgba(0,174,255,.10);
+    border:1px solid rgba(0,174,255,.25);
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    min-height:140px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+    transition:all .3s ease;
+}
+
+.zapier-framework-card:hover{
+ 
+    transform:translateY(-8px);
+    border-color:#FF6B00;
+    box-shadow:
+        0 0 10px #FF6B00,
+        0 0 25px #FF6B00,
+        0 0 45px rgba(255,107,0,.4);
+
+}
+
+.zapier-framework-note{
+
+    margin-top:30px;
+    padding:20px;
+    border-radius:20px;
+    background:rgba(0,174,255,.08);
+    text-align:center;
+    max-width:900px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.make-framework-grid{
+
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+    margin-top:40px;
+}
+
+.make-framework-card{
+
+    background:rgba(0,174,255,.10);
+    border:1px solid rgba(0,174,255,.25);
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    min-height:140px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600; 
+    transition:all .3s ease;
+}
+
+.make-framework-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#A855F7;
+    box-shadow:
+        0 0 10px #A855F7,
+        0 0 25px #A855F7,
+        0 0 45px rgba(168,85,247,.4);
+}
+
+.make-framework-note{
+
+    margin-top:30px;
+    padding:20px;
+    border-radius:20px;
+    background:rgba(0,174,255,.08);
+    text-align:center;
+    max-width:900px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.n8n-framework-grid{
+
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+    margin-top:40px;
+}
+
+.n8n-framework-card{
+
+    background:rgba(0,174,255,.10);
+    border:1px solid rgba(0,174,255,.25);
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    min-height:140px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+    transition: all .3s ease;
+}
+
+.n8n-framework-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#00AEEF;
+    box-shadow:
+        0 0 10px #00AEEF,
+        0 0 25px #00AEEF,
+        0 0 45px rgba(0,174,255,.4);
+}
+
+.n8n-framework-note{
+
+    margin-top:30px;
+    padding:20px;
+    border-radius:20px;
+    background:rgba(0,174,255,.08);
+    text-align:center;
+    max-width:900px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* ======================================== ZAPIER SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.zapier-showcase-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s ease;
+}
+
+.zapier-showcase-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#FF6B00;
+    box-shadow:
+        0 0 10px #FF6B00,
+        0 0 25px #FF6B00,
+        0 0 45px rgba(255,107,0,.4);
+}
+
+.zapier-showcase-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.zapier-showcase-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+/* ======================================== MAKE SHOWCASE ====================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.make-showcase-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s ease;
+}
+
+.make-showcase-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#A855F7;
+    box-shadow:
+        0 0 10px #A855F7,
+        0 0 25px #A855F7,
+        0 0 45px rgba(168,85,247,.4);
+}
+
+.make-showcase-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+
+}
+
+.make-showcase-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+/* ================================= N8N SHOWCASE ================================ */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.n8n-showcase-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s ease;
+}
+
+.n8n-showcase-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#00AEEF;
+    box-shadow:
+        0 0 10px #00AEEF,
+        0 0 25px #00AEEF,
+        0 0 45px rgba(0,174,255,.4);
+}
+
+.n8n-showcase-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.n8n-showcase-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+
+}
+
+.view-btn{
+
+    margin-bottom:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#FF6B00;
+    color:white;
+    cursor:pointer;
+}
+
+/* ================================= HOPPSCOTCH SHOWCASE ================================ */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.hoppscotch-showcase-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s ease;
+}
+
+.hoppscotch-showcase-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#00AEEF;
+    box-shadow:
+        0 0 10px #00AEEF,
+        0 0 25px #00AEEF,
+        0 0 45px rgba(0,174,255,.4);
+}
+
+.hoppscotch-showcase-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.hoppscotch-showcase-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+}
+
+/* ================================= NGROK SHOWCASE ================================ */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.ngrok-showcase-card{
+
+    background:
+    rgba(255,255,255,.05);
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s ease;
+    text-align:center;
+    display:inline-block;
+    grid-column:2;
+
+ 
+}
+
+.ngrok-showcase-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#00AEEF;
+    box-shadow:
+   	0 0 10px #D1D5DB,
+        0 0 20px rgba(209,213,219,.6),
+        0 0 40px rgba(209,213,219,.3);
+}
+
+.ngrok-showcase-card img{
+
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+
+}
+.ngrok-showcase-card h3{
+
+    padding:0;
+    min-height:auto;
+    margin:12px 0;
+    line-height:1.3;
+}
+
+/* ======================================== POPUP ======================================== */
+
+.modal{
+
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    z-index:9999;
+}
+
+.modal-content{
+
+    background:#08132f;
+    width:80%;
+    max-width:1000px;
+    max-height:85vh;
+    overflow-y:auto;
+    margin:50px auto;
+    padding:40px;
+    border-radius:20px;
+}
+
+.close{
+
+    float:right;
+    font-size:35px;
+    cursor:pointer;
+}
+
+
+/* ======================================== MOBILE ======================================== */
+
+@media(max-width:768px){
+
+    .showcase-grid,
+    .zapier-grid,
+    .phase-grid{
+    grid-template-columns:1fr;
+}
+}
+
+</style>
+<body>
+
+
+<!-- ======================================== NAVIGATION ======================================== -->
+
+	<nav>
+
+    	<div class="brand">
+        LA CORTEVEZ<br> INNOVATIONS
+    	</div>
+
+   	<ul>
+        <li><a href="Portfolio_Cortez_2026.html">Home</a></li>
+        <li><a href="automation.html" class="active-nav">Automation</a></li>
+        <li><a href="crm&finance.html">CRM &<br> Finance</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="communication.html">Communication</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="productivity.html">Productivity</a></li>
+    	</ul>
+
+	</nav>
+
+
+<!-- ======================================== HERO SECTION ======================================== -->
+
+	<section class="hero">
+
+    	<video autoplay
+           muted
+           loop
+           playsinline
+           class="hero-video">
+
+        <source src="automations.mp4"
+                type="video/mp4">
+
+    	</video>     
+    	</div>
+	</section>
+
+<!-- ======================================== ZAPIER SECTION ======================================== -->
+
+	<section id="zapier">
+    	<h2 class="zapier-title">
+        ZAPIER AUTOMATION
+    	</h2>
+
+   	<p class="zapier-intro">
+        Zapier connects apps and workflows, reducing repetitive tasks and ensuring data moves seamlessly across business systems.
+    	</p>
+
+    	<div class="practice-build">
+        ⚡ CONNECT APPS. ELIMINATE REPETITION. AUTOMATE SMARTER.
+    	</div>
+
+    	<div class="zapier-pgo-grid">
+        <div class="zapier-pgo-card">
+
+        <h3>Purpose</h3>
+        <p>
+        Connect applications and trigger actions automatically without manual work.
+        </p>
+        </div>
+
+        <div class="zapier-pgo-card">
+
+        <h3>Goal</h3>
+        <p>
+        Streamline operations, reduce repetitive tasks, and improve process consistency.
+        </p>
+        </div>
+
+        <div class="zapier-pgo-card">
+
+        <h3>Outcome</h3>
+        <p>
+        Faster communication, fewer manual errors, and improved workflow efficiency.
+        </p>
+
+        </div>
+    	</div>
+
+</section>
+
+
+<!-- ======================================== ZAPIER FRAMEWORK ======================================== -->
+
+	<section id="zapier-framework">
+    	<h2 class="zapier-title">
+        ZAPIER AUTOMATION FRAMEWORK
+    	</h2>
+
+    	<div class="zapier-framework-grid">
+        <div class="zapier-framework-card">
+        Planning & Mapping
+        </div>
+
+        <div class="zapier-framework-card">
+        Integration Setup
+        </div>
+
+        <div class="zapier-framework-card">
+        Workflow Design
+        </div>
+
+	<div class="zapier-framework-card">
+	Testing & Optimization
+	</div>
+
+	<div class="zapier-framework-card">
+	Deployment & Monitoring
+	</div>
+	</div>
+
+	<div class="zapier-tagline">
+	⭐ <strong>Best Practices:</strong>
+    	Keep Zaps Simple • Document Workflows • Test Regularly • Monitor Errors
+	</div>
+
+</section>
+
+        <section id="zapier-showcase">
+    	<h2 class="zapier-title">
+	ZAPIER AUTOMATION SHOWCASE
+    	</h2>
+
+    	<p class="zapier-intro">
+        Self-directed workflow automation projects designed to streamline business operations, reduce manual work, and create scalable systems.
+    	</p>
+
+    	<div class="practice-build">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="zapier-showcase-card">
+        <img src="B2B Lead Qualification.png" alt="B2B Lead Qualification">
+        <h3>
+        B2B Lead Qualification & Follow-Up Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('b2bModal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 2 -->
+
+        <div class="zapier-showcase-card">
+        <img src="inbox.png" alt="Inbox Triage">
+        <h3>
+        Inbox Triage Automation
+        </h3>
+
+     	<button class="view-btn" onclick="openModal('inboxModal')">
+        View Project →
+        </button>
+        </div>
+	
+<!-- PROJECT 3 -->
+
+        <div class="zapier-showcase-card">
+        <img src="support ticket.png" alt="Support Ticket">
+        <h3>
+        Support Ticket Categorization & Automated Article Response
+        </h3>
+
+        <button class="view-btn" onclick="openModal('supportModal')">
+        View Project →
+        </button>
+    	</div>
+
+ <!-- PROJECT 4 -->
+
+        <div class="zapier-showcase-card">
+        <img src="client intake.png" alt="Client Intake & Onboarding Automation">
+        <h3>
+	Client Intake & Onboarding Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('clientIntakeModal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 5 -->
+
+    	<div class="zapier-showcase-card">
+        <img src="invoice.png" alt="Invoice Processing & Receipt Automation">
+        <h3>
+	Invoice Processing & Receipt Automation
+        </h3>
+
+	<button class="view-btn" onclick="openModal('invoiceModal')">
+        View Project →
+        </button>
+	</div>
+        
+<!-- PROJECT 6 -->
+	
+	<div class="zapier-showcase-card">
+	<img src="project management.png" alt="Project Task Tracking & Team Notification Automation">
+	<h3>
+	Project Task Tracking & Team Notification Automation
+	</h3>
+
+	<button class="view-btn" onclick="openModal('projectManagementModal')">
+	View Project →
+	</button>
+	</div>
+
+<!-- PROJECT 7 -->
+
+	<div class="zapier-showcase-card">
+	<img src="no-show form.png" alt="No-Show Recovery & Follow-Up Automation">
+	<h3>
+	No-Show Recovery & Follow-Up Automation
+	</h3>
+
+	<button class="view-btn" onclick="openModal('no-showformModal')">
+	View Project →
+	</button>
+	</div>
+
+<!--PROJECT 8 -->
+
+	<div class="zapier-showcase-card">
+	<img src="lead nurture.png" alt="Automated Lead Nurture Email Sequences">
+	<h3>
+	Automated Lead Nurture Email Sequences
+	</h3>
+
+	<button class="view-btn" onclick="openModal('lead nurtureModal')">
+	View Project →
+	</button>
+	</div>
+
+<!--PROJECT 9-->
+
+	<div class="zapier-showcase-card">
+	<img src="google drive.png" alt="Google Drive File Routing Automation">
+	<h3>
+	Google Drive File Routing Automation
+	</h3>
+
+	<button class="view-btn" onclick="openModal('googledriveModal')">
+	View Project →
+	</button>
+	</div>
+
+<!--PROJECT 10-->
+
+	<div class="zapier-showcase-card">
+	<img src="project2.png" alt="Automated Trello Project Tracking Automation">
+	<h3>
+	Automated Trello Project Tracking & Team Notification System
+	</h3>
+
+	<button class="view-btn" onclick="openModal('project2Modal')">
+	View Project →
+	</button>
+	</div>
+
+<!--PROJECT 11-->
+
+	<div class="zapier-showcase-card">
+	<img src="onboarding1.png" alt="Automated Form Submission & Document Organization Automation">
+	<h3>
+	Automated Form Submission & Document Organization System
+	</h3>
+
+	<button class="view-btn" onclick="openModal('onboarding1Modal')">
+	View Project →
+	</button>
+	</div>
+
+<!--PROJECT 12-->
+
+	<div class="zapier-showcase-card">
+	<img src="crm1.png" alt="Automated Lead Capture & Appointment Scheduling System Automation">
+	<h3>
+	Automated Lead Capture & Appointment Scheduling System Automation
+	</h3>
+
+	<button class="view-btn" onclick="openModal('crm1Modal')">
+	View Project →
+	</button>
+	</div>
+
+</section>
+
+<!-- ======================================== MAKE.COM AUTOMATION ======================================== -->
+
+	<section id="make">
+    	<h2 class="make-title">
+        MAKE.COM AUTOMATION
+    	</h2>
+
+    	<p class="make-intro">
+        Make connects multiple apps and automates workflows without coding. It allows data to move seamlessly between platforms, from forms to 	spreadsheets, CRMs, and email systems, ensuring every task runs smoothly and consistently.
+    	</p>
+
+    	<div class="make-tagline">
+        ✨ FROM SCATTERED TOOLS TO SEAMLESS WORKFLOWS, AUTOMATION MADE SMART.
+    	</div>
+
+    	<div class="make-pgo-grid">
+        <div class="make-pgo-card">
+
+        <h3>Purpose</h3>
+        <p>
+        To simplify complex workflows and reduce manual effort by connecting tools together.
+        </p>
+        </div>
+
+        <div class="make-pgo-card">
+
+        <h3>Goal</h3>
+        <p>
+        To create efficient and scalable systems that save time and maintain accuracy across client processes.
+        </p>
+        </div>
+
+        <div class="make-pgo-card">
+
+        <h3>Outcome</h3>
+        <p>
+        Improved productivity, reduced errors, and enhanced client experience through connected operations.
+        </p>
+
+        </div>
+   	</div>
+
+</section>
+
+<!-- ======================================== MAKE.COM FRAMEWORK ======================================== -->
+
+	<section id="make-framework">
+    	<h2 class="make-title">
+        MAKE.COM AUTOMATION FRAMEWORK
+    	</h2>
+
+    	<div class="make-framework-grid">
+        <div class="make-framework-card">
+        Planning & Mapping
+        </div>
+
+        <div class="make-framework-card">
+        Integration Setup
+        </div>
+
+        <div class="make-framework-card">
+        Workflow Design
+        </div>
+
+        <div class="make-framework-card">
+        Testing & Optimization
+        </div>
+
+        <div class="make-framework-card">
+        Deployment & Monitoring
+        </div>
+    	</div>
+
+    	<div class="make-framework-note">
+        <strong>⭐ Best Practices:</strong>
+ 	Keep Scenarios Simple • Document Workflows • Test 	Regularly •  Monitor Errors
+
+    	</div>
+	</div>
+
+</section>
+
+<!-- ======================================== MAKE.COM SHOWCASE ======================================== -->
+
+	<section id="make-showcase">
+    	<h2 class="make-title">
+        MAKE.COM AUTOMATION SHOWCASE
+    	</h2>
+
+    	<p class="make-intro">
+        Self-directed Make.com workflow automations designed to connect systems, automate repetitive processes, and create scalable business 	operations.
+    	</p>
+
+   	<div class="practice-build">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="make-showcase-card">
+        <img src="chatgpt.png" alt="AI Lead Qualification Automation">
+        <h3>
+        AI Lead Qualification & Follow-Up (ChatGPT) Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('chatgptModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="make-showcase-card">
+        <img src="ai voice.png" alt="AI Voice Follow-Up">
+        <h3>
+        Smart Lead Capture & AI Voice Follow-Up Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('voiceModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="make-showcase-card">
+        <img src="gemini.png" alt="AI Lead Qualification & Follow-Up (Gemini) Automation">
+        <h3>
+	AI Lead Qualification & Follow-Up (Gemini) Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('geminiModal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 4 -->
+
+        <div class="make-showcase-card">
+        <img src="lead capture.png" alt="Automated Lead Capture Distribution System Automation">
+        <h3>
+	Lead Capture & Automated Distribution System Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('lead captureModal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 5 -->
+
+        <div class="make-showcase-card">
+        <img src="lead1.png" alt="Lead Capture & Automated Follow-Up System Automation">
+        <h3>
+	Lead Capture & Automated Follow-Up System Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('lead1Modal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 6 -->
+
+        <div class="make-showcase-card">
+        <img src="trello.png" alt="Trello to Google Calendar Task & Event Automation">
+        <h3>
+	Trello to Google Calendar Task & Event Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('trelloModal')">
+        View Project →
+        </button>
+    	</div>
+
+<!-- PROJECT 7 -->
+
+        <div class="make-showcase-card">
+        <img src="asana.png" alt="Asana Task Scheduling & Automated Meeting Coordination Automation">
+        <h3>
+	Asana Task Scheduling & Automated Meeting Coordination 
+        </h3>
+
+        <button class="view-btn" onclick="openModal('asanaModal')">
+        View Project →
+        </button>
+    	</div>
+
+</section>
+
+<!-- ========================================  N8N AUTOMATION  ======================================== -->
+
+	<section id="n8n">
+    	<h2 class="n8n-title">
+        N8N AUTOMATION
+    	</h2>
+
+    	<p class="n8n-intro">
+        n8n is a powerful workflow automation platform that combines visual workflow building with advanced logic, custom API integrations, AI 	capabilities, 	and flexible data processing. It enables scalable automations across business systems, databases, applications, and 	cloud services while providing greater control over workflow customization.
+    	</p>
+
+    	<div class="n8n-tagline">
+        🔵 BUILD FLEXIBLE AUTOMATIONS. CONNECT ANYTHING. SCALE EVERYTHING.
+    	</div>
+
+    	<div class="n8n-pgo-grid">
+        <div class="n8n-pgo-card">
+
+        <h3>Purpose</h3>
+        <p>
+        Connect applications, APIs, databases, and services through customizable workflow automation.
+       	</p>
+        </div>
+
+        <div class="n8n-pgo-card">
+
+        <h3>Goal</h3>
+        <p>
+        Build scalable and intelligent workflows that automate repetitive processes, handle data efficiently, and reduce manual effort.
+        </p>
+        </div>
+
+        <div class="n8n-pgo-card">
+
+        <h3>Outcome</h3>
+        <p>
+    	Improved process automation, enhanced workflow flexibility, and streamlined operations across connected systems.
+        </p>
+
+        </div>
+    	</div>
+
+</section>
+
+<!-- ======================================== N8N FRAMEWORK ======================================== -->
+
+	<section id="n8n-framework">
+    	<h2 class="n8n-title">
+        N8N AUTOMATION FRAMEWORK
+    	</h2>
+
+    	<div class="n8n-framework-grid">
+        <div class="n8n-framework-card">
+        Planning & Mapping
+        </div>
+
+        <div class="n8n-framework-card">
+        Integration Setup
+        </div>
+
+        <div class="n8n-framework-card">
+        Workflow Design
+        </div>
+
+        <div class="n8n-framework-card">
+        Testing & Optimization
+        </div>
+
+        <div class="n8n-framework-card">
+        Deployment & Monitoring
+        </div>
+	</div>
+
+    	<div class="n8n-framework-note">
+        <strong>⭐ Best Practices:</strong>
+ 	Keep Workflows Organized • Document Processes • Test 	Thoroughly • Monitor Performance
+    	</div>
+	</div>
+
+</section>
+
+<!-- ======================================== N8N SHOWCASE ======================================== -->
+
+	<section id="n8n-showcase">
+    	<h2 class="n8n-title">
+	N8N AUTOMATION SHOWCASE
+    	</h2>
+
+    	<p class="n8n-intro">
+        Self-directed n8n workflow automations designed to connect applications, process data, orchestrate workflows, and streamline business 	operations.
+    	</p>
+
+    	<div class="practice-build">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="n8n-showcase-card">
+        <img src="report.png" alt="AI-Powered Report Generation & Document Filing Automation">
+        <h3>
+	AI-Powered Report Generation & Document Filing Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('reportModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="n8n-showcase-card">
+        <img src="sales.png" alt="AI Sales Assistant & Lead Follow-Up Automation">
+        <h3>
+	AI Sales Assistant & Lead Follow-Up Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('salesModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="n8n-showcase-card">
+        <img src="sop.png" alt="AI SOP Generation Workflow">
+        <h3>
+	AI-Powered SOP Generation & Document Filing Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('sopModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 4 -->
+
+	<div class="n8n-showcase-card">
+        <img src="b2b.png" alt="B2B Lead Qualification Workflow">
+        <h3>
+	B2B Lead Qualification & Follow-Up Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('b2b1Modal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 5 -->
+
+	<div class="n8n-showcase-card">
+        <img src="journey.png" alt="Client Consultation Journey Workflow">
+        <h3>
+	Client Consultation Journey Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('journeyModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 6 -->
+
+	<div class="n8n-showcase-card">
+        <img src="customer.png" alt="AI Customer Support Workflow">
+        <h3>
+	AI Customer Support Quality Checker Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('customerModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 7 -->
+
+	<div class="n8n-showcase-card">
+        <img src="extraction.png" alt="Automating Invoice Extraction Workflow">
+        <h3>
+	Automating Invoice Extraction, Validation, and Duplicate Detection Automation
+        </h3>
+
+        <button class="view-btn" onclick="openModal('extractionModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 8 -->
+
+	<div class="n8n-showcase-card">
+        <img src="project.png" alt="Automated Project Status Tracking Workflow">
+        <h3>
+	Automated Project Status Reporting & Risk Monitoring with n8n, Gemini, Google Docs, and Slack
+        </h3>
+
+        <button class="view-btn" onclick="openModal('projectModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 9 -->
+
+	<div class="n8n-showcase-card">
+        <img src="schedule.png" alt="AI-Powered Market Research Workflow">
+        <h3>
+	AI-Powered Market Research & Content Planning Automation (Schedule Trigger)
+        </h3>
+
+        <button class="view-btn" onclick="openModal('scheduleModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 10 -->
+
+	<div class="n8n-showcase-card">
+        <img src="manual.png" alt="AI-Powered Market Research Workflow">
+        <h3>
+	AI-Powered Market Research & Content Planning Automation (Manual Trigger)
+        </h3>
+
+        <button class="view-btn" onclick="openModal('manualModal')">
+        View Project →
+        </button>
+        </div>
+
+<!-- PROJECT 11 -->
+
+	<div class="n8n-showcase-card">
+	<img src="automated.png" alt="AI-Powered Market Research Automation">
+        <h3>
+	AI-Powered Market Research & Content Strategy Automation
+        </h3>
+
+	<button class="view-btn" onclick="openModal('automatedModal')">
+        View Project →
+        </button>
+        </div>
+
+</section>
+
+
+<!-- ======================================== HOPPSCOTCH SECTION ======================================== -->
+
+	<section id="hoppscotch">
+    	<h3 class="hoppscotch-title">
+	HOPPSCOTCH
+    	</h3>
+	
+	<h2 class="hoppscotch-subtitle">
+	API Request Testing and Response Validation with Hoppscotch
+	</h2>
+
+   	<p class="hoppscotch-intro">
+	A hands-on practice project using Hoppscotch to send HTTP requests, inspect API responses, and test endpoint behavior while learning how 	applications communicate through APIs.
+	</p>
+    	<div class="hoppscotch-tagline">
+	Send requests. Inspect responses. Understand APIs.
+    	</div>
+
+    	<div class="hoppscotch-grid">
+        <div class="hoppscotch-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To practice API testing and develop an understanding of HTTP methods, request parameters, headers, response codes, and JSON response data.
+	</p>
+        </div>
+
+        <div class="hoppscotch-card">
+
+        <h3>Goal</h3>
+        <p>
+ 	To test API endpoints, validate responses, troubleshoot request errors, and build confidence working with API-based integrations.
+	</p>
+        </div>
+
+        <div class="hoppscotch-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Gained practical experience sending API requests, examining response data, checking status codes, testing endpoints, and understanding how APIs 	communicate with external applications.
+	</p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== HOPPSCOTCH SAMPLE SHOWCASE =========================== -->
+
+    	<section id="hoppscotch-showcase">
+	<h2 class="hoppscotch-title">
+	HOPPSCOTCH SAMPLE SHOWCASE
+	</h2>
+
+	<p class="hoppscotch-intro">
+	Self-directed projects designed to test API endpoints, send HTTP requests, inspect response data, validate status codes, troubleshoot request 	errors, and understand communication between applications using API testing tools.
+    	</p>
+
+    	<div class="hoppscotch-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="hoppscotch-showcase-card">
+        <img src="hoppscotch1.png" alt="Hoppscotch">
+
+        <h3>
+	Hoppscotch (POST)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 2 -->
+
+        <div class="hoppscotch-showcase-card">
+        <img src="hoppscotch2.png" alt="Hoppscotch">
+
+        <h3>
+	Hoppscotch (POST)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="hoppscotch-showcase-card">
+        <img src="hoppscotch3.png" alt="Hoppscotch">
+
+        <h3>
+	Hoppscotch (POST)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="hoppscotch-showcase-card">
+        <img src="hoppscotch4.png" alt="Hoppscotch">
+
+        <h3>
+	Hoppscotch (POST)
+        </h3>
+        </div>
+
+</div>
+</section>
+
+
+<!-- ======================================== NGROK SECTION ======================================== -->
+
+	<section id="ngrok">
+    	<h3 class="ngrok-title">
+	HOPPSCOTCH
+    	</h3>
+	
+	<h2 class="ngrok-subtitle">
+	Local Webhook Access and Endpoint Testing with ngrok
+	</h2>
+
+   	<p class="ngrok-intro">
+	A hands-on practice project using ngrok to expose a local development endpoint through a temporary public URL, allowing external services to 	communicate with and test locally hosted webhook endpoints.
+	</p>
+    	<div class="ngrok-tagline">
+	Expose local endpoints. Test real connections.
+    	</div>
+
+    	<div class="ngrok-grid">
+        <div class="ngrok-card">
+
+        <h3>Purpose</h3>
+        <p>
+ 	To understand how local applications can receive external requests and how webhook integrations work across different services.
+	</p>
+        </div>
+
+        <div class="ngrok-card">
+
+        <h3>Goal</h3>
+        <p>
+	To establish temporary external access to a local endpoint, test webhook connectivity, inspect incoming requests, and troubleshoot connection issues 	during automation development.
+	</p>
+        </div>
+
+        <div class="ngrok-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Gained practical experience with temporary public endpoint access, webhook connectivity, incoming HTTP requests, and testing local integrations from 	external services.
+	</p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== NGROK SAMPLE SHOWCASE =========================== -->
+
+    	<section id="ngrok-showcase">
+	<h2 class="ngrok-title">
+	NGROK SAMPLE SHOWCASE
+	</h2>
+
+	<p class="ngrok-intro">
+	Self-directed projects designed to expose local development endpoints through temporary public URLs, test webhook connectivity, inspect incoming 	HTTP requests, troubleshoot connection issues, and understand how external services communicate with locally hosted applications.  
+  	</p>
+
+    	<div class="ngrok-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="ngrok-showcase-card">
+        <img src="ngrok1.png" alt="Ngrok">
+
+        <h3>
+	Ngrok (Test Endpoints)
+        </h3>
+        </div>
+
+</div>
+</section>
+
+<!-- ========================================   MODAL   ======================================== -->
+
+	<div id="b2bModal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('b2bModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="B2B Lead Qualification.png" alt="B2B Lead Qualification Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+        B2B Lead Qualification & Follow-Up Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | GOOGLE SHEETS | FORMATTER BY ZAPIER | PATHS BY ZAPIER| GMAIL | SLACK
+	</p>
+
+        <h3>Problem</h3>
+        <p>
+        B2B leads vary in company size, monthly revenue, and urgency. Without a structured qualification process, reviewing lead information and 	choosing the proper follow-up email requires repetitive manual effort.
+        </p>
+
+        <h3>Solution</h3>
+        <p>
+        I built a multi-step Zapier workflow triggered by a new or updated row in Google Sheets. Using Formatter by Zapier lookup tables, I 	assign points based on company size, monthly revenue, and urgency, then add the three scores to calculate a total lead score. The Hot, 	Warm, and Cold paths update the lead status in 	Google Sheets and send a category-specific email through Gmail. Hot leads receive a 	sales email, followed by a one-day delay and a follow-up email. Warm leads receive a nurture email, followed by a two-day delay and a 	follow-up email. Cold leads receive a thank-you email, followed by a five-day delay and a follow-up email. The Fallback path sends a 	Slack notification for review.
+        </p>
+
+        <h3>Result</h3>
+        <p>
+        I manually tested the workflow step by step within the testing limits of my Zapier Free plan. I checked the scoring steps, lead 	qualification conditions, routing logic, status updates, email actions, delay settings, and fallback notification logic individually. My 	manual checks indicated that the configured steps worked as intended. Since I could not run a full end-to-end test through Zapier's	test-run feature, this project is presented as a manually tested practice build. Real-client conversion rates and time savings 	have not 	been measured.
+        </p>
+
+    	</div>
+	</div>
+
+<!--INBOX MODAL-->
+
+	<div id="inboxModal" class="modal">
+   	<div class="modal-content">
+        <span class="close" onclick="closeModal('inboxModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="inbox.png" alt="Inbox Triage Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+        Inbox Triage Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | GMAIL | AI BY ZAPIER | PATHS BY ZAPIER| TRELLO | GOOGLE DRIVE | GOOGLE SHEETS | SLACK
+	</p>
+
+        <h3>Problem</h3>
+        <p>
+	An inbox can contain different types of messages, including client inquiries, finance-related emails, job applications, internal 	updates, and spam. Handling each message manually can make it harder to organize tasks, store files, track applications, notify team 	members, and keep the inbox organized.
+        </p>
+
+        <h3>Solution</h3>
+        <p>
+    	I built a Zapier workflow triggered by new emails in Gmail. AI by Zapier classifies each email into one of five categories: Client 	Inquiry, Finance, Job Application, Internal Update, or Spam. Paths by Zapier then routes the email to the corresponding action. Client 	inquiries create a Trello card, finance emails trigger a file upload to Google Drive, job applications create a row in 	Google Sheets, 	internal updates send a channel message in Slack, and spam emails receive a Gmail label. Each path then sends an email through 	Gmail as 	configured in the workflow.
+        </p>
+
+        <h3>Result</h3>
+        <p>
+       	I manually tested the Inbox Triage Automation and confirmed that incoming emails were routed to their corresponding paths based on the 	AI classification. The workflow successfully directed emails into the five configured categories: Client Inquiry, Finance, Job 	Application, Internal Update, and Spam. This 	practice build demonstrates working email classification and category-based routing 	across Gmail, Trello, Google Drive, Google Sheets, and Slack. Real-world time savings and business outcomes have not been measured.
+        </p>
+
+    	</div>
+	</div>
+
+<!--SUPPORT MODAL-->
+
+	<div id="supportModal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('supportModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="support ticket.png" alt="Support Ticket Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+        Support Ticket Categorization & Automated Article Response
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | GMAIL | AI BY ZAPIER | FORMATTER BY ZAPIER| AI BY ZAPIER | GOOGLE SHEETS 
+	</p>
+
+        <h3>Problem</h3>
+        <p>
+	Support inboxes can receive tickets covering billing, technical issues, account access, and general inquiries. Identifying each ticket's 	key details, determining its category, and finding relevant support information manually can make ticket handling repetitive and harder 	to organize consistently.
+        </p>
+
+        <h3>Solution</h3>
+        <p>
+	I built a Zapier workflow triggered by a new support email in Gmail containing the ticket ID, customer name, priority, issue, and email 	body. Formatter by Zapier extracts the ticket ID, customer name, priority, and issue into separate fields. AI by Zapier then categorizes 	the ticket as Billing, Technical Issue, Account Access, or General Inquiry. The workflow uses Google Sheets to look up a matching 	spreadsheet row containing support information, then sends a thank-you email through Gmail.
+        </p>
+
+        <h3>Result</h3>
+        <p>
+     	I manually tested the workflow and confirmed that support emails were processed through the configured steps. The automation extracted 	ticket 	details, categorized the issue, looked up the corresponding support information in Google Sheets, and sent a Gmail response 	containing a personalized greeting and a relevant help article link. The email also invited the customer to reply if further assistance 	was needed. This practice build demonstrates how AI-assisted categorization and spreadsheet-based article lookup can support a more 	organized initial response process. Response-time improvements and customer satisfaction have not been measured.
+        </p>
+
+    	</div>
+	</div>
+
+<!--CLIENT INTAKE & ONBOARDING-->
+
+	<div id="clientIntakeModal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('clientIntakeModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="client intake.png" alt="Client Intake Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Client Intake & Onboarding Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | JOTFORM | ZOHO CRM | SLACK | GMAIL
+	</p>
+
+        <h3>Problem</h3>
+        <p>
+	New client inquiries require several follow-up actions: recording the submitted information, notifying the team, and acknowledging the 	inquiry by email. Handling each step separately can add repetitive administrative work and make the intake process harder to keep 	organized.
+        </p>
+
+        <h3>Solution</h3>
+        <p>
+	I built a Zapier workflow that starts when a client submits a Jotform intake form. It creates or updates a module entry in Zoho CRM, 	sends a notification to a designated Slack channel, and sends a personalized Gmail confirmation using the client's first name. The email 	acknowledges receipt, outlines the next steps, and explains the expected follow-up process.
+        </p>
+
+        <h3>Result</h3>
+        <p>
+	I manually tested the workflow step by step and checked the configured actions within the limits of my Zapier Free plan. The workflow's 	intended sequence connects Jotform submissions with Zoho CRM record handling, Slack notifications, and personalized Gmail confirmations. 	This practice build demonstrates how four connected applications can support a more organized client intake process. Actual time savings 	and client outcomes have not been measured.
+        </p>
+
+    	</div>
+	</div>
+
+<!--INVOICE PROCESSING & RECEIPT AUTOMATION-->
+
+	<div id="invoiceModal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('invoiceModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="invoice.png" alt="Invoice & Receipt Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Invoice Processing & Receipt Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | ZOHO INVOICE | GOOGLE DOCS  | GOOGLE SHEETS | GMAIL
+	</p>
+
+        <h3>Problem</h3>
+        <p>
+	Invoice processing requires customer and billing details to be documented consistently, tracked in a spreadsheet, and communicated to 	the customer. Handling these steps separately can create repetitive data entry and make invoice records harder to organize.
+        </p>
+
+        <h3>Solution</h3>
+        <p>
+	I built a Zapier workflow triggered by a new invoice in Zoho Invoice. It creates a document from a Google Docs template, logs the due 	date, customer, invoice number, amount, notes, payment terms, and salesperson in Google Sheets, then sends a Gmail message to the 	customer using their first name and invoice number. The email thanks the customer for their payment and references the 	attached PDF.
+        </p>
+
+        <h3>Result</h3>
+        <p>
+	I configured a four-step workflow connecting Zoho Invoice, Google Docs, Google Sheets, and Gmail. The supporting outputs show an invoice 	PDF containing invoice and customer details, plus a spreadsheet record with seven fields for invoice tracking. The Gmail message 	includes the PDF attachment and a customer-facing message. This practice build demonstrates a connected document-generation, 	recordkeeping, and email workflow. Actual time savings and accounting accuracy improvements have not been measured.
+        </p>
+
+    	</div>
+	</div>
+
+<!--PROJECT TASK TRACKING & TEAM NOTIFICATION AUTOMATION-->
+
+	<div id="projectManagementModal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('projectManagementModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="project management.png" alt="Project & Team Notification Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Project Task Tracking & Team Notification Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | TRELLO | GOOGLE SHEETS | SLACK | GMAIL | GOOGLE DRIVE 
+	</p>
+
+        <h3>Problem</h3>
+        <p>
+	Creating a Trello task can require additional manual steps to record details, notify the team, email the assignee, and organize related 	files.
+	</p>
+	
+	<h3>Solution</h3>
+	<p>
+	I built a five-step Zapier workflow triggered by a new Trello card. It creates a row in Google Sheets, sends a Slack channel message, 	emails the assignee through Gmail with task details, and creates a Google Drive folder for client files.
+	</p>
+	
+	<h3>Result</h3>
+	<p>
+	I successfully tested the workflow using a new Trello card and confirmed that it created the Google Sheets row and Drive folder, sent 	the Slack notification, and emailed the task details through Gmail. This practice build connects five business tools in one task 	coordination workflow. Actual time savings and productivity improvements have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+
+<!--NO-SHOW RECOVERY & FOLLOW-UP AUTOMATION (FORM)-->
+
+	<div id="no-showformModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('no-showformModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="no-show form.png" alt="No-Show & Follow-Up Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	No-Show Recovery & Follow-Up Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | TALLY | GOOGLE GEMINI | GOOGLE DOCS | GOOGLE DRIVE | SLACK
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	When a client misses a scheduled discovery call, preparing a personalized follow-up email, saving the document, organizing it in Google 	Drive, and notifying the team can require several manual steps. Without a consistent process, follow-up documentation may be delayed 	or difficult to locate.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built a Zapier workflow triggered by a Tally form submission containing the client’s contact details, event information, attendance 	status, and notes. Google Gemini drafts a professional follow-up email based on the submitted details, and Google Docs creates the 	document. Google Drive 	creates a client folder and moves the file into the designated location, then Slack notifies the team with the 	follow-up subject and file location.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I configured a six-step workflow connecting Tally, Google Gemini, Google Docs, Google Drive, and Slack to organize no-show follow-up 	documentation. The workflow is designed to generate a personalized email draft, save and file the document, and notify the team 	through Slack. Actual follow-up response rates, time savings, and successful rescheduling outcomes have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+<!--AUTOMATED LEAD NURTURE EMAIL SEQUENCES AUTOMATION-->
+
+	<div id="lead nurtureModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('lead nurtureModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="lead nurture.png" alt="Lead Nurture Email Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	Automated Lead Nurture Email Sequences
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | TALLY | GMAIL | DELAY BY ZAPIER 
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	New leads need timely communication after submitting an inquiry, but sending welcome messages, educational content, case studies, and 	booking reminders manually can make follow-up inconsistent and time-consuming.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built a Zapier workflow triggered by a new Tally lead intake form submission. Gmail sends a welcome email, followed by an educational 	email after a two-day delay, a case study email after another three-day delay, and a final call-to-action email inviting the lead to 	book a call.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I manually tested the seven-step Zapier workflow and confirmed that the configured Gmail actions delivered the mock welcome, 	educational, case study, and booking CTA emails to my inbox. The workflow connects Tally form submissions with a timed email nurture 	sequence using two- and three-day delay steps. This practice build demonstrates working email delivery during testing, while actual lead 	engagement, booking conversions, and time savings have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+<!--GOOGLE DRIVE FILE ROUTING AUTOMATION-->
+
+	<div id="googledriveModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('googledriveModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="google drive.png" alt="Google Drive File Routing Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	Google Drive File Routing Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | GOOGLE DRIVE | PATHS BY ZAPIER 
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Files related to different work areas, including Zapier, Make, scheduling and calendar management, project management, and general 	virtual assistance, need to be stored in separate folders. Manually sorting each file can create repetitive work and leave documents in 	the wrong location.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built a Zapier workflow triggered when a new file is added to Google Drive. Using Paths, the workflow checks the configured conditions 	and routes the file into its designated folder for one of five categories: Zapier Automation, Make Automation, Scheduling & Calendar 	Automation, Project Management, or General Portfolio VA. Each path uses a Google Drive action to move the file to the corresponding 	folder.
+	</p>
+	
+	<h3>Result</h3>
+	<p>
+	I manually tested the Zapier workflow and confirmed that files were routed to their designated Google Drive folders based on the 	configured path conditions. The five routing paths cover Zapier Automation, Make Automation, Scheduling & Calendar Automation, Project 	Management, and General Portfolio VA. This practice build demonstrates category-based file organization across five folder destinations. 	Actual time savings and long-term sorting accuracy have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+
+<!--AI LEAD QUALIFICATION & FOLLOW-UP (CHATGPT) AUTOMATION-->
+
+	<div id="chatgptModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('chatgptModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="chatgpt.png" alt="AI Lead Qualification (ChatGPT) Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI Lead Qualification & Follow-Up (ChatGPT) Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	MAKE | TALLY | CHATGPT | HUBSPOT | SLACK | GMAIL
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Incoming leads needed to be classified by priority so each could receive an appropriate next action. A single follow-up process would 	not distinguish high-priority leads requiring immediate attention from leads better suited for nurturing or a basic acknowledgment.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built a Make workflow triggered by a Tally form submission. Google Gemini AI evaluates the submitted lead information, and a text 	parser extracts the classification for Make's router. The workflow branches into Hot, Warm, and Cold lead paths. Hot leads trigger a 	HubSpot contact action and a Slack notification, while Warm leads trigger a HubSpot contact action followed by a Gmail nurture email. 	Cold leads trigger a HubSpot contact action followed by a Gmail thank-you email.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I successfully tested all three routing branches: Hot, Warm, and Cold. Each branch followed its configured path, with Hot leads 	triggering a Slack notification, Warm leads receiving a Gmail nurture email, and Cold leads receiving a Gmail thank-you email, 	alongside the corresponding HubSpot contact action. This validates the workflow's routing and follow-up logic in testing, although real-	client performance results have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+<!--SMART LEAD CAPTURE & AI VOICE FOLLOW-UP AUTOMATION-->
+
+	<div id="voiceModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('voiceModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="ai voice.png" alt="Smart Lead Capture & AI Voice Follow-Up Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	Smart Lead Capture & AI Voice Follow-Up Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	MAKE | TALLY | HUBSPOT | GMAIL | GOOGLE SHEETS | ELEVENLABS | GOOGLE DRIVE | SLACK
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	In this practice scenario, incoming property inquiries needed to be organized by property type before the next actions could take place. 	Without a defined routing workflow, residential, rental, and commercial inquiries could be handled inconsistently across the follow-up 	process.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built a Make automation triggered by a new Tally form submission. A router separates each inquiry into Residential, Rental, or 	Commercial paths. Each path connects to HubSpot to create or update a contact, sends an email through Gmail, and adds a row to Google 	Sheets. A separate Rental Type path connects ElevenLabs for speech synthesis, then sends the generated file to Google Drive and a 	notification through Slack.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I completed an end-to-end test of the workflow. The practice build demonstrates how Tally submissions can be routed by property type and 	connected to CRM updates, email, spreadsheet records, and supporting notifications. No real-client performance results have been 	measured.
+	</p>
+
+	</div>
+	</div>
+
+<!--AI LEAD QUALIFICATION & FOLLOW-UP (GEMINI) AUTOMATION-->
+
+	<div id="geminiModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('geminiModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="gemini.png" alt="AI Lead Qualification (Gemini) Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI Lead Qualification & Follow-Up (Gemini) Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	MAKE | TALLY | GEMINI | HUBSPOT | SLACK | GMAIL
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Incoming leads needed to be classified by priority so each could receive an appropriate next action. A single follow-up process would 	not distinguish high-priority leads requiring immediate attention from leads better suited for nurturing or a basic acknowledgment.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built a Make workflow triggered by a Tally form submission. Google Gemini AI evaluates the submitted lead information, and a text 	parser extracts the classification for Make's router. The workflow branches into Hot, Warm, and Cold lead paths. Hot leads trigger a 	HubSpot contact action and a Slack notification, while Warm leads trigger a HubSpot contact action followed by a Gmail nurture email. 	Cold leads trigger a HubSpot contact action followed by a Gmail thank-you email.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I successfully tested all three routing branches: Hot, Warm, and Cold. Each branch followed its configured path, with Hot leads 	triggering a Slack notification, Warm leads receiving a Gmail nurture email, and Cold leads receiving a Gmail thank-you email, 	alongside the corresponding HubSpot contact action. This validates the workflow's routing and follow-up logic in testing, although real-	client performance results have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+<!--AI-POWERED REPORT GENERATION & DOCUMENT FILING AUTOMATION-->
+
+	<div id="reportModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('reportModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="report.png" alt="AI-Powered Report & Document Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI-Powered Report Generation & Document Filing Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | WEBHOOK | GOOGLE GEMINI | GOOGLE DOCS | GOOGLE DRIVE | SLACK
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Preparing reports involves generating content, creating and updating documents, organizing files in Google Drive, and notifying the 	team. Handling 	these steps separately can create repetitive administrative work and make completed reports harder to track.
+	</p>
+	
+	<h3>Solution</h3>
+	<p>
+	I built an n8n workflow triggered by a webhook. Google Gemini generates the report content, Google Docs creates and updates the 	document, Google Drive moves the file into the designated report folder, and Slack posts a notification to the reporting channel.
+	</p>
+
+	<h3>Result></h3>
+	<p>
+	I successfully executed the n8n workflow and obtained outputs for the report-generation process. The workflow generated report content, 	created and updated a Google Docs document, moved the file into the designated Google Drive folder, and posted a notification to 	Slack. This practice build demonstrates a connected reporting workflow across five integrated services. Actual time savings and 	improvements in report accuracy have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+
+<!--AI SALES ASSISTANT & LEAD FOLLOW-UP AUTOMATION-->
+
+	<div id="salesModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('salesModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="sales.png" alt="AI Sales Assistant & Lead Follow-Up Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI Sales Assistant & Lead Follow-Up Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | WEBHOOK | GOOGLE GEMINI | FUNCTION NODE | IF NODE | HUBSPOT | GOOGLE SHEETS | GMAIL | SLACK
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Sales leads require review, scoring, prioritization, CRM updates, and timely follow-up. Handling these steps manually can make it harder 	to identify high-priority leads quickly and keep contact records and sales activity organized.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built an n8n workflow triggered by a Tally webhook. Google Gemini analyzes each lead and generates a sales summary, score, and 	priority. The workflow extracts the results and checks whether the lead score is greater than 70. Qualifying leads follow a path 	that creates or updates a HubSpot contact, generates a personalized follow-up email with Gemini, sends it through Gmail, alerts 	the sales team in Slack, formats the date and time, and updates the Google Sheets sales database. Leads that do not meet the 	threshold follow a separate path that updates the contact and sales database.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I tested both the True and False branches of the n8n workflow and verified the separate paths for qualifying and non-qualifying leads. 	Leads scoring above 70 follow the qualifying path, which includes HubSpot contact management, an AI-generated Gmail follow-up, 	a Slack 	team notification, and a Google Sheets update. Leads that do not meet the threshold follow the alternate path for contact management 	and database updates. This practice build demonstrates tested conditional lead routing, while actual conversion rates and time savings 	have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- AI-POWERED SOP GENERATION & DOCUMENT FILING AUTOMATION -->
+
+	<div id="sopModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('sopModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="sop.png" alt="AI-Powered SOP Generation & Document Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI-Powered SOP Generation & Document Filing Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | WEBHOOK | GOOGLE GEMINI | GOOGLE DOCS | GOOGLE DRIVE | SLACK
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Creating a Standard Operating Procedure (SOP) requires organizing process information into a clear document, saving it in the correct 	Google Drive folder, and notifying the team when it is ready. Completing these steps manually can create repetitive documentation work 	and make SOP files harder to organize and share.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built an n8n workflow triggered by a webhook. Google Gemini generates the SOP content, Google Docs creates the document and updates it 	with the generated text, Google Drive moves the file into the designated SOP folder, and Slack sends a notification to the client-task 	team.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I successfully tested the n8n workflow and captured screenshots of its outputs. The workflow generated SOP content with Google Gemini, 	created and updated the Google Docs document, moved the file into the designated Google Drive SOP folder, and sent a notification to the 	client-task team through Slack. This practice build demonstrates a connected documentation workflow from AI-generated content to file 	organization and team notification. Actual time savings and improvements in documentation quality have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- B2B LEAD QUALIFICATION & FOLLOW-UP AUTOMATION -->
+	
+	<div id="b2b1Modal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('b2b1Modal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="b2b.png" alt="B2B Lead Qualification Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	B2B Lead Qualification & Follow-Up Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | WEBHOOK | FUNCTION NODE | IF NODE | GOOGLE SHEETS | WAIT NODE | GMAIL | SLACK
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	B2B leads vary in company size, revenue, and urgency, making manual lead scoring, prioritization, and follow-up repetitive and difficult 	to manage consistently.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built an automation that scores leads by company size, revenue, and urgency, then routes them into Hot, Warm, Cold, or Fallback paths. 	The workflow updates lead statuses in Google Sheets, sends targeted Gmail messages with scheduled follow-ups, and notifies the 	sales 	team through Slack when needed.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I manually tested all four routing paths and verified their configured actions. This practice build demonstrates conditional lead 	scoring, status tracking, automated email follow-ups, and team notifications. Actual conversion rates and time savings have not 	been measured.
+	</p>
+	
+	</div>
+	</div>
+
+<!-- CLIENT CONSULTATION JOURNEY AUTOMATION -->
+	
+	<div id="journeyModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('journeyModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="journey.png" alt="Client Consultation Journey Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	Client Consultation Journey Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | WEBHOOK | GOOGLE SHEETS | GMAIL | FUNCTION NODE | HUBSPOT | GMAIL | SLACK
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Managing consultation inquiries requires capturing client details, recording contact information, notifying the team, and sending 	scheduling instructions. Handling these steps separately can create repetitive administrative work and make it harder to track 	inquiries and booking status.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built an automation that uses a Tally form submission to trigger a workflow. It responds to the form webhook, records the new lead in 	Google Sheets, sends an automatic Gmail reply, separates the client’s full name, logs the inquiry contact, formats the time 	information, notifies the team through Slack, emails a scheduling link, and updates the contact status to “Booking Pending.”
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I tested the workflow and captured screenshots of its outputs. The practice build connects Tally, Google Sheets, Gmail, Slack, and 	contact-management actions in one sequence, demonstrating automated inquiry logging, client acknowledgment, team notification, and 	scheduling follow-up. Actual booking rates and time savings have not been measured.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- AI CUSTOMER SUPPORT QUALITY CHECKER AUTOMATION -->
+	
+	<div id="customerModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('customerModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="customer.png" alt="AI Customer Support Quality Checker Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI Customer Support Quality Checker Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | GEMINI | GOOGLE SHEETS | GMAIL | SLACK | BASIC LLM CHAIN | IF NODE | CODE NODE | WEBHOOK | EDIT FIELDS
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Customer support tickets can require repetitive classification, FAQ searching, and reply drafting. Without validation checks, a workflow 	may generate an unsupported response or continue processing a ticket that needs human attention.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built an n8n AI Customer Support Quality Checker that classifies incoming tickets with Gemini, matches them against approved FAQ 	entries in Google Sheets, validates generated replies, and creates Gmail drafts for human review. When a ticket fails validation, 	lacks a suitable FAQ, or requires escalation, the workflow routes it to Slack instead of the draft-creation path.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	The practice workflow successfully processed a test sign-in ticket, matched it to FAQ-003, passed draft validation, created a Gmail 	draft, and recorded the execution in Google Sheets. I also configured separate Slack review paths for invalid tickets, FAQ-check 	failures, and draft-validation failures. These tests demonstrate the intended workflow behavior, but they do not yet establish a 	measured reduction in support handling time or errors.
+	</p>
+	
+	</div>
+	</div>
+
+
+<!-- AUTOMATING INVOICE EXTRACTION, VALIDATION, AND DUPLICATE DETECTION AUTOMATION -->
+	
+	<div id="extractionModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('extractionModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="extraction.png" alt="Automating Invoice Extraction, Validation, and Duplicate Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI Customer Support Quality Checker Automation
+	</h2>
+	
+	<h3>Tools Used</h3>
+	<p>
+	N8N | GEMINI | GOOGLE SHEETS | IF NODE | CODE NODE | WEBHOOK | EDIT FIELDS
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Invoice processing can fail when uploaded files are unsupported or too large, extracted invoice details contain calculation errors, or 	duplicate invoices enter the records. Without clear validation and exception handling, these issues can be harder to identify and 	track.
+	</p>
+	
+	<h3>Solution</h3>
+	<p>
+	I built an n8n invoice-processing workflow that uses Google Gemini to extract invoice data, JavaScript to validate required fields and 	calculations, and Google Sheets to store valid invoices and log duplicates, validation failures, and rejected uploads for review.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	I tested five scenarios: a valid invoice, a duplicate invoice, an invoice with an incorrect total, an unsupported file type, and a file 	exceeding the 10 MB limit. All five followed their intended workflow paths, with valid invoices recorded and exceptions routed to 	the appropriate logging nodes.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- AUTOMATED PROJECT STATUS REPORTING & RISK MONITORING WITH N8N, GEMINI, GOOGLE DOCS, AND SLACK AUTOMATION -->
+	
+	<div id="projectModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('projectModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="project.png" alt="Automated Project Status Reporting & Risk Monitoring Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	Automated Project Status Reporting & Risk Monitoring with n8n, Gemini, Google Docs, and Slack Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | GEMINI | GOOGLE DOCS | CODE NODE | SCHEDULE TRIGGER | EDIT FIELDS | SLACK | TRELLO | HTTP REQUEST NODE
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Project managers had to manually review Trello task statuses, check deadlines, identify overdue or blocked tasks, and prepare progress 	updates for the team. This made it harder to get a clear, consistent view of project risks and upcoming priorities.
+	</p>
+	
+	<h3>Solution</h3>
+	<p>
+	I built an automated project status and risk reporting workflow using n8n, Trello, Gemini AI, Google Docs, and Slack. The workflow 	retrieves project tasks from Trello, identifies high- and medium-risk items, generates an AI-assisted summary, creates a 	formatted Google Doc for each report date, and sends the report to Slack every weekday at 8:00 AM Philippine time.
+	</p>
+	
+	<h3>Result</h3>
+	<p>
+	In a test run with 9 project tasks, the automation generated a report showing 2 completed tasks, 5 high-risk tasks, and 2 medium-risk 	tasks. It organized overdue and blocked items, recommended next actions, and listed questions requiring project manager 	confirmation. The report was successfully created in Google Docs and posted to Slack, demonstrating an automated reporting process that 	gives the team a consistent view of project status and risks.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- AI-POWERED MARKET RESEARCH & CONTENT PLANNING AUTOMATION (SCHEDULE TRIGGER) -->
+
+	<div id="scheduleModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('scheduleModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="schedule.png" alt="AI-Powered Market Research & Content Planning (Schedule) Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI-Powered Market Research & Content Planning Automation (Schedule Trigger)
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | GEMINI | GOOGLE SHEETS | SCHEDULE TRIGGER | EDIT FIELDS | HTTP REQUEST NODE | BASIC LLM CHAIN | SPLIT OUT NODE | MANUAL TRIGGER | 	STRUCTURED OUTPUT PARSER
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Oakline Home Renovations needed a more organized way to gather market research, identify content opportunities, and plan SEO and social 	media content. Manually searching for relevant information and organizing findings across separate spreadsheets could make the research 	and content planning process repetitive and time-consuming.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built an automated research workflow in n8n using Tavily, Google Gemini, and Google Sheets. The workflow can start through a manual 	trigger or run 	automatically every day at 8:00 AM Austin time. Tavily gathers relevant online search results, which Gemini analyzes to 	generate research findings, content opportunities, SEO blog topics, and social media ideas. A Structured Output Parser validates the 	generated data before four separate branches organize and save the records into their corresponding Google Sheets tabs.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	During testing, the workflow successfully generated and organized 16 records across four Google Sheets categories: 5 research evidence 	records, 3 content opportunities, 5 SEO blog topics, and 3 social media content ideas. The workflow provides Oakline with an 	organized starting point for reviewing online research and preparing marketing content, with both manual execution and scheduled 	automation available.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- AI-POWERED MARKET RESEARCH & CONTENT PLANNING AUTOMATION (MANUAL TRIGGER) -->
+
+	<div id="manualModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('manualModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="manual.png" alt="AI-Powered Market Research & Content Planning (Manual) Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI-Powered Market Research & Content Planning Automation (Manual Trigger)
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | GEMINI | GOOGLE SHEETS | MANUAL TRIGGER | EDIT FIELDS | BASIC LLM CHAIN | SPLIT OUT NODE | STRUCTURED OUTPUT PARSER
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Oakline Home Renovations needed a more organized way to turn market research into actionable content ideas. Gathering competitor 	information, identifying possible content topics, and organizing SEO and social media plans across separate spreadsheets required 	several manual steps, making the research process difficult to manage consistently.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	I built a manual-trigger automation in n8n using Gemini and Google Sheets. When manually executed, the workflow sends prepared research 	instructions to Gemini, which generates structured research findings, content opportunities, SEO blog topics, and social media content 	ideas. A Structured Output Parser validates the generated data before four separate branches organize the records into their 	corresponding Google Sheets tabs.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	In a successful practice test, the workflow generated and organized 16 records across four Google Sheets tabs: 5 research evidence 	records, 3 content opportunities, 5 SEO blog topics, and 3 social media content ideas. This created an organized starting point for 	reviewing research findings and planning marketing content, with the workflow available for manual execution whenever needed.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- AI-POWERED MARKET RESEARCH & CONTENT STRATEGY AUTOMATION -->
+
+	<div id="automatedModal" class="modal">
+	<div class="modal-content">
+	<span class="close" onclick="closeModal('manualModal')"> &times;
+	</span>
+
+	<div class="workflow-image">
+	<img src="automated.png" alt="AI-Powered Market Research & Content Planning (Automated) Workflow"> 
+	</div>
+
+	<h2 class="zapier-title">
+	AI-Powered Market Research & Content Strategy Automation
+	</h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	N8N | GEMINI | GOOGLE SHEETS | SCHEDULE TRIGGER | EDIT FIELDS | HTTP REQUEST NODE | BASIC LLM CHAIN | SPLIT OUT NODE | STRUCTURED OUTPUT 	PARSER | GOOGLE DOCS | CODE NODE | MANUAL TRIGGER
+	</p>
+
+	<h3>Problem</h3>
+	<p>
+	Oakline Home Renovations needed a more organized way to gather market research, identify content opportunities, and plan SEO and social 	media content. Manually collecting online information, reviewing sources, and transferring findings into separate spreadsheets and 	reports could make the 	research process repetitive and time-consuming.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	Built an n8n automation workflow with Manual and Schedule Triggers to support on-demand and recurring research. Integrated Tavily to 	collect online 	search results and Gemini to analyze the information and generate research findings, content opportunities, SEO blog 	topics, and social media ideas. Used Structured Output Parser and Split Out nodes to organize the generated records, then saved 	them into four Google Sheets tabs. Added Google Docs and an HTTP Request node to create a consolidated research report and insert the 	generated content through the Google Docs API.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	The workflow successfully generated and organized 16 test records across four Google Sheets. It also generated a consolidated Google 	Docs research report containing the 16 records. The workflow supports manual execution and scheduled daily research at 8:00 AM Austin 	time, providing a repeatable process for collecting research and preparing content planning materials.
+	Project Note: Oakline Home Renovations is a fictional practice business. The results represent a workflow test, not actual client 	results or verified business outcomes.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- LEAD CAPTURE & AUTOMATED DISTRIBUTION SYSTEM AUTOMATION -->
+
+	<div id="lead captureModal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('lead captureModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="lead capture.png" alt="Lead Capture & Automated Distribution System Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Lead Capture & Automated Distribution System Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	MAKE | GOOGLE SHEETS | ROUTER | GMAIL | HUBSPOT | TALLY
+	</p>
+
+        <h3>Problem</h3>
+        <p>
+	Manually collecting, organizing, and distributing incoming leads across different platforms can be time-consuming and may result in 	missed 	inquiries, inconsistent records, and delayed follow-ups.
+        </p>
+
+        <h3>Solution</h3>
+	<p>
+	Built an automated lead capture and distribution workflow using Make.com, Tally, Gmail, Google Sheets, and HubSpot CRM. When a prospect 	submits a Tally form, the automation routes the submission to the appropriate processes: sends an email notification, records the lead 	in Google Sheets, and creates or updates the contact in HubSpot CRM.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	Streamlined lead management by automating data collection, email notifications, spreadsheet recording, and CRM contact updates. Reduced 	repetitive administrative work, improved data organization, and helped ensure incoming leads are captured and distributed efficiently.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- LEAD CAPTURE & AUTOMATED FOLLOW-UP SYSTEM AUTOMATION -->
+
+	<div id="lead1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('lead1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="lead1.png" alt="Lead Capture & Automated Follow-Up System Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Lead Capture & Automated Follow-Up System Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	MAKE | TALLY | GMAIL | SLACK | HUBSPOT 
+	</p>
+
+        <h3>Problem</h3>
+	<p>
+	Manually managing incoming leads and notifying the right people can create delays, inconsistent follow-ups, and missed opportunities. 	Without an automated process, businesses may struggle to keep contact records updated and ensure their teams are informed whenever a new 	inquiry comes in.
+	</p>
+	
+	<h3>Solution</h3>
+	<p>
+	Developed an automated lead capture and follow-up workflow using Make.com, Tally, HubSpot CRM, Gmail, and Slack. When a prospect submits 	a Tally form, the automation captures their information, creates or updates their contact record in HubSpot, sends an automated email 	through Gmail, and notifies the team through Slack.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	Streamlined lead management through automated contact creation, email notifications, and internal team updates. Reduced repetitive 	administrative tasks, improved lead visibility, and helped ensure new inquiries are promptly recorded and communicated to the team.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- TRELLO TO GOOGLE CALENDAR TASK & EVENT AUTOMATION -->
+
+	<div id="trelloModal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('trelloModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="trello.png" alt="Trello to Google Calendar Task & Event Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Trello to Google Calendar Task & Event Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	MAKE | TRELLO | GMAIL | SLACK | GOOGLE CALENDAR
+	</p>
+
+        <h3>Problem</h3>
+	<p>
+	Manually monitoring Trello cards and transferring task details into Google Calendar can be time-consuming and may lead to missed 	deadlines, scheduling delays, and poor coordination. Keeping team members informed about upcoming tasks and activities also requires 	additional administrative effort.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	Developed an automated Trello and Google Calendar integration using Make.com, Gmail, and Slack. The workflow monitors Trello for newly 	created or updated cards, retrieves the corresponding card details, and automatically creates a Google Calendar event. It then sends an 	email notification through Gmail and a team update through Slack.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	Streamlined task scheduling by connecting Trello task management with Google Calendar. Reduced manual data entry, improved deadline 	visibility, and automated email and team notifications to support better task coordination and time management.
+	</p>
+	
+	</div>
+	</div>
+
+
+<!-- ASANA TASK SCHEDULING & AUTOMATED MEETING COORDINATION AUTOMATION -->
+
+	<div id="asanaModal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('asanaModal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="asana.png" alt="Asana Task Scheduling & Automated Meeting Coordination Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Asana Task Scheduling & Automated Meeting Coordination
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	MAKE | ASANA | GMAIL | CALENDLY | GOOGLE CALENDAR
+	</p>
+
+        <h3>Problem</h3>
+	<p>
+	Managing tasks in Asana and manually transferring task schedules into Google Calendar can be time-consuming. Coordinating meetings, 	sharing scheduling links, and sending email notifications also requires additional steps, which can lead to scheduling delays and missed 	deadlines.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	Developed an automated task scheduling and coordination workflow using Make.com, Asana, Google Calendar, Calendly, and Gmail. The 	automation monitors Asana for newly created tasks, retrieves the task details, creates a corresponding Google Calendar event, 	generates a single-use 	Calendly scheduling link, and sends an automated email containing the relevant scheduling information.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	Streamlined task scheduling and meeting coordination by connecting project management, calendar, and scheduling platforms. Reduced 	manual 	administrative work, improved scheduling visibility, and simplified the process of coordinating tasks and meetings through 	automated calendar events and email notifications.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- AUTOMATED TRELLO PROJECT TRACKING & TEAM NOTIFICATION SYSTEM AUTOMATION -->
+
+	<div id="project2Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('project2Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="project2.png" alt="Automated Trello Project Tracking & Team Notification Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Automated Trello Project Tracking & Team Notification System Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | TRELLO | GOOGLE SHEETS | ZOHO MAIL | SLACK
+	</p>
+
+        <h3>Problem</h3>
+	<p>
+	Manually tracking Trello card updates and transferring project 	information into spreadsheets can be repetitive and time-	consuming. Organizing related email folders and notifying team 	members about project changes also requires additional administrative 	work, which can lead to inconsistent records and delayed communication.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	Developed an automated project tracking workflow using Zapier, Trello, Google Sheets, Zoho Mail, and Slack. Whenever a Trello card is 	updated, the automation captures the updated card information, creates a new spreadsheet row in Google Sheets, automatically creates a 	corresponding folder in Zoho Mail, and sends a notification to the designated Slack channel.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	Streamlined project update tracking through automated data recording, folder creation, and team notifications. Reduced repetitive 	administrative tasks, improved project information organization, and helped keep team members informed about Trello card updates.
+	</p>
+
+	</div>
+	</div>
+
+
+<!-- AUTOMATED FORM SUBMISSION & DOCUMENT ORGANIZATION SYSTEM AUTOMATION -->
+
+	<div id="onboarding1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('onboarding1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="onboarding1.png" alt="Automated Form Submission & Document Organization Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Automated Form Submission & Document Organization System Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | JOTFORM | GOOGLE DRIVE | GMAIL | SLACK
+	</p>
+
+        <h3>Problem</h3>
+	<p>
+	Manually processing form submissions, organizing related files, and notifying relevant people can be repetitive and time-consuming. 	Without an organized workflow, businesses may struggle to maintain structured document storage and ensure that new submissions are 	communicated promptly.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	Developed an automated form processing and document organization workflow using Zapier, Jotform, Google Drive, Gmail, and Slack. 	Whenever a new 	Jotform submission is received, the automation creates a corresponding folder in Google Drive, sends an automated 	email through Gmail, and posts a notification to a designated Slack channel.
+	</p>
+	
+	<h3>Result</h3>
+	<p>
+	Streamlined form submission management through automated folder creation, email notifications, and team communication. Reduced 	repetitive administrative work, improved document organization, and helped ensure new submissions are promptly acknowledged and 	communicated.
+	</p>
+	
+	</div>
+	</div>
+
+
+<!-- AUTOMATED LEAD CAPTURE & APPOINTMENT SCHEDULING SYSTEM AUTOMATION -->
+
+	<div id="crm1Modal" class="modal">
+    	<div class="modal-content">
+        <span class="close" onclick="closeModal('crm1Modal')"> &times;
+        </span>
+
+	<div class="workflow-image">
+	<img src="crm1.png" alt="Automated Lead Capture & Appointment Scheduling Workflow"> 
+	</div>
+
+        <h2 class="zapier-title">
+	Automated Lead Capture & Appointment Scheduling System Automation
+        </h2>
+
+	<h3>Tools Used</h3>
+	<p>
+	ZAPIER | GOOGLE FORMS | ZOHO CRM | GMAIL  SLACK | GOOGLE CALENDAR
+	</p>
+
+        <h3>Problem</h3>
+	<p>
+	Manually collecting lead information, updating CRM records, sending confirmation emails, and scheduling appointments can be time-	consuming. Without an integrated process, businesses may experience delayed responses, inconsistent lead records, and scheduling 	coordination issues.
+	</p>
+
+	<h3>Solution</h3>
+	<p>
+	Developed an automated lead capture and appointment scheduling workflow using Zapier, Google Forms, Zoho CRM, Gmail, Google Calendar, 	and Slack. Whenever a prospect submits a Google Form, the automation creates a new record in Zoho CRM, sends an automated email through 	Gmail, creates a detailed event in Google Calendar, and notifies the team through Slack.
+	</p>
+
+	<h3>Result</h3>
+	<p>
+	Streamlined lead management and appointment coordination through automated CRM record creation, email communication, calendar 	scheduling, and team notifications. Reduced repetitive administrative work, improved lead tracking, and helped ensure new inquiries 	are promptly recorded and communicated.
+	</p>
+
+	</div>
+	</div>
+
+
+<script>
+
+	function openModal(id)
+{
+
+    	document.getElementById(id).style.display = "block";
+
+}
+	function closeModal(id)
+
+{
+
+    	document.getElementById(id).style.display = "none";
+
+}
+
+	window.onclick = function(event){
+
+   	let modals = document.querySelectorAll(".modal");
+
+    	modals.forEach(function(modal)
+{
+
+        if(event.target === modal)
+{
+
+        modal.style.display = "none";
+
+}
+
+});
+
+}
+
+
+	</script>
+
+	</body>
+	</html>

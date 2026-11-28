@@ -1,0 +1,6318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Cortevez Innovations</title>
+
+    <style>
+
+/* ======================================== GLOBAL ======================================== */
+
+body{
+
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    color:white;
+    background:url('background.png');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+section{
+
+    padding:80px 10%;
+}
+
+.section-title{
+
+    text-align:center;
+    font-size:2.5rem;
+    color:#FFE44D;
+    text-transform:uppercase;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    text-align:center;
+}
+
+/*========================================= WORKFLOW =========================================*/
+
+.workflow-image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.workflow-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* ======================================== NAVIGATION ======================================== */
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 25px;
+    background:rgba(12, 27, 59, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.brand{
+
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    position:relative;
+    flex-shrink:0;
+    background:linear-gradient(
+        180deg,
+        #FFF8C6,
+        #FFD700,
+        #FFBC00
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 5px rgba(255,215,0,.3);
+}
+
+.brand::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:100%;
+    height:2px;
+    background:#FFD700;
+    box-shadow:
+    0 0 10px #FFD700,
+    0 0 20px #FFD700;
+}
+
+nav ul{
+
+    display:flex;
+    gap:15px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    transition:all .3s ease;
+    font-size:0.95rem;
+    white-space:nowrap;
+}
+
+nav a:hover{
+
+    color:#FFD700;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+    transform:translateY(-2px);
+}
+
+.active-nav{  
+    color:#FFD700 !important;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+}
+
+/*===================================== HERO ================================*/
+
+.hero{
+
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-video{
+
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-content{
+
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    z-index:2;
+    width:90%;
+}
+
+.hero-logo{
+
+    width:350px;
+    max-width:90%;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 20px gold);
+}
+
+.hero h1{
+
+    font-size:3.8rem;
+    color:white;
+    margin-bottom:10px;
+}
+
+.hero h2{
+
+    color:#FFD700;
+    font-weight:500;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+
+    background:linear-gradient(
+    45deg,
+    #FFD700,
+    #FFB800
+    );
+
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-btn:hover{
+    transform:scale(1.05);
+}
+
+/* ======================================== PRODUCTIVITY & BUSINESS MANAGEMENT DESCRIPTIONS ======================================== */
+
+.trello-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.trello-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.trello-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.asana-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.asana-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.asana-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+
+.jira-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.jira-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.jira-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.notion-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.notion-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.notion-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+
+.clickup-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.clickup-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.clickup-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.monday-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.monday-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.monday-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.google-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.google-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.google-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.microsoft-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.microsoft-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.mcirosoft-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+/* ======================================== TRELLO GLOW ======================================== */
+
+.trello-title{
+
+    text-align:center;
+    color:#DFFF5A;
+    font-size:2.5rem;
+    text-transform:uppercase;
+   text-shadow:
+        0 0 10px #B7FF00,
+        0 0 20px rgba(183,255,0,.6),
+        0 0 40px rgba(183,255,0,.3);
+
+}
+
+/* ======================================== ASANA GLOW ======================================== */
+
+
+.asana-title{
+
+    text-align:center;
+    color:#FFC6D5;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #FF6F91,
+        0 0 20px rgba(255,111,145,.6),
+        0 0 40px rgba(255,111,145,.3);
+}
+
+/* ======================================== JIRA GLOW ======================================== */
+
+
+.jira-title{
+
+    text-align:center;
+    color:#E8F8FF;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+	0 0 10px #7DD3FC,
+        0 0 20px rgba(125,211,252,.6),
+        0 0 40px rgba(125,211,252,.3);
+}
+
+/* ======================================== NOTION GLOW ======================================== */
+
+.notion-title{
+
+    text-align:center;
+    color:#F5F5F5;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+   0 0 10px #D1D5DB,
+        0 0 20px rgba(209,213,219,.6),
+        0 0 40px rgba(209,213,219,.3);
+}
+
+/* ==================================== CLICKUP GLOW ======================================= */
+
+.clickup-title{
+
+    text-align:center;
+    color:#FFB4A2;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+   	0 0 10px #FF7F50,
+        0 0 20px rgba(255,127,80,.6),
+        0 0 40px rgba(255,127,80,.3);
+}
+
+/* ====================================== MONDAY.COM GLOW ======================================= */
+
+.monday-title{
+
+    text-align:center;
+    color:#FFF27A;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    	0 0 10px #FFD93D,
+        0 0 20px rgba(255,217,61,.6),
+        0 0 40px rgba(255,217,61,.3);
+}
+
+
+/* ====================================== GOOGLE WORKSPACE GLOW ======================================= */
+
+.google-title{
+
+    text-align:center;
+    color:#B8FFE0;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+	0 0 10px #34D399,
+	0 0 20px rgba(52,211,153,.6),
+	0 0 40px rgba(52,211,153,.3);
+
+}
+
+/* ====================================== MICROSOFT 365 GLOW ======================================= */
+
+.microsoft-title{
+
+    text-align:center;
+    color:#FFE7A3;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #EAB308,
+        0 0 20px rgba(234,179,8,.6),
+        0 0 40px rgba(234,179,8,.3);
+
+}
+
+/* ======================================== TRELLO PURPOSE GOAL OUTCOME ======================================== */
+
+.trello-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.trello-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+
+}
+
+.trello-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+     0 0 10px #B7FF00,
+        0 0 20px rgba(183,255,0,.6),
+        0 0 40px rgba(183,255,0,.3);
+}
+
+/* ======================================== ASANA PURPOSE GOAL OUTCOME ======================================== */
+
+.asana-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.asana-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.asana-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #FF6F91,
+        0 0 20px rgba(255,111,145,.6),
+        0 0 40px rgba(255,111,145,.3);
+}
+
+/* ======================================== JIRA PURPOSE GOAL OUTCOME ======================================== */
+
+.jira-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.jira-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.jira-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+	0 0 10px #7DD3FC,
+        0 0 20px rgba(125,211,252,.6),
+        0 0 40px rgba(125,211,252,.3);
+
+}
+
+/* ======================================== NOTION PURPOSE GOAL OUTCOME ======================================== */
+
+.notion-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.notion-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.notion-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+   	0 0 10px #D1D5DB,
+        0 0 20px rgba(209,213,219,.6),
+        0 0 40px rgba(209,213,219,.3);
+}
+
+/* ======================================== CLICKUP PURPOSE GOAL OUTCOME ========================================= */
+
+.clickup-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.clickup-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.clickup-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+   	0 0 10px #FF7F50,
+        0 0 20px rgba(255,127,80,.6),
+        0 0 40px rgba(255,127,80,.3);
+}
+
+
+/* ======================================== MONDAY.COM PURPOSE GOAL OUTCOME ========================================= */
+
+.monday-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.monday-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.monday-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+      	0 0 10px #FFD93D,
+        0 0 20px rgba(255,217,61,.6),
+        0 0 40px rgba(255,217,61,.3);
+}
+
+/* ======================================== GOOGLE WORKSPACE PURPOSE GOAL OUTCOME ========================================= */
+
+.google-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.google-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.google-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+	0 0 10px #34D399,
+	0 0 20px rgba(52,211,153,.6),
+	0 0 40px rgba(52,211,153,.3);
+
+}
+/* ======================================== MICROSOFT 365 PURPOSE GOAL OUTCOME ========================================= */
+
+.microsoft-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.microsoft-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.microsoft-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #EAB308,
+        0 0 20px rgba(234,179,8,.6),
+        0 0 40px rgba(234,179,8,.3);
+}
+
+/* ======================================== TRELLO SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+
+.trello-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+      0 0 10px #B7FF00,
+        0 0 20px rgba(183,255,0,.6),
+        0 0 40px rgba(183,255,0,.3);
+}
+
+.trello-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.trello-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+
+.trello-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+}
+
+/* ======================================== ASANA SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+
+.asana-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #FF6F91,
+        0 0 20px rgba(255,111,145,.6),
+        0 0 40px rgba(255,111,145,.3);
+}
+
+.asana-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.asana-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+
+.asana-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+}
+
+/* ======================================== JIRA SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+
+.jira-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+       0 0 10px #7DD3FC,
+        0 0 20px rgba(125,211,252,.6),
+        0 0 40px rgba(125,211,252,.3);
+}
+
+.jira-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.jira-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+
+.jira-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+}
+
+/* ======================================== NOTION SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.notion-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+.notion-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+   	0 0 10px #D1D5DB,
+        0 0 20px rgba(209,213,219,.6),
+        0 0 40px rgba(209,213,219,.3);
+}
+
+.notion-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+   text-align:center;
+   display:inline-block;
+}
+
+.notion-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+
+}
+
+
+/* ======================================== CLICKUP SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+
+.clickup-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+.clickup-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+  	0 0 10px #FF7F50,
+        0 0 20px rgba(255,127,80,.6),
+        0 0 40px rgba(255,127,80,.3);
+}
+.clickup-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+   text-align:center;
+   display:inline-block;
+}
+
+.clickup-showcase-card h3{
+
+    text-align:center;
+    padding:0;
+    min-height:auto;
+    margin-top:12px;
+    font-size:1rem;
+    margin-bottom:5px;
+
+}
+
+
+
+/* ======================================== MONDAY.COM SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.monday-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+.monday-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    	0 0 10px #FFD93D,
+        0 0 20px rgba(255,217,61,.6),
+        0 0 40px rgba(255,217,61,.3);
+}
+
+.monday-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+   text-align:center;
+   display:inline-block;
+}
+
+.monday-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+
+}
+
+
+/* ======================================== GOOGLE WORKSPACE SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.google-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+.google-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+	0 0 10px #34D399,
+	0 0 20px rgba(52,211,153,.6),
+	0 0 40px rgba(52,211,153,.3);
+
+}
+
+.google-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.google-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+
+}
+
+.google-showcase-category{
+
+    margin:70px 0 25px;
+    text-align:left;
+    font-size:1.8rem;
+    font-weight:700;
+    color:#B8FFE0;
+    border-left:4px solid #34D399;
+    padding-left:15px;
+    text-shadow:
+        0 0 10px rgba(52,211,153,.5);
+}
+
+
+/* ======================================== MICROSOFT 365 SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.microsoft-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+.microsoft-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #EAB308,
+        0 0 20px rgba(234,179,8,.6),
+        0 0 40px rgba(234,179,8,.3);
+
+}
+.microsoft-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.microsoft-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+
+}
+
+.microsoft-showcase-category{
+
+    margin:70px 0 25px;
+    text-align:left;
+    font-size:1.8rem;
+    font-weight:700;
+    color:#EAB308;
+    border-left:4px solid #EAB308;
+    padding-left:15px;
+    text-shadow:
+        0 0 10px rgba(234,179,8,.5);
+}
+
+
+/* ======================================== MOBILE ======================================== */
+
+	@media(max-width:768px){
+
+    	.showcase-grid,
+    	.zapier-grid,
+    	.phase-grid{
+        grid-template-columns:1fr;
+}
+}
+	</style>
+	<body>
+
+<!-- ======================================== NAVIGATION ======================================== -->
+
+	<nav>
+
+    	<div class="brand">
+        LA CORTEVEZ<br> INNOVATIONS
+    	</div>
+
+   	<ul>
+        <li><a href="Portfolio_Cortez_2026.html">Home</a></li>
+        <li><a href="automation.html">Automation</a></li>
+        <li><a href="crm&finance.html">CRM &<br> Finance</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="communication.html">Communication</a></li>
+        <li><a href="design.html">Design</a></li>
+        <li><a href="productivity.html" class="active-nav">Productivity</a></li>
+    	</ul>
+
+	</nav>
+
+<!-- ======================================== HERO SECTION ======================================== -->
+
+	<section class="hero">
+
+    	<video autoplay
+           muted
+           loop
+           playsinline
+           class="hero-video">
+
+        <source src="DESIGN HERO.mp4" type="video/mp4">
+
+    	</video> 
+    	</div>
+	</section>
+
+<!-- ======================================== TRELLO SECTION ======================================== -->
+
+	<section id="trello">
+    	<h3 class="trello-title">
+	TRELLO
+    	</h3>
+	
+	<h2 class="trello-subtitle">
+	Visual Task and Project Management
+	</h2>
+
+   	<p class="trello-intro">
+	A visual project management platform used to organize tasks, manage projects, assign responsibilities, and track progress through boards, lists, and 	cards.
+	</p>
+
+    	<div class="trello-tagline">
+	Turning tasks into clear, organized workflows.
+        </div>
+
+    	<div class="trello-grid">
+        <div class="trello-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To organize daily tasks, project activities, deadlines, and responsibilities in a visual workspace.</p>
+        </div>
+
+        <div class="trello-card">
+
+        <h3>Goal</h3>
+        <p>
+	Create an easy-to-follow system that helps individuals and teams manage projects and monitor task progress.</p>
+        </div>
+
+        <div class="trello-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Organized project boards that provide a clear view of tasks, priorities, deadlines, and work status.</p>
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== TRELLO SAMPLE SHOWCASE =========================== -->
+
+    	<section id="trello-showcase">
+	<h2 class="trello-title">
+	TRELLO SAMPLE SHOWCASE
+	</h2>
+
+	<p class="trello-intro">
+	Self-directed projects designed to organize tasks visually, manage project stages, track progress, establish workflows, and improve task 	coordination using boards, lists, cards, labels, and automation.
+	</p>
+
+    	<div class="trello-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard1.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 2 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard2.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 3 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard3.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 4 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard4.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 5 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard5.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 6 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard6.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 7 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard1.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 8 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard8.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 9 -->
+
+        <div class="trello-showcase-card">
+        <img src="tboard9.png" alt="Trello">
+
+        <h3>
+	Trello (Boards)
+        </h3>
+	</div>
+
+<!-- PROJECT 10 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask1.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 11 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask2.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 12 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask3.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 13 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask4.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 14 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask5.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 15 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask6.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 16 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask7.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 17 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask8.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 18 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask9.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 19 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask10.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 20 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask11.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 21 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask12.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 22 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask13.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 23 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask14.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 24 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask15.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 25 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask16.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 26 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask17.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+<!-- PROJECT 27 -->
+
+        <div class="trello-showcase-card">
+        <img src="trellotask18.png" alt="Trello">
+
+        <h3>
+	Trello (Tasks)
+        </h3>
+	</div>
+
+
+</div>
+</section>
+
+<!-- ======================================== ASANA SECTION ======================================== -->
+
+	<section id="asana">
+    	<h3 class="asana-title">
+	ASANA
+    	</h3>
+	
+	<h2 class="asana-subtitle">
+	Team Collaboration and Work Management
+	</h2>
+
+   	<p class="asana-intro">
+	A work management platform designed to coordinate projects, organize team responsibilities, establish timelines, and monitor progress through a 	centralized workspace.
+	</p>
+    	<div class="asana-tagline">
+	Connecting people, tasks, and project goals.
+    	</div>
+
+    	<div class="asana-grid">
+        <div class="asana-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To coordinate team activities, assign responsibilities, organize project tasks, and manage deadlines.
+	</p>
+        </div>
+
+        <div class="asana-card">
+
+        <h3>Goal</h3>
+        <p>
+	Improve project visibility, accountability, and coordination across teams.
+	</p>
+        </div>
+
+        <div class="asana-card">
+
+        <h3>Outcome</h3>
+        <p>
+	A structured project workspace with assigned tasks, defined timelines, and trackable progress.
+	</p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== ASANA SAMPLE SHOWCASE =========================== -->
+
+    	<section id="asana-showcase">
+	<h2 class="asana-title">
+	ASANA SAMPLE SHOWCASE
+	</h2>
+
+	<p class="asana-intro">
+	Self-directed projects designed to plan projects, organize tasks, manage deadlines, monitor progress, coordinate team activities, and improve 	workflow visibility using structured project management systems.
+    	</p>
+
+    	<div class="asana-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard1.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard2.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard3.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard4.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard5.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard6.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard7.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard8.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanaboard9.png" alt="Asana">
+
+        <h3>
+	Asana (Boards)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanatask1.png" alt="Asana">
+
+        <h3>
+	Asana (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanatask2.png" alt="Asana">
+
+        <h3>
+	Asana (Tasks)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 12 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanatask3.png" alt="Asana">
+
+        <h3>
+	Asana (Tasks)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 13 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanatask4.png" alt="Asana">
+
+        <h3>
+	Asana (Tasks)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 14 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanatask5.png" alt="Asana">
+
+        <h3>
+	Asana (Tasks)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 15 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanatask6.png" alt="Asana">
+
+        <h3>
+	Asana (Tasks)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 16 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanatask7.png" alt="Asana">
+
+        <h3>
+	Asana (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="asana-showcase-card">
+        <img src="asananotes1.png" alt="Asana">
+
+        <h3>
+	Asana (Notes)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="asana-showcase-card">
+        <img src="asanatask8.png" alt="Asana">
+
+        <h3>
+	Asana (Tasks)
+        </h3>
+        </div>
+
+
+</div>
+</section>
+
+<!-- ======================================== JIRA SECTION ======================================== -->
+
+	<section id="jira">
+    	<h3 class="jira-title">
+	JIRA
+    	</h3>
+	
+	<h2 class="jira-subtitle">
+	Issue Tracking and Agile Project Management
+	</h2>
+
+   	<p class="jira-intro">
+	A project tracking platform used by technical and development teams to manage tasks, report issues, organize sprints, and monitor software 	development activities.
+    	</p>
+
+    	<div class="jira-tagline">
+	Tracking issues and keeping projects on course.
+    	</div>
+
+    	<div class="jira-grid">
+        <div class="jira-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To manage development tasks, track reported issues, organize sprint activities, and monitor project updates.
+        </p>
+        </div>
+
+        <div class="jira-card">
+
+        <h3>Goal</h3>
+        <p>
+	Provide a structured system for tracking technical work and managing project-related issues.
+        </p>
+        </div>
+
+        <div class="jira-card">
+
+        <h3>Outcome</h3>
+        <p>
+	A centralized tracking workspace that displays tasks, reported issues, sprint activities, and project status.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== JIRA SAMPLE SHOWCASE =========================== -->
+
+    	<section id="jira-showcase">
+	<h2 class="jira-title">
+	JIRA SAMPLE SHOWCASE
+	</h2>
+
+	<p class="jira-intro">
+	Self-directed projects designed to organize task backlogs, track issues, manage project workflows, monitor task status, and structure project 	activities using boards, tickets, and workflow systems.
+    	</p>
+
+    	<div class="jira-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject1.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject2.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject3.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject4.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject5.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject6.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject7.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject8.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraproject9.png" alt="Jira"> 
+
+        <h3>
+	Jira (Projects)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraboard1.png" alt="Jira"> 
+
+        <h3>
+	Jira (Teams)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiragoals1.png" alt="Jira"> 
+
+        <h3>
+	Jira (Goals)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraboard2.png" alt="Jira"> 
+
+        <h3>
+	Jira (Teams)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraboard3.png" alt="Jira"> 
+
+        <h3>
+	Jira (Teams)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraboard4.png" alt="Jira"> 
+
+        <h3>
+	Jira (Teams)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 15 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraboard5.png" alt="Jira"> 
+
+        <h3>
+	Jira (Teams)
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraboard6.png" alt="Jira"> 
+
+        <h3>
+	Jira (Teams)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraboard7.png" alt="Jira"> 
+
+        <h3>
+	Jira (Teams)
+        </h3>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiraboard8.png" alt="Jira"> 
+
+        <h3>
+	Jira (Teams)
+        </h3>
+        </div>
+
+<!-- PROJECT 19 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings1.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 20 -->
+
+        <div class="jira-showcase-card">
+        <img src="jiragoals2.png" alt="Jira"> 
+
+        <h3>
+	Jira (Goals)
+        </h3>
+        </div>
+
+<!-- PROJECT 21 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings2.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 22 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings3.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 23 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings4.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 24 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings5.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 25 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings6.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 26 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings7.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 27 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings8.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 28 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings9.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 29 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings10.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+<!-- PROJECT 30 -->
+
+        <div class="jira-showcase-card">
+        <img src="jirasettings11.png" alt="Jira"> 
+
+        <h3>
+	Jira (Filter/Settings)
+        </h3>
+        </div>
+
+</div>
+</section>
+
+<!-- ======================================== NOTION SECTION ======================================== -->
+
+	<section id="notion">
+    	<h3 class="notion-title">
+	NOTION
+    	</h3>
+	
+	<h2 class="notion-subtitle">
+	Digital Workspace and Knowledge Management
+	</h2>
+
+   	<p class="notion-intro">
+	An all-in-one workspace that combines note-taking, documentation, databases, task management, and knowledge organization in one flexible platform.
+    	</p>
+
+    	<div class="notion-tagline">
+	Bringing information, documentation, and tasks together.
+    	</div>
+
+    	<div class="notion-grid">
+        <div class="notion-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To create and organize documents, maintain knowledge bases, build databases, and manage work-related information.
+        </p>
+        </div>
+
+        <div class="notion-card">
+
+        <h3>Goal</h3>
+        <p>
+	Centralize important information and provide an organized, accessible digital workspace.
+        </p>
+        </div>
+
+        <div class="notion-card">
+
+        <h3>Outcome</h3>
+        <p>
+	A connected workspace containing organized documents, databases, project details, and reference materials.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== NOTION SAMPLE SHOWCASE =========================== -->
+
+    	<section id="notion-showcase">
+	<h2 class="notion-title">
+	NOTION SAMPLE SHOWCASE
+	</h2>
+
+	<p class="notion-intro">
+	Self-directed projects designed to organize information, build documentation systems, create knowledge bases, manage tasks, develop content 	planners, and establish structured digital workspaces.
+   	</p>
+
+    	<div class="notion-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="notion-showcase-card">
+        <img src="notionboard1.png" alt="Notion">
+
+        <h3>
+       	Notion (Board View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 2 -->
+
+        <div class="notion-showcase-card">
+        <img src="notionboard2.png" alt="Notion">
+
+        <h3>
+       	Notion (Board View)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="notion-showcase-card">
+        <img src="notionboard3.png" alt="Notion">
+
+        <h3>
+       	Notion (Board View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 4 -->
+
+        <div class="notion-showcase-card">
+        <img src="notionboard4.png" alt="Notion">
+
+        <h3>
+       	Notion (Board View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 5 -->
+
+        <div class="notion-showcase-card">
+        <img src="notioncalendar1.png" alt="Notion">
+
+        <h3>
+       	Notion (Calendar View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 6 -->
+
+        <div class="notion-showcase-card">
+        <img src="notioncalendar2.png" alt="Notion">
+
+        <h3>
+       	Notion (Calendar View)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="notion-showcase-card">
+        <img src="notioncalendar3.png" alt="Notion">
+
+        <h3>
+       	Notion (Calendar View)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontable1.png" alt="Notion">
+
+        <h3>
+       	Notion (Table View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 9 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontable2.png" alt="Notion">
+
+        <h3>
+       	Notion (Table View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 10 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontable3.png" alt="Notion">
+
+        <h3>
+       	Notion (Table View)
+        </h3>
+        </div>
+	
+	
+<!-- PROJECT 11 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiongantt1.png" alt="Notion">
+
+        <h3>
+       	Notion (Gantt View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 12 -->
+
+        <div class="notion-showcase-card">
+        <img src="notionlist1.png" alt="Notion">
+
+        <h3>
+       	Notion (List View)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiongantt2.png" alt="Notion">
+
+        <h3>
+       	Notion (List View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 14 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiongallery1.png" alt="Notion">
+
+        <h3>
+       	Notion (Gallery View)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontable4.png" alt="Notion">
+
+        <h3>
+       	Notion (Table View)
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="notion-showcase-card">
+        <img src="notionmeetings1.png" alt="Notion">
+
+        <h3>
+       	Notion (Meetings)
+        </h3>
+        </div>	
+
+<!-- PROJECT 17 -->
+
+        <div class="notion-showcase-card">
+        <img src="notionmeetings2.png" alt="Notion">
+
+        <h3>
+       	Notion (Meetings)
+        </h3>
+        </div>	
+
+<!-- PROJECT 18 -->
+
+        <div class="notion-showcase-card">
+        <img src="notionmeetings3.png" alt="Notion">
+
+        <h3>
+       	Notion (Meetings)
+        </h3>
+        </div>	
+
+<!-- PROJECT 19 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask1.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+<!-- PROJECT 20 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask2.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+<!-- PROJECT 21 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask3.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+<!-- PROJECT 22 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask4.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+<!-- PROJECT 23 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask5.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+<!-- PROJECT 24 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask6.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+<!-- PROJECT 25 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask7.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+<!-- PROJECT 26 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask8.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+<!-- PROJECT 27 -->
+
+        <div class="notion-showcase-card">
+        <img src="notiontask9.png" alt="Notion">
+
+        <h3>
+       	Notion (Tasks)
+        </h3>
+        </div>	
+
+</div>
+</section>
+
+
+<!-- ======================================== CLICKUP SECTION ======================================== -->
+
+	<section id="clickup">
+    	<h3 class="clickup-title">
+	CLICKUP
+    	</h3>
+	
+	<h2 class="clickup-subtitle">
+	All-in-One Project and Task Management
+	</h2>
+
+   	<p class="clickup-intro">
+	A work management platform that combines task management, project planning, documentation, goal tracking, and team collaboration in one workspace.
+    	</p>
+
+    	<div class="clickup-tagline">
+	Managing projects, priorities, and productivity in one place.
+    	</div>
+
+    	<div class="clickup-grid">
+        <div class="clickup-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To organize tasks, assign responsibilities, create project timelines, document workflows, and monitor work progress.
+        </p>
+        </div>
+
+        <div class="clickup-card">
+
+        <h3>Goal</h3>
+        <p>
+	Simplify project coordination by keeping tasks, documents, and team activities in one centralized system.
+        </p>
+        </div>
+
+        <div class="clickup-card">
+
+        <h3>Outcome</h3>
+        <p>
+	An organized workspace where projects, tasks, deadlines, documents, and goals can be managed and monitored.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== CLICKUP SAMPLE SHOWCASE =========================== -->
+
+    	<section id="clickup-showcase">
+	<h2 class="clickup-title">
+	CLICKUP SAMPLE SHOWCASE
+	</h2>
+
+	<p class="clickup-intro">
+	Self-directed projects designed to manage tasks, organize projects, create workflow systems, track deadlines, centralize documentation, and improve 	productivity through customizable project management workspaces.
+	</p>
+
+    	<div class="clickup-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupboard1.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Board View)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupboard2.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Board View)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupboard3.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Board View)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupcalendar1.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Calendar View)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupcalendar2.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Calendar View)
+        </h3>
+        </div>
+	
+<!-- PROJECT 6 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupcalendar3.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Calendar View)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupgantt1.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Gantt View)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupgantt2.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Gantt View)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupgantt3.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Gantt View)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuplist1.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (List View)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuplist2.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (List View)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuplist3.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (List View)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptable1.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Table View)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptable2.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Table View)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptable3.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Table View)
+        </h3>
+        </div>		
+
+<!-- PROJECT 16 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupdashboard1.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Dashboard View)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupcalendar4.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Calendar View)
+        </h3>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupdashboard2.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Dashboard View)
+        </h3>
+        </div>
+
+<!-- PROJECT 19 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask1.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 20 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask2.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 21 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask3.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 22 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask4.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 23 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask5.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 24 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask6.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 25 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask7.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 26 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask8.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 27 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask9.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 28 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupdocs1.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Executive Summary Docs)
+        </h3>
+        </div>
+
+<!-- PROJECT 29 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupdocs2.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Executive Summary Docs)
+        </h3>
+        </div>
+
+<!-- PROJECT 30 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupdocs3.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Executive Summary Docs)
+        </h3>
+        </div>
+
+<!-- PROJECT 31 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickupdocs4.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Executive Summary Docs)
+        </h3>
+        </div>
+
+<!-- PROJECT 32 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask10.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 33 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask11.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 34 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask12.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 35 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask13.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 36 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask14.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 37 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask15.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 38 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask16.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 39 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask17.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 40 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask18.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 41 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask19.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+<!-- PROJECT 42 -->
+
+        <div class="clickup-showcase-card">
+        <img src="clickuptask20.png" alt="ClickUp">
+
+        <h3>
+       	ClickUp (Tasks)
+        </h3>
+        </div>
+
+						
+</div>
+</section>
+
+
+<!-- ======================================== MONDAY.COM SECTION ======================================== -->
+
+	<section id="monday">
+    	<h3 class="monday-title">
+	MONDAY.COM
+    	</h3>
+	
+	<h2 class="monday-subtitle">
+	Workflow Organization and Team Management
+	</h2>
+
+   	<p class="monday-intro">
+	A flexible work management platform used to organize projects, manage workflows, track responsibilities, and visualize progress through customizable 	boards and dashboards.
+    	</p>
+
+    	<div class="monday-tagline">
+	Turning daily activities into organized workflows.
+   	</div>
+
+    	<div class="monday-grid">
+        <div class="monday-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To create project boards, assign tasks, manage deadlines, automate repetitive processes, and monitor workflow activities.
+        </p>
+        </div>
+
+        <div class="monday-card">
+
+        <h3>Goal</h3>
+        <p>
+	Improve workflow visibility and help teams coordinate projects and responsibilities efficiently.
+        </p>
+        </div>
+
+        <div class="monday-card">
+
+        <h3>Outcome</h3>
+        <p>
+	A customizable workspace displaying project tasks, timelines, assigned responsibilities, updates, and overall progress.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== MONDAY.COM SAMPLE SHOWCASE =========================== -->
+
+    	<section id="monday-showcase">
+	<h2 class="monday-title">
+	MONDAY.COM SAMPLE SHOWCASE
+	</h2>
+
+	<p class="monday-intro">
+	Self-directed projects designed to organize team workflows, track projects, manage timelines, monitor task progress, structure operations, and 	improve visibility through customizable work management boards and dashboards.
+    	</p>
+
+    	<div class="monday-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="monday-showcase-card">
+        <img src="autocad1.png" alt="AUTOCAD">
+
+        <h3>
+       	AutoCAD
+        </h3>
+        </div>
+				
+	
+</div>
+</section>
+
+
+
+<!-- ======================================== GOOGLE WORKSPACE SECTION ======================================== -->
+
+	<section id="google">
+    	<h3 class="google-title">
+	GOOGLE WORKSPACE
+    	</h3>
+	
+	<h2 class="google-subtitle">
+	Cloud-Based Productivity and Collaboration
+	</h2>
+
+   	<p class="google-intro">
+	A cloud-based productivity suite that provides tools for communication, document creation, file storage, scheduling, and real-time collaboration.
+    	</p>
+
+    	<div class="google-tagline">
+	Creating, sharing, and collaborating in one connected workspace.
+   	</div>
+
+    	<div class="google-grid">
+        <div class="google-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To manage emails, create documents and spreadsheets, schedule meetings, store files, and collaborate with team members.
+        </p>
+        </div>
+
+        <div class="google-card">
+
+        <h3>Goal</h3>
+        <p>
+	Support efficient communication, organized file management, and accessible collaboration across devices.
+        </p>
+        </div>
+
+        <div class="google-card">
+
+        <h3>Outcome</h3>
+        <p>
+	A centralized digital environment for managing emails, documents, spreadsheets, schedules, and shared files.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== GOOGLE WORKSPACE SAMPLE SHOWCASE =========================== -->
+
+    	<section id="google-showcase">
+	<h2 class="google-title">
+	GOOGLE WORKSPACE SAMPLE SHOWCASE
+	</h2>
+
+	<p class="google-intro">
+	Self-directed projects designed to organize digital files, manage documents and spreadsheets, coordinate schedules, streamline collaboration, 	develop tracking systems, and improve productivity using connected Google applications.
+    	</p>
+
+    	<div class="google-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+<!-- GOOGLE SHEETS -->
+<h3 class="google-showcase-category">
+        📊 Google Sheets
+</h3>
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="google-showcase-card">
+        <img src="googledashboard1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Dashboard)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="google-showcase-card">
+        <img src="googledashboard2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Dashboard)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="google-showcase-card">
+        <img src="googledashboard3.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Dashboard)
+        </h3>
+        </div>
+		
+<!-- PROJECT 4 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+	
+<!-- PROJECT 5 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+						
+<!-- PROJECT 6 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker3.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+						
+<!-- PROJECT 7 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker4.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+	
+<!-- PROJECT 8 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker5.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+						
+<!-- PROJECT 9 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker6.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+								
+<!-- PROJECT 10 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker7.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker8.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+						
+<!-- PROJECT 12 -->
+
+        <div class="google-showcase-card">
+        <img src="googletracker9.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Tracker)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetxlookup1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Xlookup)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetxlookup2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Xlookup)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetxlookup3.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Xlookup)
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetvlookup1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Vlookup)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetvlookup2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Vlookup)
+        </h3>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetslookup.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Xlookup & Vlookup)
+        </h3>
+        </div>
+
+<!-- PROJECT 19 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsarrayformula1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Array Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 20 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsarrayformulasplit1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Array Formula w/ Split)
+        </h3>
+        </div>
+
+<!-- PROJECT 21 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsupper1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Upper Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 22 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetstextjoin1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (TextJoin Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 23 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetstranspose1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Transpose Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 24 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetstrim1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Trim Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 25 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssortunique1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Sort-Unique Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 26 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetstext1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Text Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 28 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssumif1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (SumIf Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 29 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssumif2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Upper Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 30 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssum1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Sum Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 31 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssum2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Sum Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 32 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssum3.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Sum Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 33 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssum4.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Sum Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 34 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssubtotal1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (SubTotal Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 35 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssubstitute1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Substitute Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 36 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssort1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Sort Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 37 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssplit1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Split Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 38 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsregex1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Regex Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 39 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsright1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Right Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 40 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsround1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Round Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 41 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetssequence1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Sequence Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 42 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetspivotquery.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Query w/ Pivot Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 43 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsrandbetween1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Randbetween Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 44 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsquery2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Query Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 45 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsproper1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Proper Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 46 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsproduct1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Product Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 47 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetspmt1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (PMT Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 48 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsnot1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (NOT Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 49 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsor1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (OR Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 50 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsoffset1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Offset Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 51 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetspmt2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (PMT Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 52 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsmid1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Mid Formula)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 53 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsmax1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Max Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 54 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsmin1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Min Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 55 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsmmult1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Mmult Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 56 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsnetworkdays1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Networkdays Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 57 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsmatch1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Match Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 58 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetslower1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Lower Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 59 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsleft1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Left Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 60 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsisblank1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (IsBlank Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 61 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsindirect1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Indirect Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 62 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsindex1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Index Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 63 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsimportrange1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Import Range Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 64 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsimporthtml1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Import Html Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 65 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsimporthtml2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Import Html Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 66 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsifs1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Ifs Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 67 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsifnavlookup1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (IfNA Vlookup Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 68 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsiferror1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (If Error Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 69 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsiftoday1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (If Today Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 70 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsif3.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (IF Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 71 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetshlookup.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Hlookup Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 72 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsgooglefinance1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Google Finance Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 73 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsgooglefinance2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Google Finance Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 74 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsfilter1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Filter Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 75 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsfilter2.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Filter Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 76 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsfilter3.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Filter Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 77 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsfilter4.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Filter Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 78 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsfilter5.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Filter Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 79 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsfilter6.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Filter Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 80 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsfilter7.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Filter Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 81 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsfilter8.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Filter Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 82 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsedate.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Edate Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 83 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetscounta.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (CountA Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 84 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetscount1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Count Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 85 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsconcatenate1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Concatenate Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 86 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsbarcode1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Barcode Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 87 -->
+
+        <div class="google-showcase-card">
+        <img src="sheetsaverage1.png" alt="Sheets">
+
+        <h3>
+       	Google Sheets (Average Formula)
+        </h3>
+        </div>
+
+
+</div>
+
+<!-- GOOGLE DOCS -->
+
+	<h3 class="google-showcase-category">
+	📄 Google Docs
+	</h3>	
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs1.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Client Meeting Agenda)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs2.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Client Project Overview)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs3.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (SOP-Sending Client Onboarding Email)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs4.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (SOP-Automated Client Onboarding Email)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs5.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Invoice)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs6.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (SOP-Automated Invoice Sending via Zapier)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs7.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Client Meeting Agenda)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs8.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Client Project Overview)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs9.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Client Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs10.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Client Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs11.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Client Preparation & Sending)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs12.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Minutes of Meeting)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 13 -->
+
+        <div class="google-showcase-card">
+        <img src="googledocs13.jpg" alt="Docs">
+
+        <h3>
+       	Google Docs (Minutes of Meeting)
+        </h3>
+        </div>
+
+</div>							
+
+<!-- GOOGLE CALENDAR -->
+
+	<h3 class="google-showcase-category">
+        📅  Google Calendar
+	</h3>
+
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar1.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar2.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar3.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar4.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar5.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar6.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar7.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar8.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar9.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar10.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar11.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar12.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar13.jpg" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar14.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar15.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar16.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar17.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar18.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 19 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar19.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 20 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar20.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 21 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar21.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 22 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar22.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 23 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar23.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 24 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar24.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 25 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar25.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 26 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar26.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 27 -->
+
+        <div class="google-showcase-card">
+        <img src="googlecalendar27.png" alt="Calendar">
+
+        <h3>
+       	Google Calendar (Scheduling)
+        </h3>
+        </div>
+
+
+</div>
+
+<!-- GOOGLE SLIDES -->
+
+	<h3 class="google-showcase-category">
+        📽️ Google Slides
+	</h3>
+
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides1.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Client Reporting Workflow)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides2.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Client Reporting Workflow)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides3.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Client Reporting Workflow)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides4.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Client Reporting Workflow)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides5.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Client Reporting Workflow)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides6.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Client Reporting Workflow)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides7.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Client Reporting Workflow)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides8.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Marketing Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides9.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Marketing Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides10.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Marketing Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides11.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Marketing Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides12.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Marketing Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides13.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Marketing Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides14.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow & Content Strategy)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides15.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow & Content Strategy)
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides16.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow & Content Strategy)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides17.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow & Content Strategy)
+        </h3>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides18.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow & Content Strategy)
+        </h3>
+        </div>
+
+<!-- PROJECT 19 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides19.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow & Content Strategy)
+        </h3>
+        </div>
+
+<!-- PROJECT 20 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides20.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow & Content Strategy)
+        </h3>
+        </div>
+
+<!-- PROJECT 21 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides21.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow & Content Strategy)
+        </h3>
+        </div>
+
+<!-- PROJECT 22 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides22.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow Automation)
+        </h3>
+        </div>
+
+<!-- PROJECT 23 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides23.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow Automation)
+        </h3>
+        </div>
+
+<!-- PROJECT 24 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides24.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow Automation)
+        </h3>
+        </div>
+
+<!-- PROJECT 25 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides25.jpg" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow Automation)
+        </h3>
+        </div>
+
+
+<!-- PROJECT 26 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides26.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow Automation)
+        </h3>
+        </div>
+
+<!-- PROJECT 27 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides27.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow Automation)
+        </h3>
+        </div>
+
+<!-- PROJECT 28 -->
+
+        <div class="google-showcase-card">
+        <img src="googleslides28.png" alt="Slides">
+
+        <h3>
+       	Google Slides (Workflow Automation)
+        </h3>
+        </div>
+
+</div>							
+	
+<!-- GMAIL -->
+
+	<h3 class="google-showcase-category">
+        📧 Gmail 
+	</h3>
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail1.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail2.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail3.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail4.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail5.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail6.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail7.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail8.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail9.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail10.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail11.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail12.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail13.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail14.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail15.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail10.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail17.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="google-showcase-card">
+        <img src="gmail18.png" alt="Email">
+
+        <h3>
+       	Gmail (Email, Filters, and Labels)
+        </h3>
+        </div>
+
+
+</div>
+
+<!-- GOOGLE FORMS -->
+
+	<h3 class="google-showcase-category">
+        📝 Google Forms
+	</h3>
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms3.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Inquiry-Workflow Automation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms4.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Inquiry-Workflow Automation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms5.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Inquiry-Workflow Automation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms1.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Inquiry-Workflow Automation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms2.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Inquiry-Workflow Automation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms6.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms7.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms8.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms9.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms10.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms11.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Task Request Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms12.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Task Request Form)
+        </h3>
+        </div>
+			
+<!-- PROJECT 13 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms13.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Task Request Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms14.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Task Request Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms15.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Task Request Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms16.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Task Request Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms17.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Client Task Request Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms18.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Invoice Submission Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 19 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms19.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Invoice Submission Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 20 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms20.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Invoice Submission Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 21 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms21.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Invoice Submission Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 22 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms22.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Invoice Submission Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 23 -->
+
+        <div class="google-showcase-card">
+        <img src="googleforms23.png" alt="Forms">
+
+        <h3>
+       	Google Forms (Invoice Submission Form)
+        </h3>
+        </div>
+
+</div>
+
+<!-- GOOGLE DRIVE -->
+
+	<h3 class="google-showcase-category">
+        ☁️ Google Drive 
+	</h3>
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="google-showcase-card">
+        <img src="googledrive1.png" alt="File">
+
+        <h3>
+       	Google Drive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="google-showcase-card">
+        <img src="googledrive2.png" alt="File">
+
+        <h3>
+       	Google Drive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="google-showcase-card">
+        <img src="googledrive3.png" alt="File">
+
+        <h3>
+       	Google Drive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="google-showcase-card">
+        <img src="googledrive4.png" alt="File">
+
+        <h3>
+       	Google Drive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="google-showcase-card">
+        <img src="googledrive5.png" alt="File">
+
+        <h3>
+       	Google Drive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="google-showcase-card">
+        <img src="googledrive6.png" alt="File">
+
+        <h3>
+       	Google Drive (File Organization)
+        </h3>
+        </div>
+
+		
+</div>
+</section>
+
+<!-- ======================================== MICROSOFT 365 SECTION ======================================== -->
+
+	<section id="microsoft">
+    	<h3 class="microsoft-title">
+	MICROSOFT 365
+    	</h3>
+	
+	<h2 class="microsoft-subtitle">
+	Business Productivity and Office Management
+	</h2>
+
+   	<p class="microsoft-intro">
+	A productivity and collaboration suite that provides applications for document creation, spreadsheet management, presentations, email communication, 	file storage, and teamwork.
+    	</p>
+
+    	<div class="microsoft-tagline">
+	Supporting everyday business operations through connected office tools.
+   	</div>
+
+    	<div class="microsoft-grid">
+        <div class="microsoft-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To create professional documents, organize business data, prepare presentations, manage emails, and share files with colleagues.
+        </p>
+        </div>
+
+        <div class="microsoft-card">
+
+        <h3>Goal</h3>
+        <p>
+	Support organized business operations, effective document management, and workplace collaboration.
+        </p>
+        </div>
+
+        <div class="microsoft-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Professionally organized documents, spreadsheets, presentations, communications, and shared business files.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== MICROSOFT 365 SAMPLE SHOWCASE =========================== -->
+
+    	<section id="microsoft-showcase">
+	<h2 class="microsoft-title">
+	MICROSOFT 365 SAMPLE SHOWCASE
+	</h2>
+
+	<p class="microsoft-intro">
+	Self-directed projects designed to organize business documents, create spreadsheets and reports, manage schedules, coordinate communications, 	structure files, and improve productivity using integrated Microsoft applications.
+    	</p>
+
+    	<div class="microsoft-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+<!-- MICROSOFT EXCEL -->
+
+	<h3 class="microsoft-showcase-category">
+	📊 Microsoft Excel
+	</h3>
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelconcatenate1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Concatenate Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelconcatenate2.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Concatenate Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelifs1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Ifs Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="exceltrim1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Trim Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelxlookup1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Xlookup Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelcountif1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (CountIF Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelproper1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Proper Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelunique1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Unique Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelcurrencyconversion1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Currency Conversion Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelright1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Right Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelvat1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (VAT Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="exceldatedif1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (DatedIF Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="exceltext1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Text Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelvlookup1.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Vlookup Formula)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="excelvlookup2.png" alt="Excel">
+
+        <h3>
+       	Microsoft Excel (Vlookup Formula)
+        </h3>
+        </div>
+
+
+</div>
+
+
+<!-- MICROSOFT OUTLOOK CALENDAR -->
+
+	<h3 class="microsoft-showcase-category">
+	📅 Microsoft Outlook Calendar
+	</h3>
+
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar1.jpg" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar2.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar3.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar4.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar5.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar6.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar7.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar8.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar9.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar10.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar11.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar12.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlookcalendar13.png" alt="Calendar">
+
+        <h3>
+       	Microsoft Outlook Calendar (Scheduling)
+        </h3>
+        </div>
+
+
+</div>
+
+
+<!-- ONEDRIVE -->
+
+	<h3 class="microsoft-showcase-category">
+	☁️ OneDrive  
+	</h3>
+
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="onedrive1.png" alt="File">
+
+        <h3>
+       	OneDrive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="onedrive2.png" alt="File">
+
+        <h3>
+       	OneDrive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="onedrive3.png" alt="File">
+
+        <h3>
+       	OneDrive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="onedrive4.png" alt="File">
+
+        <h3>
+       	OneDrive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="onedrive5.png" alt="File">
+
+        <h3>
+       	OneDrive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="onedrive6.png" alt="File">
+
+        <h3>
+       	OneDrive (File Organization)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="onedrive7.png" alt="File">
+
+        <h3>
+       	OneDrive (File Organization)
+        </h3>
+        </div>
+
+
+</div>
+
+
+<!-- MICROSOFT OUTLOOK -->
+
+	<h3 class="microsoft-showcase-category">
+	📧 Microsoft Outlook
+	</h3>
+
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="outlook.png" alt="Outlook">
+
+        <h3>
+       	Microsoft Outlook
+        </h3>
+        </div>
+
+</div>
+
+
+<!-- MICROSOFT WORD -->
+
+	<h3 class="microsoft-showcase-category">
+	📘 Microsoft Word
+	</h3>
+
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word1.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Client Workflow Automation Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word2.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Client Workflow Automation Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word3.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Client Workflow Automation Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word4.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Client Workflow Automation Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word5.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Recruitment Pipeline Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word6.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Recruitment Pipeline Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word7.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Automation Workflow Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word8.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Automation Workflow Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word9.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Weekly Project Status Report)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="word10.jpg" alt="Documents">
+
+        <h3>
+       	Microsoft Word (Weekly Project Status Report)
+        </h3>
+        </div>
+
+
+</div>
+
+
+<!-- MICROSOFT POWERPOINT -->
+
+	<h3 class="microsoft-showcase-category">
+	📽️ Microsoft PowerPoint
+	</h3>
+
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="powerpoint1.jpg" alt="PowerPoint">
+
+        <h3>
+       	Microsoft Powerpoint (Workflow & Content Strategy Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="powerpoint2.jpg" alt="PowerPoint">
+
+        <h3>
+       	Microsoft Powerpoint (Workflow & Content Strategy Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="powerpoint3.jpg" alt="PowerPoint">
+
+        <h3>
+       	Microsoft Powerpoint (Workflow & Content Strategy Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="powerpoint4.jpg" alt="PowerPoint">
+
+        <h3>
+       	Microsoft Powerpoint (Workflow & Content Strategy Proposal)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="powerpoint5.jpg" alt="PowerPoint">
+
+        <h3>
+       	Microsoft Powerpoint (Workflow & Content Strategy Proposal)
+        </h3>
+        </div>
+
+</div>
+
+
+<!-- MICROSOFT FORMS -->
+
+	<h3 class="microsoft-showcase-category">
+	📝 Microsoft Forms
+	</h3>
+	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms1.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Project Feedback & Evaluation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms2.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Project Feedback & Evaluation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms3.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Project Feedback & Evaluation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 4 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms4.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Project Feedback & Evaluation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 5 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms5.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Project Feedback & Evaluation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms6.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Project Feedback & Evaluation Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms7.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms8.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms9.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms10.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms11.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms12.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms13.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Workshop Registration Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms14.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Workshop Registration Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 15 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms15.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Workshop Registration Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms16.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Workshop Registration Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms17.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Workshop Registration Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 18 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms18.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Workshop Registration Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 19 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms19.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Intake Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 20 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms20.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Intake Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 21 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms21.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Intake Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 22 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms22.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Intake Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 23 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms23.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Intake Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 24 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms24.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Information & Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 25 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms25.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Information & Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 26 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms26.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Information & Onboarding Form)
+        </h3>
+        </div>
+
+<!-- PROJECT 27 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="microsoftforms27.png" alt="Forms">
+
+        <h3>
+       	Microsoft Forms (Client Information & Onboarding Form)
+        </h3>
+        </div>
+
+
+</div>
+
+<!-- MICROSOFT ONENOTE -->
+
+	<h3 class="microsoft-showcase-category">
+	📒 Microsoft OneNote
+	</h3>
+	<div class="showcase-grid">
+
+
+<!-- PROJECT 1 -->
+
+        <div class="microsoft-showcase-card">
+        <img src="onenote1.png" alt="onenote1">
+
+        <h3>
+       	OneNote (Workflow Setup)
+        </h3>
+        </div>
+
+</div>
+
+				
+	
+</div>
+</section>
+
+
+
+
+
+<script>
+
+	function openModal(id)
+{
+    	document.getElementById(id).style.display = "block";
+}
+	function closeModal(id)
+{
+    	document.getElementById(id).style.display = "none";
+}
+	window.onclick = function(event)
+{
+   	let modals = document.querySelectorAll(".modal");
+    	modals.forEach(function(modal)
+{
+        if(event.target === modal)
+{
+        modal.style.display = "none";
+}
+});
+}
+
+</script>
+</body>
+</html>

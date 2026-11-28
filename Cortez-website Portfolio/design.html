@@ -1,0 +1,1903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Cortevez Innovations</title>
+
+    <style>
+
+/* ======================================== GLOBAL ======================================== */
+
+body{
+
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    color:white;
+    background:url('background.png');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+section{
+
+    padding:80px 10%;
+}
+
+.section-title{
+
+    text-align:center;
+    font-size:2.5rem;
+    color:#FFE44D;
+    text-transform:uppercase;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    text-align:center;
+}
+
+/*========================================= WORKFLOW =========================================*/
+
+.workflow-image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.workflow-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* ======================================== NAVIGATION ======================================== */
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 25px;
+    background:rgba(12, 27, 59, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.brand{
+
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    position:relative;
+    flex-shrink:0;
+    background:linear-gradient(
+        180deg,
+        #FFF8C6,
+        #FFD700,
+        #FFBC00
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 5px rgba(255,215,0,.3);
+}
+
+.brand::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:100%;
+    height:2px;
+    background:#FFD700;
+    box-shadow:
+    0 0 10px #FFD700,
+    0 0 20px #FFD700;
+}
+
+nav ul{
+
+    display:flex;
+    gap:15px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    transition:all .3s ease;
+    font-size:0.95rem;
+    white-space:nowrap;
+}
+
+nav a:hover{
+
+    color:#FFD700;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+    transform:translateY(-2px);
+}
+
+.active-nav{  
+    color:#FFD700 !important;
+    text-shadow:
+    0 0 5px #FFD700,
+    0 0 15px #FFD700,
+    0 0 25px rgba(255,215,0,.8);
+}
+
+/*===================================== HERO ================================*/
+
+.hero{
+
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero-video{
+
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-content{
+
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    z-index:2;
+    width:90%;
+}
+
+.hero-logo{
+
+    width:350px;
+    max-width:90%;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 20px gold);
+}
+
+.hero h1{
+
+    font-size:3.8rem;
+    color:white;
+    margin-bottom:10px;
+}
+
+.hero h2{
+
+    color:#FFD700;
+    font-weight:500;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+
+    background:linear-gradient(
+    45deg,
+    #FFD700,
+    #FFB800
+    );
+
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-btn:hover{
+    transform:scale(1.05);
+}
+
+/* ======================================== DESIGN & TECHNICAL TOOLS DESCRIPTIONS ======================================== */
+
+.canva-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.canva-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.canva-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.buffer-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.buffer-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.buffer-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+
+.tavily-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.tavily-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.tavily-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.reclaim-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.reclaim-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.reclaim-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.grammarly-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.grammarly-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.grammarly-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+.autocad-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.autocad-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.autocad-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+/* ======================================== CANVA GLOW ======================================== */
+
+.canva-title{
+
+    text-align:center;
+    color:#7DF9FF;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #00C4CC,
+        0 0 20px rgba(0,196,204,.6),
+        0 0 40px rgba(0,196,204,.3);
+
+}
+/* ======================================== BUFFER GLOW ======================================== */
+
+
+.buffer-title{
+
+    text-align:center;
+    color:#60A5FA;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #2563EB,
+        0 0 20px rgba(37,99,235,.6),
+        0 0 40px rgba(37,99,235,.3);
+}
+
+/* ======================================== TAVILY GLOW ======================================== */
+
+
+.tavily-title{
+
+    text-align:center;
+    color:#A5B4FC;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #6366F1,
+        0 0 20px rgba(99,102,241,.6),
+        0 0 40px rgba(99,102,241,.3);
+}
+
+/* ======================================== RECLAIM AI GLOW ======================================== */
+
+.reclaim-title{
+
+    text-align:center;
+    color:#FFD6EA;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+    0 0 10px #FF8FB8,
+    0 0 20px rgba(255,143,184,.6),
+    0 0 40px rgba(255,143,184,.3);
+        
+}
+
+/* ==================================== AUTOCAD GLOW ======================================= */
+
+.autocad-title{
+
+    text-align:center;
+    color:#FF7B7B;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #EF4444,
+        0 0 20px rgba(239,68,68,.6),
+        0 0 40px rgba(239,68,68,.3);
+}
+
+/* ====================================== GRAMMARLY GLOW ======================================= */
+
+.grammarly-title{
+
+    text-align:center;
+    color:#6EE7B7;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #10B981,
+        0 0 20px rgba(16,185,129,.6),
+        0 0 40px rgba(16,185,129,.3);
+}
+
+
+/* ======================================== CANVA PURPOSE GOAL OUTCOME ======================================== */
+
+.canva-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.canva-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+
+}
+
+.canva-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #00C4CC,
+        0 0 20px rgba(0,196,204,.6),
+        0 0 40px rgba(0,196,204,.3);
+}
+
+/* ======================================== BUFFER PURPOSE GOAL OUTCOME ======================================== */
+
+.buffer-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.buffer-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.buffer-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #2563EB,
+        0 0 20px rgba(37,99,235,.6),
+        0 0 40px rgba(37,99,235,.3);
+}
+
+/* ======================================== TAVILY PURPOSE GOAL OUTCOME ======================================== */
+
+.tavily-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.tavily-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.tavily-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #6366F1,
+        0 0 20px rgba(99,102,241,.6),
+        0 0 40px rgba(99,102,241,.3);
+}
+
+/* ======================================== RECLAIM AI PURPOSE GOAL OUTCOME ======================================== */
+
+.reclaim-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.reclaim-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.reclaim-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #FF8FB8,
+    0 0 20px rgba(255,143,184,.6),
+    0 0 40px rgba(255,143,184,.3);
+}
+
+/* ======================================== GRAMMARLY PURPOSE GOAL OUTCOME ========================================= */
+
+.grammarly-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.grammarly-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.grammarly-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #10B981,
+        0 0 20px rgba(16,185,129,.6),
+        0 0 40px rgba(16,185,129,.3);
+}
+
+
+/* ======================================== AUTOCAD PURPOSE GOAL OUTCOME ========================================= */
+
+.autocad-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.autocad-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.autocad-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #EF4444,
+        0 0 20px rgba(239,68,68,.6),
+        0 0 40px rgba(239,68,68,.3);
+}
+
+
+/* ======================================== CANVA SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.canva-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+}
+
+.canva-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #00C4CC,
+        0 0 25px #00C4CC,
+        0 0 40px rgba(0,196,204,.5);
+}
+
+.canva-showcase-card img{
+
+   width:100%;
+   height:220px;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:12px;
+}
+
+.canva-showcase-card h3{
+
+    text-align:center;
+    padding:0;
+    min-height:auto;
+    margin-top:12px;
+    font-size:1rem;
+    margin-bottom:5px;
+
+}
+
+
+/* ======================================== BUFFER SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+
+.buffer-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #2563EB,
+        0 0 25px #2563EB,
+        0 0 40px rgba(37,99,235,.5);
+}
+
+.buffer-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.buffer-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+
+.buffer-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+}
+
+/* ======================================== TAVILY SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.tavily-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+    grid-column:2;
+}
+ 
+.tavily-showcase-card:hover{
+ 
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #6366F1,
+    0 0 25px #6366F1,
+    0 0 40px rgba(99,102,241,.5);
+}
+
+.tavily-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.tavily-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+
+}
+
+
+/* ======================================== RECLAIM AI SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.reclaim-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+    grid-column:2;
+}
+
+.reclaim-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+    0 0 10px #FF8FB8,
+    0 0 20px rgba(255,143,184,.6),
+    0 0 40px rgba(255,143,184,.3);
+        
+}
+
+.reclaim-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.reclaim-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+
+}
+
+
+/* ======================================== GRAMMARLY SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+
+.grammarly-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+    grid-column:2;
+}
+
+.grammarly-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #10B981,
+        0 0 25px #10B981,
+        0 0 40px rgba(16,185,129,.5);
+}
+
+.grammarly-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.grammarly-showcase-card h3{
+
+    text-align:center;
+    padding:0;
+    min-height:auto;
+    margin-top:12px;
+    font-size:1rem;
+    margin-bottom:5px;
+
+}
+
+
+
+/* ======================================== AUTOCAD SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.autocad-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+.autocad-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #EF4444,
+        0 0 25px #EF4444,
+        0 0 40px rgba(239,68,68,.5);
+}
+
+.autocad-showcase-card img{
+
+   width:100%;
+   height:auto;
+   object-fit:contain;
+   display:block;
+   margin:auto;
+   border-radius:10px;
+}
+
+.autocad-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+
+}
+
+
+/* ======================================== MOBILE ======================================== */
+
+	@media(max-width:768px){
+
+    	.showcase-grid,
+    	.zapier-grid,
+    	.phase-grid{
+        grid-template-columns:1fr;
+}
+}
+	</style>
+	<body>
+
+<!-- ======================================== NAVIGATION ======================================== -->
+
+	<nav>
+
+    	<div class="brand">
+        LA CORTEVEZ<br> INNOVATIONS
+    	</div>
+
+   	<ul>
+        <li><a href="Portfolio_Cortez_2026.html">Home</a></li>
+        <li><a href="automation.html">Automation</a></li>
+        <li><a href="crm&finance.html">CRM &<br> Finance</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="communication.html">Communication</a></li>
+        <li><a href="design.html" class="active-nav">Design</a></li>
+        <li><a href="productivity.html">Productivity</a></li>
+    	</ul>
+
+	</nav>
+
+<!-- ======================================== HERO SECTION ======================================== -->
+
+	<section class="hero">
+
+    	<video autoplay
+           muted
+           loop
+           playsinline
+           class="hero-video">
+
+        <source src="DESIGN HERO.mp4" type="video/mp4">
+
+    	</video> 
+    	</div>
+	</section>
+
+<!-- ======================================== CANVA SECTION ======================================== -->
+
+	<section id="canva">
+    	<h3 class="canva-title">
+	CANVA
+    	</h3>
+	
+	<h2 class="canva-subtitle">
+	Visual Content & Creative Design
+	</h2>
+
+   	<p class="canva-intro">
+	A visual design platform used to create professional marketing materials, social media graphics, presentations, and branded content.
+	</p>
+
+    	<div class="canva-tagline">
+	Turning ideas into clear, engaging visuals.
+	</div>
+
+    	<div class="canva-grid">
+        <div class="canva-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To produce visually appealing and consistent marketing materials that communicate information effectively and support brand identity. </p>
+        </div>
+
+        <div class="canva-card">
+
+        <h3>Goal</h3>
+        <p>
+	Create polished graphics, social media posts, presentations, and promotional materials that capture audience attention. </p>
+        </div>
+
+        <div class="canva-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Consistent visual content that strengthens brand presentation and makes marketing messages easier to understand. </p>
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== CANVA SAMPLE SHOWCASE =========================== -->
+
+    	<section id="canva-showcase">
+	<h2 class="canva-title">
+	CANVA SAMPLE SHOWCASE
+	</h2>
+
+	<p class="canva-intro">
+	Self-directed projects designed to create engaging marketing visuals, develop consistent brand presentation, simplify content design, and produce 	polished social media and promotional materials.
+	</p>
+
+    	<div class="canva-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva1.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+	</div>
+
+<!-- PROJECT 2 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva2.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+	</div>
+
+<!-- PROJECT 3 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva3.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+	</div>
+
+<!-- PROJECT 4 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva4.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+	</div>
+
+<!-- PROJECT 5 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva5.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 6 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva6.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 7 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva7.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 8 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva8.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 9 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva9.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 10 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva10.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 11 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva11.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 12 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva12.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 13 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva13.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 14 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva14.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+
+<!-- PROJECT 15 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva15.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 16 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva16.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 17 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva17.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+
+<!-- PROJECT 18 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva18.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 19 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva19.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+
+<!-- PROJECT 20 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva20.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 21 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva21.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 22 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva22.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 23 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva23.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 24 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva24.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 25 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva25.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+
+<!-- PROJECT 26 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva26.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 27 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva27.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 28 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva28.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 29 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva29.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 30 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva30.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 31 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva31.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 32 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva32.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+<!-- PROJECT 33 -->
+
+        <div class="canva-showcase-card">
+        <img src="canva33.png" alt="Canva">
+
+        <h3>
+	Canva
+        </h3>
+        </div>
+
+
+</div>
+</section>
+
+<!-- ======================================== BUFFER SECTION ======================================== -->
+
+	<section id="buffer">
+    	<h3 class="buffer-title">
+	BUFFER
+    	</h3>
+	
+	<h2 class="buffer-subtitle">
+	Social Media Planning & Scheduling
+	</h2>
+
+   	<p class="buffer-intro">
+	A social media management platform used to plan, schedule, publish, and organize content across social media channels.
+	</p>
+    	<div class="buffer-tagline">
+	Plan smarter. Publish consistently.
+    	</div>
+
+    	<div class="buffer-grid">
+        <div class="buffer-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To organize social media content and manage publishing schedules from one platform.      
+	</p>
+        </div>
+
+        <div class="buffer-card">
+
+        <h3>Goal</h3>
+        <p>
+	Maintain a consistent posting schedule and improve the efficiency of social media content management.
+	</p>
+        </div>
+
+        <div class="buffer-card">
+
+        <h3>Outcome</h3>
+        <p>
+	An organized content calendar, scheduled posts, and a more consistent social media presence.
+	</p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== BUFFER SAMPLE SHOWCASE =========================== -->
+
+    	<section id="buffer-showcase">
+	<h2 class="buffer-title">
+	BUFFER SAMPLE SHOWCASE
+	</h2>
+
+	<p class="buffer-intro">
+	Self-directed projects designed to organize social media content, simplify post scheduling, maintain consistent publishing routines, and improve 	content planning across social platforms.
+    	</p>
+
+    	<div class="buffer-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="buffer-showcase-card">
+        <img src="buffer1.png" alt="SocMed">
+
+        <h3>
+	Buffer
+        </h3>
+        </div>
+
+<!-- PROJECT 2 -->
+
+        <div class="buffer-showcase-card">
+        <img src="buffer2.png" alt="SocMed">
+
+        <h3>
+	Buffer
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="buffer-showcase-card">
+        <img src="buffer3.png" alt="SocMed">
+
+        <h3>
+	Buffer
+        </h3>
+        </div>
+
+</div>
+</section>
+
+<!-- ======================================== TAVILY SECTION ======================================== -->
+
+	<section id="tavily">
+    	<h3 class="tavily-title">
+	TAVILY
+    	</h3>
+	
+	<h2 class="tavily-subtitle">
+	AI-Powered Research & Information Discovery
+	</h2>
+
+   	<p class="tavily-intro">
+	An AI-focused search tool designed to retrieve relevant information from the web and support research workflows, particularly for AI applications 	and agents.
+    	</p>
+
+    	<div class="tavily-tagline">
+	Find relevant information faster.
+    	</div>
+
+    	<div class="tavily-grid">
+        <div class="tavily-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To gather relevant web information, identify useful sources, and support research tasks with accessible online information.
+        </p>
+        </div>
+
+        <div class="tavily-card">
+
+        <h3>Goal</h3>
+        <p>
+	Reduce manual research time while gathering information that can be reviewed, verified, and used for decision-making.
+        </p>
+        </div>
+
+        <div class="tavily-card">
+
+        <h3>Outcome</h3>
+        <p>
+	A structured collection of relevant sources and research findings that supports content planning and informed recommendations.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== TAVILY SAMPLE SHOWCASE =========================== -->
+
+    	<section id="tavily-showcase">
+	<h2 class="tavily-title">
+	TAVILY SAMPLE SHOWCASE
+	</h2>
+
+	<p class="tavily-intro">
+	Self-directed projects designed to streamline online research, gather relevant information from multiple sources, support fact-checking, and 	organize research findings for informed content creation.
+    	</p>
+
+    	<div class="tavily-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="tavily-showcase-card">
+        <img src="tavily1.png" alt="Bills"> 
+
+        <h3>
+	Tavily
+        </h3>
+        </div>
+
+</div>
+</section>
+
+<!-- ======================================== RECLAIM AI SECTION ======================================== -->
+
+	<section id="reclaim">
+    	<h3 class="reclaim-title">
+	RECLAIM
+    	</h3>
+	
+	<h2 class="reclaim-subtitle">
+	AI Scheduling & Time Management
+	</h2>
+
+   	<p class="reclaim-intro">
+	An AI-powered scheduling and time-management tool that helps organize tasks, habits, meetings, and focus time around a calendar.
+    	</p>
+
+    	<div class="reclaim-tagline">
+	Protect your time. Prioritize your work.
+    	</div>
+
+    	<div class="reclaim-grid">
+        <div class="reclaim-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To organize tasks and activities while intelligently managing available time and calendar commitments.
+        </p>
+        </div>
+
+        <div class="reclaim-card">
+
+        <h3>Goal</h3>
+        <p>
+	Improve time management, prioritize important tasks, and maintain a balanced work schedule.
+        </p>
+        </div>
+
+        <div class="reclaim-card">
+
+        <h3>Outcome</h3>
+        <p>
+	A more organized calendar, protected focus time, and improved visibility into daily and weekly priorities..
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+<!-- =========================== RECLAIM AI SAMPLE SHOWCASE =========================== -->
+
+    	<section id="reclaim-showcase">
+	<h2 class="reclaim-title">
+	RECLAIM SAMPLE SHOWCASE
+	</h2>
+
+	<p class="reclaim-intro">
+	Self-directed projects designed to organize daily tasks, optimize calendar scheduling, protect focus time, improve time coordination, and create 	more structured productivity routines. 
+   	</p>
+
+    	<div class="reclaim-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="reclaim-showcase-card">
+        <img src="reclaim1.png" alt="Calendar">
+
+        <h3>
+       	Reclaim AI
+        </h3>
+        </div>
+	
+
+
+</div>
+</section>
+
+
+<!-- ======================================== GRAMMARLY SECTION ======================================== -->
+
+	<section id="grammarly">
+    	<h3 class="grammarly-title">
+	GRAMMARLY
+    	</h3>
+	
+	<h2 class="grammarly-subtitle">
+	Writing & Communication Quality Assurance
+	</h2>
+
+   	<p class="grammarly-intro">
+	An AI-powered writing assistant that helps improve grammar, spelling, clarity, tone, and overall writing quality.
+    	</p>
+
+    	<div class="grammarly-tagline">
+	Clear writing. Confident communication.
+    	</div>
+
+    	<div class="grammarly-grid">
+        <div class="grammarly-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To review written content and improve its accuracy, readability, tone, and professionalism.
+        </p>
+        </div>
+
+        <div class="grammarly-card">
+
+        <h3>Goal</h3>
+        <p>
+	Deliver clear, polished, and professional written communication across emails, marketing content, reports, and other documents.
+        </p>
+        </div>
+
+        <div class="grammarly-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Well-structured, error-checked content that communicates ideas clearly and professionally.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== GRAMMARLY SAMPLE SHOWCASE =========================== -->
+
+    	<section id="grammarly-showcase">
+	<h2 class="grammarly-title">
+	GRAMMARLY SAMPLE SHOWCASE
+	</h2>
+
+	<p class="grammarly-intro">
+	Self-directed projects designed to improve writing clarity, correct grammar and spelling, refine tone, strengthen professional communication, and 	produce polished written content.
+	</p>
+
+    	<div class="grammarly-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="grammarly-showcase-card">
+        <img src="grammarly1.png" alt="Scheduling">
+
+        <h3>
+       	Grammarly
+        </h3>
+        </div>
+
+	
+</div>
+</section>
+
+
+<!-- ======================================== AUTOCAD SECTION ======================================== -->
+
+	<section id="autocad">
+    	<h3 class="autocad-title">
+	AUTOCAD
+    	</h3>
+	
+	<h2 class="autocad-subtitle">
+	Technical Drawing & Design Documentation
+	</h2>
+
+   	<p class="autocad-intro">
+	Computer-aided design (CAD) software used to create precise 2D drawings and 3D models for architectural, engineering, and design projects.
+    	</p>
+
+    	<div class="autocad-tagline">
+	Precision in every detail. 
+   	</div>
+
+    	<div class="autocad-grid">
+        <div class="autocad-card">
+
+        <h3>Purpose</h3>
+        <p>
+	To create, edit, and organize technical drawings, floor plans, layouts, and design documentation.
+        </p>
+        </div>
+
+        <div class="autocad-card">
+
+        <h3>Goal</h3>
+        <p>
+	Produce accurate and organized drawings that communicate design dimensions, layouts, and technical details clearly.
+        </p>
+        </div>
+
+        <div class="autocad-card">
+
+        <h3>Outcome</h3>
+        <p>
+	Precise technical drawings and design documentation that support visualization, planning, and project communication.
+        </p>
+
+        </div>
+	</div>
+
+</section>
+
+
+<!-- =========================== AUTOCAD SAMPLE SHOWCASE =========================== -->
+
+    	<section id="autocad-showcase">
+	<h2 class="autocad-title">
+	AUTOCAD SAMPLE SHOWCASE
+	</h2>
+
+	<p class="autocad-intro">
+	Self-directed projects designed to create precise technical drawings, organize design layouts, improve drafting accuracy, simplify design 	documentation, and support clear visual communication.
+    	</p>
+
+    	<div class="autocad-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    	</div>
+
+    	<div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+        <div class="autocad-showcase-card">
+        <img src="autocad1.png" alt="AUTOCAD">
+
+        <h3>
+       	AutoCAD
+        </h3>
+        </div>
+	
+<!-- PROJECT 2 -->
+
+        <div class="autocad-showcase-card">
+        <img src="autocad2.png" alt="AUTOCAD">
+
+        <h3>
+       	AutoCAD
+        </h3>
+        </div>
+
+<!-- PROJECT 3 -->
+
+        <div class="autocad-showcase-card">
+        <img src="autocad3.png" alt="AUTOCAD">
+
+        <h3>
+       	AutoCAD
+        </h3>
+        </div>
+
+			
+	
+</div>
+</section>
+
+<script>
+
+	function openModal(id)
+{
+    	document.getElementById(id).style.display = "block";
+}
+	function closeModal(id)
+{
+    	document.getElementById(id).style.display = "none";
+}
+	window.onclick = function(event)
+{
+   	let modals = document.querySelectorAll(".modal");
+    	modals.forEach(function(modal)
+{
+        if(event.target === modal)
+{
+        modal.style.display = "none";
+}
+});
+}
+
+</script>
+</body>
+</html>
