@@ -484,23 +484,74 @@ section{
 }
 
 .strengths{
+
     margin-top:30px;
-
     background:rgba(255,215,0,.08);
-
     border:1px solid rgba(255,215,0,.30);
-
     border-radius:50px;
-
     padding:18px;
-
     text-align:center;
-
     color:#FFD700;
-
     font-weight:700;
-
     letter-spacing:1px;
+}
+
+/* ======================================== CERTIFICATIONS ======================================== */
+
+.certifications-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.certification-card{
+
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,215,0,.2);
+    border-radius:24px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s ease;
+}
+
+.certification-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #FFD700,
+        0 0 20px #FFD700,
+        0 0 40px rgba(255,215,0,.5);
+}
+
+.certification-card img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.certification-card h3{
+
+    padding:20px 20px 10px;
+    color:#FFD700;
+}
+
+.certification-card p{
+
+    padding:0 20px 20px;
+    line-height:1.7;
+}
+
+.certification-card a{
+
+    display:block;
+    padding:15px 20px 25px;
+    color:#FFD700;
+    font-weight:700;
+    text-decoration:none;
 }
 
 /* PORTFOLIO */
@@ -713,7 +764,7 @@ Innovations
         <h2>Angela Cortez</h2>
 
         <h3>
-            Workflow & AI Automation Specialist
+            Workflow & AI Automation Virtual Assistant
         </h3>
 
         <p>
@@ -1059,6 +1110,7 @@ data trackers, business summaries, and organized visual presentations that suppo
 <div class="tool-card"><h4>Ngrok</h4></div>
 <div class="tool-card"><h4>CapCut</h4></div>
 <div class="tool-card"><h4>Github</h4></div>
+<div class="tool-card"><h4>Dropbox</h4></div>
 
  
 </div>
@@ -1172,6 +1224,73 @@ data trackers, business summaries, and organized visual presentations that suppo
     </div>
 
 </section>
+
+
+<!-- ======================================== CERTIFICATIONS ======================================== -->
+
+	<section id="certifications">
+
+	<h2 class="section-title">
+	Professional Certifications
+	</h2>
+
+	<p style="
+	max-width:1000px;
+	margin:0 auto 40px auto;
+	text-align:center;
+	line-height:1.9;">
+
+	My professional development journey includes certifications in workflow automation, artificial intelligence, productivity systems, project 	management, communication, and business operations. These certifications support the practical skills demonstrated throughout my portfolio projects.
+	</p>
+
+	<div class="certifications-grid">
+
+<!-- CERTIFICATE 1 -->
+
+	<div class="certification-card">
+	<img src="csc.png" alt="Certification">
+
+	<h3>
+	CSC Certificates
+	</h3>
+
+	<p>
+	Government-recognized eligibility demonstrating professional competence, qualifications, and readiness for public service and administrative roles.
+	</p>
+	</div>
+
+<!-- CERTIFICATE 2 -->
+
+	<div class="certification-card">
+	<img src="alison.png" alt="Certification">
+
+	<h3>
+	Alison Certificates
+	</h3>
+
+	<p>
+	Completed multiple certifications covering workflow automation, artificial intelligence, Microsoft Office, virtual assistance, data management, and 	business productivity.
+	</p>
+	</div>
+
+<!-- CERTIFICATE 3 -->
+
+	<div class="certification-card">
+	<img src="disc.png" alt="Certification">
+
+	<h3>
+	DISC Certificates
+	</h3>
+
+	<p>
+	Professional personality assessment highlighting communication style, work preferences, behavioral strengths, and collaboration tendencies in 	professional environments.
+	</p>
+	</div>
+
+
+</div>
+</section>
+
 
 <!-- PORTFOLIO -->
 

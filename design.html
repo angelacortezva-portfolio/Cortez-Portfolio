@@ -402,6 +402,38 @@ nav a:hover{
     color:white;
 }
 
+
+.dropbox-intro{
+
+    max-width:1000px;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.dropbox-tagline{
+
+    width:fit-content;
+    margin:30px auto;
+    padding:15px 30px;
+    border-radius:50px;
+    text-align:center;
+    font-weight:700;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+}
+
+.dropbox-subtitle{
+
+    text-align:center;
+    margin:20px auto;
+    max-width:900px;
+    font-size:2rem;
+    color:white;
+}
+
+
 /* ======================================== CANVA GLOW ======================================== */
 
 .canva-title{
@@ -487,6 +519,21 @@ nav a:hover{
         0 0 10px #10B981,
         0 0 20px rgba(16,185,129,.6),
         0 0 40px rgba(16,185,129,.3);
+}
+
+/* ======================================== DROPBOX - PURPLE GLOW ======================================== */
+
+.dropbox-title{
+
+    text-align:center;
+    color:#A855F7;
+    font-size:2.5rem;
+    text-transform:uppercase;
+    text-shadow:
+        0 0 10px #581845,
+        0 0 20px rgba(88,24,69,.7),
+        0 0 40px rgba(88,24,69,.5),
+        0 0 60px rgba(168,85,247,.3);
 }
 
 
@@ -986,6 +1033,88 @@ nav a:hover{
     line-height:1.2;
     font-size:1rem;
 
+}
+
+/* ======================================== DROPBOX SHOWCASE ======================================== */
+
+.showcase-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,minmax(280px,1fr));
+    gap:15px;
+    margin-top:40px;
+}
+
+.dropbox-showcase-card{
+
+    padding:15px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:.3s ease;
+    max-width:380px;
+    margin:auto;
+    overflow:hidden;
+    text-align:center;
+    display:inline-block;
+}
+
+.dropbox-showcase-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #581845,
+        0 0 25px #581845,
+        0 0 40px rgba(88,24,69,.6),
+        0 0 60px rgba(168,85,247,.3);
+}
+
+.dropbox-showcase-card img{
+
+    width:100%;
+    height:auto;
+    object-fit:contain;
+    display:block;
+    margin:auto;
+    border-radius:10px;
+}
+
+.dropbox-showcase-card h3{
+
+    margin:8px 0 0 0;
+    padding:0;
+    min-height:auto;
+    height:auto;
+    line-height:1.2;
+    font-size:1rem;
+}
+
+/* ======================================== DROPBOX PURPOSE GOAL OUTCOME ======================================== */
+
+.dropbox-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:25px;
+}
+
+.dropbox-card{
+
+    padding:30px;
+    background:rgba(255,255,255,.05);
+    border-radius:20px;
+    transition:all .3s ease;
+}
+
+.dropbox-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 10px #581845,
+        0 0 20px rgba(88,24,69,.7),
+        0 0 40px rgba(88,24,69,.5),
+        0 0 60px rgba(168,85,247,.3);
 }
 
 
@@ -1871,7 +2000,131 @@ nav a:hover{
         </h3>
         </div>
 
-			
+</div>
+</section>
+
+<!-- ======================================== DROPBOX SECTION ======================================== -->
+
+<section id="dropbox">
+
+    <h3 class="dropbox-title">
+        DROPBOX
+    </h3>
+
+    <h2 class="dropbox-subtitle">
+        Cloud Storage & File Management
+    </h2>
+
+    <p class="dropbox-intro">
+        A cloud-based storage and file-sharing platform used to organize, store, access, synchronize, and securely share files across devices and team 	members.
+    </p>
+
+    <div class="dropbox-tagline">
+        Store Securely. Share Easily. Access Anywhere.
+    </div>
+
+    <div class="dropbox-grid">
+
+        <div class="dropbox-card">
+
+            <h3>Purpose</h3>
+            <p>
+                To centralize files and documents in a secure cloud environment, making them easier to organize, access, and share across different devices 		and users.
+            </p>
+            </div>
+
+        <div class="dropbox-card">
+
+            <h3>Goal</h3>
+            <p>
+                To improve file management, simplify collaboration, and ensure important documents remain accessible, organized, and securely stored.
+            </p>
+           </div>
+
+        <div class="dropbox-card">
+
+            <h3>Outcome</h3>
+            <p>
+                Organized file systems, streamlined document sharing, improved accessibility, and efficient collaboration through cloud-based storage and 		synchronization.
+            </p>
+
+        </div>
+    	</div>
+
+</section>
+
+
+<!-- =========================== DROPBOX SAMPLE SHOWCASE =========================== -->
+
+    <section id="dropbox-showcase">
+
+    <h2 class="dropbox-title">
+        DROPBOX SAMPLE SHOWCASE
+    </h2>
+
+    <p class="dropbox-intro">
+        Self-directed projects designed to organize files, manage cloud storage, improve document accessibility, streamline file sharing, and support 	collaboration through structured digital workspaces.
+    </p>
+
+    <div class="dropbox-tagline">
+        PRACTICE BUILD | NO CLIENT DATA USED
+    </div>
+
+    <div class="showcase-grid">
+
+<!-- PROJECT 1 -->
+
+            <div class="dropbox-showcase-card">
+            <img src="dropbox1.png" alt="Dropbox">
+            <h3>
+                File Organization
+            </h3>
+            </div>
+
+<!-- PROJECT 2 -->
+
+            <div class="dropbox-showcase-card">
+            <img src="dropbox2.png" alt="Dropbox">
+            <h3>
+                File Organization
+            </h3>
+            </div>
+
+<!-- PROJECT 3 -->
+
+            <div class="dropbox-showcase-card">
+            <img src="dropbox3.png" alt="Dropbox">
+            <h3>
+                File Organization
+            </h3>
+            </div>
+		
+<!-- PROJECT 4 -->
+
+            <div class="dropbox-showcase-card">
+            <img src="dropbox4.png" alt="Dropbox">
+            <h3>
+                Add Automation
+            </h3>
+            </div>
+
+<!-- PROJECT 5 -->
+
+            <div class="dropbox-showcase-card">
+            <img src="dropbox5.png" alt="Dropbox">
+            <h3>
+                File Organization
+            </h3>
+            </div>
+
+<!-- PROJECT 6 -->
+
+            <div class="dropbox-showcase-card">
+            <img src="dropbox6.png" alt="Dropbox">
+            <h3>
+                Add Automation
+            </h3>
+            </div>
 	
 </div>
 </section>
