@@ -28,6 +28,89 @@ body{
     padding:0;
 }
 
+/* ========================================
+   SAMPLE WEBSITES
+======================================== */
+
+.website-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+.website-card {
+    min-width: 0;
+    overflow: hidden;
+}
+
+
+.website-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(255,215,0,.4);
+}
+
+.website-preview {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+    background: white;
+    border-radius: 12px;
+}
+
+
+.website-preview iframe {
+    width: 200%;
+    height: 1000px;
+    border: none;
+    transform: scale(0.5);
+    transform-origin: top left;
+}
+
+.website-info {
+    padding: 25px;
+}
+
+.website-info h3 {
+    color: #FFD700;
+    margin-bottom: 12px;
+}
+
+.website-info p {
+    color: #e8e8e8;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.website-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 30px;
+    background: linear-gradient(45deg,#FFD700,#FFB800);
+    color: #101010;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.website-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #FFD700;
+}
+
+@media (max-width: 900px) {
+    .website-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .website-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Navigation Links */
 
 nav a{
@@ -725,6 +808,7 @@ Innovations
 <li><a href="communication.html">Communication</a></li>
 <li><a href="design.html">Design</a></li>
 <li><a href="productivity.html">Productivity</a></li>
+<li><a href="#sample-websites">Web Projects</a></li>
 </ul>
 
 </nav>
@@ -1392,10 +1476,75 @@ Automation workflows, AI integrations, and productivity systems built using Zapi
 
     </div>
 </div>
+</section>
 
 
+<!-- ========================================
+     SAMPLE WEBSITES
+======================================== -->
+
+<section id="sample-websites">
+
+    <h2 class="section-title">
+        Sample Website Projects
+    </h2>
+
+    <p style="
+        text-align:center;
+        max-width:900px;
+        margin:0 auto 40px;
+        line-height:1.9;
+        color:#e8e8e8;">
+
+        Explore sample websites designed and developed
+        to demonstrate creativity, web design,
+        interactive features, and front-end development.
+
+    </p>
+
+    <div class="website-grid">
+
+        <!-- WEBSITE 1: GRACE IN BLOOM -->
+
+        <div class="website-card">
+
+            <iframe
+                class="website-preview"
+                src="https://angelacortezva-portfolio.github.io/Grace-In-Bloom/"
+                title="Grace In Bloom Website Preview"
+                loading="lazy">
+            </iframe>
+
+            <div class="website-info">
+
+                <h3>🌸 Grace In Bloom</h3>
+
+                <p>
+                    A faith-inspired website featuring
+                    inspirational messages, Bible verses,
+                    interactive journals, image galleries,
+                    and animated memory collections.
+                </p>
+
+                <a
+                    href="https://angelacortezva-portfolio.github.io/Grace-In-Bloom/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="website-btn">
+
+                    Explore Live Website →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
+
+
 
 <footer>
 
