@@ -786,53 +786,80 @@ footer{
 
 }
 
-/* PERSONAL ANNOUNCEMENT BAR */
+
+/* =================================
+   ANNOUNCEMENT BAR
+================================= */
 
 .announcement-bar {
-    width: 100%;
-    background: #171717;
-    color: #ffffff;
-    padding: 13px 25px;
-    text-align: center;
     position: relative;
-    z-index: 10000;
-    border-bottom: 2px solid #f5a623;
-}
+    width: 100%;
+    min-height: 36px;
+    padding: 8px 20px;
 
-.announcement-bar p {
-    margin: 0;
-    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: linear-gradient(
+        90deg,
+        #07152f,
+        #10274d,
+        #07152f
+    );
+
+    border-bottom: 1px solid rgba(0, 195, 255, 0.35);
+
+    color: #eaf4ff;
+    font-size: 10px;
     font-weight: 600;
-    letter-spacing: 1.2px;
-    line-height: 1.8;
-}
+    letter-spacing: 1.1px;
+    line-height: 1.5;
 
-.announcement-bar span {
-    color: #f5a623;
-    font-weight: 800;
+    z-index: 1100;
 }
 
 .announcement-bar strong {
-    color: #f5a623;
-    white-space: nowrap;
-    margin-left: 5px;
+    color: #ffd21f;
+    font-weight: 800;
 }
 
-/* MOBILE RESPONSIVENESS */
+.announcement-bar span {
+    color: #ffd21f;
+    font-weight: 700;
+    margin-left: 7px;
+}
+
+/* =================================
+   NAVIGATION BAR SPACING
+================================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    padding: 12px 40px;
+
+    background: rgba(12, 27, 59, 0.96);
+    backdrop-filter: blur(12px);
+}
+
+/* =================================
+   MOBILE ANNOUNCEMENT BAR
+================================= */
 
 @media (max-width: 768px) {
     .announcement-bar {
-        padding: 12px 18px;
+        padding: 8px 12px;
+        font-size: 8px;
+        letter-spacing: 0.5px;
+        line-height: 1.6;
     }
 
-    .announcement-bar p {
-        font-size: 9px;
-        letter-spacing: 0.7px;
-    }
-
-    .announcement-bar strong {
-        display: block;
-        margin: 5px 0 0;
+    nav {
+        padding: 10px 16px;
     }
 }
 
