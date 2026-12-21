@@ -29,88 +29,54 @@ body{
 }
 
 /* ========================================
-   SAMPLE WEBSITES
+   SAMPLE WEBSITES - 3 COLUMN GRID
 ======================================== */
 
 .website-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
+    width: 100%;
+    align-items: stretch;
 }
-
 
 .website-card {
     min-width: 0;
     overflow: hidden;
+    border-radius: 12px;
 }
 
-
-.website-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 0 25px rgba(255,215,0,.4);
-}
+/* WEBSITE PREVIEW */
 
 .website-preview {
     width: 100%;
     height: 300px;
-    overflow: hidden;
-    position: relative;
-    background: white;
-    border-radius: 12px;
-}
-
-
-.website-preview iframe {
-    width: 200%;
-    height: 1000px;
+    display: block;
     border: none;
-    transform: scale(0.5);
-    transform-origin: top left;
+    background: white;
 }
+
+/* WEBSITE INFORMATION */
 
 .website-info {
     padding: 25px;
 }
 
-.website-info h3 {
-    color: #FFD700;
-    margin-bottom: 12px;
-}
-
-.website-info p {
-    color: #e8e8e8;
-    line-height: 1.7;
-    margin-bottom: 20px;
-}
-
-.website-btn {
-    display: inline-block;
-    padding: 12px 22px;
-    border-radius: 30px;
-    background: linear-gradient(45deg,#FFD700,#FFB800);
-    color: #101010;
-    text-decoration: none;
-    font-weight: 700;
-    transition: .3s;
-}
-
-.website-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 15px #FFD700;
-}
+/* TABLET */
 
 @media (max-width: 900px) {
     .website-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
+/* MOBILE */
 
 @media (max-width: 600px) {
     .website-grid {
         grid-template-columns: 1fr;
     }
 }
-
 
 /* ======================================== NAVIGATION ======================================== */
 
@@ -1724,7 +1690,7 @@ Automation workflows, AI integrations, and productivity systems built using Zapi
 
     <iframe
         class="website-preview"
-        src="BARE-IT-GROOVE-WEBSITE-URL"
+        src="https://angelacortezva-portfolio.github.io/Bare-It-Groove/"
         title="Bare It Groove Website Preview"
         loading="lazy">
     </iframe>
@@ -1740,7 +1706,7 @@ Automation workflows, AI integrations, and productivity systems built using Zapi
         </p>
 
         <a
-            href="BARE-IT-GROOVE-WEBSITE-URL"
+            href="https://angelacortezva-portfolio.github.io/Bare-It-Groove/"
             target="_blank"
             rel="noopener noreferrer"
             class="website-btn">
